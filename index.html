@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Inglese e svedese in cantiere</title>
+<meta name="description" content="Inglese e svedese tecnico per ingegneri civili che parlano italiano: cento lezioni per lingua con disegni, audio, ripasso e glossario.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1240e0">
+<meta name="apple-mobile-web-app-title" content="In cantiere">
+<link rel="icon" type="image/png" sizes="32x32" href="icona-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icona-192.png">
+<link rel="apple-touch-icon" href="icona-180.png">
+<link rel="manifest" href="app.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1022);--ink:light-dark(#10162a,#edf1ff);--sec:light-dark(#4a5470,#b3bedd);--su:light-dark(#eef2ff,#17204a);--linea:light-dark(#c6d1f7,#34427d);--blu:#1240e0;--az:light-dark(#1240e0,#a9bcff);--ar:#ff6a13;--ok:light-dark(#0a6a43,#74e2b0);--no:light-dark(#b0101f,#ffa3a3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,"Segoe UI",system-ui,sans-serif;overflow-x:clip;min-height:100dvh;display:grid;grid-template-rows:1fr auto}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance}h2{font-size:28px}h3{font-size:19px}p{margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--ar);outline-offset:2px}
+svg{display:block;width:100%}
+.pri,.sec{min-height:52px;padding:10px 22px;border-radius:8px;font-weight:800;font-size:17px;text-align:center}
+.pri{background:var(--ar);color:#10162a}.pri:disabled{background:var(--su);color:var(--sec);cursor:default}
+.sec{border:2px solid var(--az);color:var(--az)}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:max(16px,4vw)}
+.muto{color:var(--sec)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<main id="app">
+<section id="corso">
+<style>
+#testa{background:var(--blu);color:#fff}
+#testa .wrap{display:grid;gap:12px 40px;padding-block:18px 0}
+#testa h1{font-size:clamp(32px,5vw,50px)}#testa p{font-size:17px;max-width:36ch}
+#testa claude-share{justify-self:end}
+#lingue{display:grid;grid-template-columns:1fr 1fr;border:2px solid #fff;border-radius:8px;overflow:hidden}#lingue button{min-height:48px;padding:8px 20px;text-align:center;font-weight:800;color:#fff}#lingue button[aria-pressed=true]{background:#fff;color:var(--blu)}#lingue button:focus-visible{outline:3px solid #ffd2b5;outline-offset:-5px}
+#tav{margin-inline:calc(-1*max(16px,4vw))}
+#tav svg{touch-action:manipulation}
+#tav .el{cursor:pointer;outline:0}#tav .el .f{fill:var(--blu);stroke:#fff;stroke-width:2;stroke-linejoin:round}#tav .el .g{fill:none;stroke:#fff;stroke-width:1.5}
+#tav .el text{fill:#fff;font-weight:600;font-size:15px}#tav .el .z{fill:transparent}
+#tav .el.on .f{fill:var(--ar);stroke:#fff}#tav .el.on text{fill:#ffd2b5;font-weight:800}#tav .el:focus-visible .z{stroke:#ffd2b5;stroke-width:2}
+#cart{display:grid;grid-template-columns:1fr auto;border-top:2px solid #fff;background:var(--blu)}
+#cart>*{padding:12px max(16px,4vw)}#cart>:last-child{border-left:2px solid #fff;display:grid;align-content:center;font-weight:600;padding-inline:16px}
+#cart b{font-size:21px;font-weight:800;display:block;line-height:1.2}
+#via{display:grid;gap:12px;padding-block:14px 26px}#via .sec{border-color:#fff;color:#fff}#stato{font-size:16px!important}
+@media(max-width:679px){#testa p[data-testo]{display:none}}
+@media(min-width:680px){#testa .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto auto auto 1fr;padding-block:44px 0}#testa h1{font-size:clamp(38px,5.6vw,64px)}#testa p{font-size:clamp(17px,1.8vw,20px)}#tav{margin:0;grid-row:1/6;grid-column:2}#lingue{justify-self:start;min-width:260px}#cart{border-inline:2px solid #fff}#cart>:first-child{padding-inline:20px}#testa claude-share{justify-self:start}#via{align-content:end;padding-bottom:44px}}@media(min-width:900px){#via button{justify-self:start;min-width:300px}}
+</style>
+<div id="testa"><div class="wrap">
+  <h1 data-testo="{Nome} in cantiere">Inglese in cantiere</h1>
+  <p data-testo="{Nome} tecnico per ingegneri civili, partendo dall’italiano.">Inglese tecnico per ingegneri civili, partendo dall’italiano.</p>
+  <div id="lingue" role="group" aria-label="Lingua da imparare"><button data-lingua="en" aria-pressed="true">Inglese</button><button data-lingua="sv" aria-pressed="false">Svedese</button></div>
+  <div id="tav">
+    <svg viewBox="0 0 400 296" role="group" aria-label="Sezione di un cantiere: tocca una parte per sentirne il nome">
+      <defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" stroke-opacity=".16"/></pattern><pattern id="te" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V10" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/></pattern></defs>
+      <rect width="400" height="296" fill="url(#gr)"/>
+      <path d="M0 200H258L274 262H330L346 200H400V212H356L340 274H264L248 212H0Z" fill="url(#te)"/>
+      <path d="M0 200H258M346 200H400" stroke="#fff" stroke-width="2.5" fill="none"/>
+      <path d="M29 52V38M35 52V38M101 52V38M107 52V38M179 52V38M185 52V38" stroke="#fff" stroke-width="1.5"/>
+      <g class="el" data-v="crane" role="button" tabindex="0" aria-label="una gru"><path class="f" d="M212 200V30H222V200ZM196 206V200H238V206ZM150 22H392V30H150ZM156 30H178V46H156ZM211 22L217 6L223 22Z"/><path class="g" d="M212 48L222 62L212 76L222 90L212 104L222 118L212 132L222 146L212 160L222 174L212 188M217 6L158 22M217 6L386 22M240 30L250 22L260 30L270 22L280 30L290 22L300 30L310 22L320 30L330 22L340 30L350 22L360 30L370 22L380 30M302 30V96M226 64H236"/><text x="240" y="69">crane</text><rect class="z" x="206" y="40" width="80" height="50"/></g>
+      <g class="el" data-v="column" role="button" tabindex="0" aria-label="un pilastro"><path class="f" d="M26 52H38V92H26ZM98 52H110V92H98ZM176 52H188V92H176ZM26 118H38V214H26ZM98 118H110V214H98ZM176 118H188V214H176Z"/><path class="g" d="M110 166H115"/><text x="118" y="171" style="font-size:14px">column</text><rect class="z" x="94" y="142" width="82" height="48"/></g>
+      <g class="el" data-v="slab" role="button" tabindex="0" aria-label="una soletta"><path class="f" d="M12 92H202V102H12Z"/><path class="g" d="M143 92V82"/><text x="143" y="76" text-anchor="middle">slab</text><rect class="z" x="116" y="54" width="56" height="46"/></g>
+      <g class="el" data-v="beam" role="button" tabindex="0" aria-label="una trave"><path class="f" d="M20 102H194V118H20Z"/><path class="g" d="M68 118V132"/><text x="68" y="147" text-anchor="middle">beam</text><rect class="z" x="42" y="104" width="52" height="50"/></g>
+      <g class="el" data-v="foundation" role="button" tabindex="0" aria-label="una fondazione"><path class="f" d="M12 214H52V230H12ZM84 214H124V230H84ZM162 214H202V230H162Z"/><path class="g" d="M104 230V246"/><text x="104" y="262" text-anchor="middle">foundation</text><rect class="z" x="54" y="226" width="100" height="46"/></g>
+      <g class="el" data-v="trench" role="button" tabindex="0" aria-label="uno scavo in trincea"><path class="f" d="M258 200L274 262H330L346 200Z" style="fill-opacity:.9"/><text x="302" y="250" text-anchor="middle">trench</text><rect class="z" x="262" y="216" width="80" height="50"/></g>
+      <g class="el" data-v="pipe" role="button" tabindex="0" aria-label="un tubo"><path class="f" d="M262 128H342V150H262ZM254 122H266V156H254ZM338 122H350V156H338Z"/><path class="g" d="M302 96L274 122M302 96L330 122M344 118L352 110"/><text x="354" y="108">pipe</text><rect class="z" x="250" y="92" width="146" height="70"/></g>
+    </svg>
+    <div id="cart"><div id="dice" aria-live="polite"><b>Tocca una parte</b>del disegno e ascolta il nome.</div><div>Tavola 1<br>Sezione</div></div>
+  </div>
+  <div id="via"><p id="stato">Cento lezioni da otto minuti. Si parte da zero.</p><button class="pri" id="continua">Inizia: 1.1 Le macchine</button><button class="sec" id="vairip" hidden></button></div>
+</div></div>
+
+<style>
+#unita details{border-bottom:1px solid var(--linea)}#unita summary,#unita button{display:grid;grid-template-columns:92px 1fr auto;gap:14px;align-items:center;width:100%;padding:12px 0;cursor:pointer;list-style:none}
+#unita summary::-webkit-details-marker{display:none}#unita summary span{color:var(--sec)}#unita summary b{display:block;color:var(--ink);font-size:21px;font-weight:800;line-height:1.2}
+#unita svg{border-radius:6px}#unita em{font-style:normal;font-weight:600;color:var(--az);white-space:nowrap}#unita .fatta em{color:var(--ok)}
+#unita ol{list-style:none;margin:0 0 14px;padding:0 0 0 14px;border-left:4px solid var(--ar)}#unita button{grid-template-columns:72px 1fr auto;border-top:1px solid var(--linea)}#unita button span span{color:var(--sec);font-size:15px}#unita h3{font-size:18px}
+#unita h2+details{border-top:2px solid var(--az)}#unita details+h2{margin-top:32px}
+#corso .due{padding-block:24px 32px}#corso .due h2{margin-bottom:6px}#unita{margin-top:24px}
+#corso small{display:block;color:var(--sec);font-size:14px;margin-top:18px}
+#vaguida{display:block;margin-top:18px;text-decoration:none}
+@media(min-width:900px){#corso .due{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-block:44px}#unita{margin-top:0}}
+</style>
+<div class="wrap due">
+  <div><h2>Il corso</h2><p class="muto" data-testo="Venti unità di {nome} di cantiere: {parole} parole, 300 frasi e 300 risposte da dialogo. Comincia dove vuoi.">Venti unità di inglese di cantiere: 581 parole, 300 frasi e 300 risposte da dialogo. Comincia dove vuoi.</p><a class="sec" id="vaguida" href="#pronuncia" hidden>Come si legge lo svedese</a><small data-testo="Disegni originali. Pittogrammi Phosphor. Voci generate al computer con {voci}.">Disegni originali. Pittogrammi Phosphor. Voci generate al computer con Kokoro.</small></div>
+  <div id="unita"><h2>Livello A1</h2>
+    <details data-u="1"><summary><span class="d" data-d="excavator"></span><span>Unità 1<b>In cantiere</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="2"><summary><span class="d" data-d="sacco"></span><span>Unità 2<b>I materiali</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="3"><summary><span class="d" data-d="ponte:all"></span><span>Unità 3<b>Le strutture</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="4"><summary><span class="d" data-d="box:volume"></span><span>Unità 4<b>Numeri e misure</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="5"><summary><span class="d" data-d="pos:inside"></span><span>Unità 5<b>Posizioni e forme</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="6"><summary><span class="d" data-d="tav:plan"></span><span>Unità 6<b>Disegni e scale</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="7"><summary><span class="d" data-d="gantt:all"></span><span>Unità 7<b>Orari e programma</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="8"><summary><span class="d" data-d="i:identification-badge"></span><span>Unità 8<b>Presentarsi e ruoli</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="9"><summary><span class="d" data-d="i:cloud-rain"></span><span>Unità 9<b>Clima e ritardi</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="10"><summary><span class="d" data-d="i:phone-call"></span><span>Unità 10<b>Telefono e messaggi</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <h2>Livello A2</h2>
+    <details data-u="11"><summary><span class="d" data-d="terra:fill"></span><span>Unità 11<b>Movimento di terra</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="12"><summary><span class="d" data-d="tubo:valve"></span><span>Unità 12<b>Tubi e drenaggio</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="13"><summary><span class="d" data-d="str:lane"></span><span>Unità 13<b>Strade</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="14"><summary><span class="d" data-d="cas:all"></span><span>Unità 14<b>Calcestruzzo e casseri</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="15"><summary><span class="d" data-d="topo:station"></span><span>Unità 15<b>Topografia</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="16"><summary><span class="d" data-d="comp:total"></span><span>Unità 16<b>Computi e costi</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="17"><summary><span class="d" data-d="i:users-four"></span><span>Unità 17<b>Riunioni</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="18"><summary><span class="d" data-d="i:envelope"></span><span>Unità 18<b>Email e rapporti</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="19"><summary><span class="d" data-d="i:hard-hat"></span><span>Unità 19<b>Sicurezza</b></span><em>5 lezioni</em></summary><ol></ol></details>
+    <details data-u="20"><summary><span class="d" data-d="i:briefcase"></span><span>Unità 20<b>Colloquio e viaggi</b></span><em>5 lezioni</em></summary><ol></ol></details></div>
+</div>
+</section>
+
+<style>
+.pag{padding-block:24px 32px;display:grid;gap:18px;max-width:760px}
+.righe{list-style:none;margin:0;padding:0}
+.righe li{display:grid;grid-template-columns:84px 1fr 48px;gap:4px 14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--linea)}
+.righe svg{border-radius:6px}.righe b{font-size:19px;font-weight:800}.righe small{grid-column:1/-1;font-size:15px;color:var(--sec)}
+.suona{width:48px;height:48px;border-radius:50%;background:var(--su);color:var(--az);display:grid;place-items:center}.suona svg{width:24px}
+#cerca,#quale{width:100%;font:inherit;color:inherit;min-height:48px;border:2px solid var(--linea);border-radius:8px;background:var(--bg);padding:8px 14px}
+</style>
+<style>
+.reg{border-top:2px solid var(--linea);padding-top:16px;display:grid;gap:10px}.reg h3{font-size:24px}#regole i{font-style:normal;font-weight:700}
+.es{display:flex;flex-wrap:wrap;gap:8px}.es button{display:grid;grid-template-columns:20px auto;gap:0 10px;align-items:center;min-height:56px;padding:8px 14px 8px 12px;border:2px solid var(--linea);border-radius:8px}.es button.on{border-color:var(--ar)}
+.es svg{grid-row:1/3;color:var(--az)}.es b{font-size:17px;line-height:1.25}.es span+span,.es .leg{font-size:15px;color:var(--sec);line-height:1.25}.leg b{font-weight:800;font-size:inherit;color:var(--ink)}
+</style>
+<section id="pronuncia" class="wrap pag" hidden><h2>Come si legge lo svedese</h2><p>Lo svedese non si legge come si scrive. Queste regole bastano per quasi tutte le parole del corso. Tocca un esempio per sentirlo.</p><div id="regole" class="pag" style="padding:0"></div><a class="sec" href="#corso" style="text-decoration:none">Torna al corso</a></section>
+
+<section id="ripasso" class="wrap pag" hidden><h2>Ripasso</h2><p id="ripTesto"></p><button class="pri" id="ripVia"></button><ul class="righe" id="ripLista"></ul></section>
+<section id="glossario" class="wrap pag" hidden><h2>Glossario</h2><label for="cerca" data-testo="Cerca in italiano o in {nome}">Cerca in italiano o in inglese</label><input id="cerca" type="search" autocomplete="off" placeholder="trave, pipe, scavo…"><label for="quale">Oppure scegli un’unità</label><select id="quale"></select><ul class="righe" id="gloLista"></ul></section>
+
+<style>
+#scene{display:grid;gap:0}#scene button{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linea)}#scene svg{border-radius:6px}
+#chat{display:grid;gap:14px}#capo{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}#capo svg{border-radius:6px}
+#bolle{display:grid;gap:10px;align-content:start}
+.b{max-width:86%;padding:10px 14px;border-radius:12px 12px 12px 2px;background:var(--su);display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;justify-self:start;overflow-wrap:anywhere}.b.io{justify-self:end;background:var(--blu);color:#fff;border-radius:12px 12px 2px 12px}.b .suona{background:var(--bg);width:44px;height:44px}
+#manda{display:grid;grid-template-columns:1fr auto auto;gap:8px}#manda input{min-height:52px;border:2px solid var(--linea);border-radius:8px;background:var(--bg);padding:8px 14px}
+#corr{display:grid;gap:14px}#corr div{border-top:2px solid var(--linea);padding-top:10px}#corr s{color:var(--sec)}#corr b{font-size:18px}
+</style>
+<section id="dialoghi" class="wrap pag" hidden>
+  <div id="scelta" class="pag" style="padding:0"><h2>Dialoghi con l’IA</h2><p data-testo="Scrivi in {nome} a un collega di cantiere. Risponde con frasi semplici. Alla fine ricevi fino a tre correzioni in italiano.">Scrivi in inglese a un collega di cantiere. Risponde con frasi semplici. Alla fine ricevi fino a tre correzioni in italiano.</p><p id="noIA" class="muto" hidden>Qui la conversazione con l’IA non è disponibile: di norma funziona solo dall’account Claude di chi ha creato l’app. Lezioni, ripasso e glossario funzionano normalmente.</p><div id="scene"></div></div>
+  <div id="chat" hidden><button class="sec" id="lascia">Tutti i dialoghi</button><div id="capo"></div><div id="bolle" aria-live="polite"></div>
+    <form id="manda"><input id="msg" lang="en" autocomplete="off" autocapitalize="sentences" placeholder="Scrivi in inglese" aria-label="Il tuo messaggio in inglese"><button type="button" class="sec" id="mic" hidden>Parla</button><button class="pri">Invia</button></form>
+    <div id="tasti"></div><p class="muto" id="aiuto" data-testo="Per parlare, usa il microfono della tastiera impostata in {nome}.">Per parlare, usa il microfono della tastiera impostata in inglese.</p>
+    <button class="sec" id="correggi" hidden>Finisci e correggi</button><div id="corr"></div></div>
+</section>
+</main>
+
+<style>
+#nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-top:2px solid var(--az);z-index:2}
+#nav a{display:grid;justify-items:center;gap:2px;padding:9px 2px 10px;min-height:58px;color:var(--sec);text-decoration:none;font-weight:600;font-size:14px}#nav a[aria-current]{color:var(--az);font-weight:800}#nav svg{width:24px}
+</style>
+<nav id="nav" aria-label="Menu principale">
+  <a href="#corso" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21H21M5 21V9M12 21V9M19 21V9M3 9H21M5 9L12 4L19 9"/></svg>Corso</a>
+  <a href="#ripasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12A8 8 0 1 1 17 5.8M20 3V8H15"/></svg><span id="navRip">Ripasso</span></a>
+  <a href="#glossario"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4H17A2 2 0 0 1 19 6V20H7A2 2 0 0 1 5 18ZM9 9H15M9 13H15"/></svg>Glossario</a>
+</nav>
+
+<style>
+#foglio{position:fixed;inset:0;height:100dvh;background:var(--bg);display:grid;grid-template-rows:auto 1fr auto;z-index:9}
+#barra{background:var(--blu);color:#fff;display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;padding:6px max(12px,4vw)}
+#barra button{width:48px;height:48px;font-size:22px;text-align:center}#barra div{height:10px;border:1.5px solid #fff;border-radius:2px}#barra i{display:block;height:100%;background:var(--ar);transition:width .25s}#barra span{font-weight:600;white-space:nowrap}
+#corpo{overflow:auto;padding:20px max(16px,4vw);outline:0}#corpo>*{max-width:660px;margin-inline:auto}#corpo h2{margin-bottom:16px;font-size:26px}
+#piede{border-top:2px solid var(--linea);padding:12px max(16px,4vw) max(12px,env(safe-area-inset-bottom,0px))}#piede>*{max-width:660px;margin-inline:auto}#piede .pri{width:100%;display:block}
+#esito{padding-bottom:10px}#esito:empty{padding:0}#esito strong{font-weight:800;font-size:19px}#esito.ok strong{color:var(--ok)}#esito.no strong{color:var(--no)}#esito p{margin-top:2px}#esito .n{margin-top:6px}#esito button{color:var(--az);font-weight:800;text-decoration:underline;min-height:44px}
+.audio{display:flex;gap:10px;margin-bottom:18px!important}.audio button{flex:1;min-height:56px;border-radius:8px;font-weight:800;display:flex;gap:10px;align-items:center;justify-content:center;background:var(--su);color:var(--az)}.audio button:first-child{background:var(--blu);color:#fff}.audio svg{width:26px}
+.q{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.q button{border:2px solid var(--linea);border-radius:10px;overflow:hidden;display:block;position:relative;background:var(--bg)}.q button>span{display:block;padding:8px 12px 10px;min-height:46px;line-height:1.25}.q b{display:block;font-size:18px}
+.q .g,.o .g{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok)}.q .x,.o .x{border-color:var(--no);box-shadow:0 0 0 2px var(--no)}
+.q .g::after,.q .x::after,.o .g::after,.o .x::after{content:"✓";position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:#0a6a43;color:#fff;font-weight:800;display:grid;place-items:center}.q .x::after,.o .x::after{content:"✕";background:#b0101f}
+.o{display:grid;gap:10px;margin-top:16px!important}.o button{position:relative;min-height:56px;padding:12px 48px 12px 16px;border:2px solid var(--linea);border-radius:10px;font-size:18px;font-weight:600}
+.o .g::after,.o .x::after{top:50%;translate:0 -50%}
+.fig{max-width:400px!important}.fig svg{border-radius:10px}.mini{max-width:660px!important}.mini svg{width:200px}
+.riga{min-height:64px;border-bottom:3px solid var(--az);display:flex;flex-wrap:wrap;gap:8px;padding-bottom:10px;align-content:end}.pezzi{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px!important}
+.riga button,.pezzi button{min-height:48px;padding:8px 16px;border-radius:8px;border:2px solid var(--az);font-size:18px;font-weight:600;background:var(--bg)}.pezzi button:disabled{opacity:.25;cursor:default}
+.frase{font-size:22px;font-weight:600;line-height:1.9;margin-top:16px!important}.frase input{width:6em;min-height:46px;font-weight:800;text-align:center;border:0;border-bottom:3px solid var(--az);background:var(--su);border-radius:6px 6px 0 0}
+#scrivi{width:100%;min-height:58px;font-size:20px;border:2px solid var(--az);border-radius:8px;background:var(--bg);padding:8px 14px}
+.tasti{display:flex;gap:8px;margin-top:12px!important}.tasti button{min-width:56px;min-height:48px;text-align:center;font-size:22px;font-weight:600;border:2px solid var(--linea);border-radius:8px;background:var(--su)}#tasti .tasti{margin-top:0!important}
+.dice{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;margin-bottom:14px!important}.dice svg{border-radius:10px}.dice p{background:var(--su);border-radius:12px;padding:12px 14px;font-size:19px;font-weight:600}.dice small{display:block;color:var(--sec);font-size:15px;font-weight:400}
+.fine{display:grid;gap:16px}.fine h2{font-size:34px!important;margin:0!important}.fine .num{font-size:19px}
+@media(min-width:700px){.q{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.fig{max-width:330px!important}}
+@media(min-width:700px) and (min-height:800px){.q4{grid-template-columns:1fr 1fr}}
+@media(max-height:700px){.fig{max-width:290px!important}#corpo{padding-block:14px}}
+</style>
+<section id="foglio" hidden aria-label="Lezione">
+  <header id="barra"><button id="chiudi" aria-label="Chiudi la lezione">✕</button><div><i style="width:0"></i></div><span id="conta"></span></header>
+  <div id="corpo" tabindex="-1"></div>
+  <footer id="piede"><div id="esito" role="status"></div><button class="pri" id="va">Continua</button></footer>
+</section>
+
+<script>
+// Il vecchio indirizzo manda qui i progressi dopo «#p=»: si uniscono a quelli già salvati su questo apparecchio.
+{
+  const CHIAVE = 'inglese-cantiere-v1', h = location.hash;
+  if (h.startsWith('#p=')) {
+    try {
+      const arrivo = JSON.parse(decodeURIComponent(h.slice(3))), qui = JSON.parse(localStorage.getItem(CHIAVE) || '{}');
+      const buono = (g, k, v) => /^[a-z0-9]+$/i.test(k) && v && Number.isFinite(v.t) && (g === 'scelte' ? ['en', 'sv'].includes(v.v) : /^\d{4}-\d\d-\d\d$/.test(v.d));
+      for (const g of ['lez', 'carte', 'scelte']) { qui[g] = qui[g] || {}; for (const [k, v] of Object.entries(arrivo[g] || {})) if (buono(g, k, v) && !(qui[g][k]?.t >= v.t)) qui[g][k] = v; }
+      localStorage.setItem(CHIAVE, JSON.stringify(qui));
+    } catch {}
+    history.replaceState(null, '', location.pathname);
+  }
+}
+</script>
+<script src="disegni.js"></script>
+<script src="icone.js"></script>
+<script src="disegni2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
