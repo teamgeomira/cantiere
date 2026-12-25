@@ -1,0 +1,280 @@
+# 1|vida|Trámites y papeles
+- En la oficina pública
+el organismo público|en myndighet|government agency|Es un organismo público del Estado.|Det är en statlig myndighet.|It's a government agency.
+el asunto (caso)|ett ärende|matter|¿De qué asunto se trata?|Vad gäller ert ärende?|What matter is this about?
+la solicitud|en ansökan|application|Tu solicitud está incompleta.|Din ansökan är inte komplett.|Your application is not complete.
+solicitar|att ansöka om|to apply for|Quiero solicitar un permiso de trabajo.|Jag vill ansöka om arbetstillstånd.|I want to apply for a work permit.
+el permiso de residencia|ett uppehållstillstånd|residence permit|Mi permiso de residencia vale dos años.|Mitt uppehållstillstånd gäller i två år.|My residence permit is valid for two years.
+la ciudadanía|ett medborgarskap|citizenship|Tiene doble ciudadanía.|Hon har dubbelt medborgarskap.|She has dual citizenship.
+el ciudadano|en medborgare|citizen|Todos los ciudadanos pueden votar.|Alla medborgare får rösta.|All citizens can vote.
+el número personal|ett personnummer|personal ID number|Escriba aquí su número personal.|Skriv ditt personnummer här.|Write your personal ID number here.
+el documento de identidad|en legitimation|ID|¿Lleva un documento de identidad?|Har du med dig legitimation?|Did you bring your ID?
+el número de turno|en nummerlapp|queue ticket|Tome un número de turno y espere.|Ta en nummerlapp och vänta.|Take a queue ticket and wait.
+- Decisiones y plazos
+la partida de nacimiento|ett födelsebevis|birth certificate|Necesitan tu partida de nacimiento.|De behöver ditt födelsebevis.|They need your birth certificate.
+válido|giltig|valid|El pasaporte ya no es válido.|Passet är inte giltigt längre.|The passport is no longer valid.
+caducar|att gå ut|to expire|Mi tarjeta caduca en mayo.|Mitt kort går ut i maj.|My card expires in May.
+renovar|att förnya|to renew|Tienes que renovar el contrato.|Du måste förnya kontraktet.|You have to renew the contract.
+la decisión|ett beslut|decision|Recibimos la decisión por correo.|Vi fick beslutet med posten.|We received the decision by mail.
+aprobar|att godkänna|to approve|Han aprobado la solicitud.|De har godkänt ansökan.|They have approved the application.
+rechazar|att avslå|to reject|El municipio rechazó la solicitud.|Kommunen avslog ansökan.|The municipality rejected the application.
+recurrir|att överklaga|to appeal|Puedes recurrir en tres semanas.|Du kan överklaga inom tre veckor.|You can appeal within three weeks.
+el derecho|en rättighet|right|Conoce tus derechos y pregunta.|Känn till dina rättigheter och fråga.|Know your rights and ask.
+la obligación|en skyldighet|obligation|Es una obligación legal.|Det är en laglig skyldighet.|It's a legal obligation.
+- Hacer gestiones
+entregar|att lämna in|to hand in|Entregué los papeles ayer.|Jag lämnade in papperen i går.|I handed in the papers yesterday.
+tramitar|att handlägga|to process|Tardan un mes en tramitar el asunto.|Det tar en månad att handlägga ärendet.|It takes a month to process the case.
+el tramitador|en handläggare|case officer|Mi tramitadora me llamó hoy.|Min handläggare ringde i dag.|My case officer called today.
+exigir|att kräva|to require|El trabajo exige experiencia.|Jobbet kräver erfarenhet.|The job requires experience.
+cumplir|att uppfylla|to fulfill|Cumples todas las condiciones.|Du uppfyller alla villkor.|You fulfill all the conditions.
+el requisito|ett krav|requirement|¿Cuáles son los requisitos?|Vilka är kraven?|What are the requirements?
+informar|att informera|to inform|Nos informaron demasiado tarde.|De informerade oss för sent.|They informed us too late.
+corregir|att rätta|to correct|Hay que corregir la dirección.|Adressen måste rättas.|The address must be corrected.
+retrasarse|att bli försenad|to be delayed|La respuesta se ha retrasado.|Svaret har blivit försenat.|The answer has been delayed.
+dirigirse a|att vända sig till|to contact|Diríjase a la recepción.|Vänd dig till receptionen.|Please contact the reception.
+- Vivir en Suecia
+registrar el domicilio|att folkbokföra sig|to register as a resident|Tienes que registrar tu domicilio en un mes.|Du måste folkbokföra dig inom en månad.|You have to register as a resident within a month.
+la agencia tributaria|Skatteverket|tax agency|Llamé a la agencia tributaria.|Jag ringde Skatteverket.|I called the tax agency.
+la seguridad social|Försäkringskassan|social insurance agency|La seguridad social paga la baja.|Försäkringskassan betalar sjukpenningen.|The social insurance agency pays sick pay.
+la oficina de empleo|Arbetsförmedlingen|employment office|Tengo una cita en la oficina de empleo.|Jag har en tid på Arbetsförmedlingen.|I have an appointment at the employment office.
+el municipio|en kommun|municipality|El municipio construye una escuela.|Kommunen bygger en skola.|The municipality is building a school.
+la región|en region|region|La sanidad depende de la región.|Vården sköts av regionen.|Health care is run by the region.
+el intérprete|en tolk|interpreter|¿Puedo tener un intérprete?|Kan jag få en tolk?|Can I have an interpreter?
+la ayuda económica|ett bidrag|benefit|Reciben una ayuda económica para la vivienda.|De får bidrag till hyran.|They get a housing benefit.
+la mudanza|en flytt|move|La mudanza es el sábado.|Flytten är på lördag.|The move is on Saturday.
+inmigrar|att invandra|to immigrate|Mis abuelos inmigraron en los setenta.|Mina morföräldrar invandrade på sjuttiotalet.|My grandparents immigrated in the seventies.
+- Gestiones por internet
+la página web|en webbplats|website|Toda la información está en la página web.|All information finns på webbplatsen.|All the information is on the website.
+iniciar sesión|att logga in|to log in|No puedo iniciar sesión.|Jag kan inte logga in.|I can't log in.
+cerrar sesión|att logga ut|to log out|No olvides cerrar sesión.|Glöm inte att logga ut.|Don't forget to log out.
+el usuario|en användare|user|El sistema tiene mil usuarios.|Systemet har tusen användare.|The system has a thousand users.
+el código|en kod|code|Te mandan un código al celular.|Du får en kod till mobilen.|They send a code to your phone.
+la casilla|en ruta|box|Marca la primera casilla.|Kryssa i den första rutan.|Check the first box.
+el botón|en knapp|button|Pulsa el botón verde.|Tryck på den gröna knappen.|Press the green button.
+hacer clic|att klicka|to click|Haz clic en el enlace.|Klicka på länken.|Click on the link.
+el servicio|en tjänst|service|El servicio es gratis.|Tjänsten är gratis.|The service is free.
+los datos personales|personuppgifter|personal data|Protegemos tus datos personales.|Vi skyddar dina personuppgifter.|We protect your personal data.
+# 2|vida|La escuela y los hijos
+- La escuela
+la guardería|en förskola|preschool|La guardería abre a las siete.|Förskolan öppnar klockan sju.|The preschool opens at seven.
+el alumno|en elev|pupil|Hay veinte alumnos en la clase.|Det går tjugo elever i klassen.|There are twenty pupils in the class.
+la clase|en klass|class|Van a la misma clase.|De går i samma klass.|They are in the same class.
+la lección|en lektion|lesson|La lección dura una hora.|Lektionen är en timme lång.|The lesson is one hour long.
+la asignatura|ett skolämne|school subject|¿Qué asignatura te gusta más?|Vilket skolämne gillar du mest?|Which school subject do you like best?
+las matemáticas|matematik|math|Es bueno en matemáticas.|Han är bra på matematik.|He's good at math.
+los deberes|en läxa|homework|¿Has hecho los deberes?|Har du gjort läxan?|Have you done your homework?
+el examen|ett prov|test|Mañana tenemos examen.|I morgon har vi prov.|We have a test tomorrow.
+la nota|ett betyg|grade|Ha sacado buenas notas.|Hon har fått bra betyg.|She got good grades.
+el patio del colegio|en skolgård|schoolyard|Los niños juegan en el patio del colegio.|Barnen leker på skolgården.|The children play in the schoolyard.
+- Estudiar
+la educación|en utbildning|education|Tiene una buena educación técnica.|Hon har en bra teknisk utbildning.|She has a good technical education.
+la universidad|ett universitet|university|Estudia en la universidad de Lund.|Hon studerar vid Lunds universitet.|She studies at Lund University.
+el bachillerato|ett gymnasium|high school|El bachillerato dura tres años.|Gymnasiet är tre år.|High school is three years.
+estudiar|att studera|to study|Estudio sueco por las tardes.|Jag studerar svenska på kvällarna.|I study Swedish in the evenings.
+aprobar un examen|att klara|to pass|Aprobé el examen a la primera.|Jag klarade provet på första försöket.|I passed the test on the first try.
+reprobar|att bli underkänd|to fail|Reprobó física.|Han blev underkänd i fysik.|He failed physics.
+el título|en examen|degree|Se sacó el título de ingeniera.|Hon tog examen som ingenjör.|She got her engineering degree.
+la investigación|forskning|research|La investigación cuesta dinero.|Forskning kostar pengar.|Research costs money.
+el conocimiento|en kunskap|knowledge|El conocimiento no pesa.|Kunskap väger ingenting.|Knowledge weighs nothing.
+practicar|att öva|to practice|Tienes que practicar cada día.|Du måste öva varje dag.|You have to practice every day.
+- Criar a los hijos
+criar|att uppfostra|to raise|No es fácil criar a los hijos.|Det är inte lätt att uppfostra barn.|It's not easy to raise children.
+cuidar|att ta hand om|to take care of|Mi padre cuida a los niños.|Min pappa tar hand om barnen.|My dad takes care of the kids.
+el permiso parental|föräldraledighet|parental leave|El permiso parental es largo.|Föräldraledigheten är lång.|The parental leave is long.
+la niñera|en barnvakt|babysitter|Necesitamos una niñera el viernes.|Vi behöver en barnvakt på fredag.|We need a babysitter on Friday.
+el pañal|en blöja|diaper|Hay que cambiarle el pañal.|Hon behöver byta blöja.|She needs a new diaper.
+el cochecito|en barnvagn|stroller|El cochecito no cabe en el ascensor.|Barnvagnen får inte plats i hissen.|The stroller doesn't fit in the elevator.
+el juguete|en leksak|toy|Recoge tus juguetes.|Plocka upp dina leksaker.|Pick up your toys.
+el cuento|en saga|fairy tale|Le leo un cuento cada noche.|Jag läser en saga för henne varje kväll.|I read her a fairy tale every night.
+el parque infantil|en lekplats|playground|Nos vemos en el parque infantil.|Vi ses på lekplatsen.|See you at the playground.
+la infancia|en barndom|childhood|Tuve una infancia feliz.|Jag hade en lycklig barndom.|I had a happy childhood.
+- Normas y peleas
+permitir|att tillåta|to allow|No permitimos celulares en clase.|Vi tillåter inte mobiler i klassrummet.|We don't allow phones in class.
+prohibir|att förbjuda|to ban|Han prohibido fumar en el patio.|De har förbjudit rökning på gården.|They have banned smoking in the yard.
+obedecer|att lyda|to obey|El perro no obedece.|Hunden lyder inte.|The dog doesn't obey.
+pelearse|att bråka|to fight|Los hermanos se pelean a menudo.|Syskonen bråkar ofta.|The siblings often fight.
+el castigo|ett straff|punishment|El castigo me parece injusto.|Jag tycker att straffet är orättvist.|I think the punishment is unfair.
+animar|att uppmuntra|to encourage|La maestra anima a todos.|Läraren uppmuntrar alla.|The teacher encourages everyone.
+portarse bien|att uppföra sig|to behave|Pórtate bien en la mesa.|Uppför dig vid bordet.|Behave at the table.
+el acoso escolar|mobbning|bullying|La escuela trabaja contra el acoso.|Skolan arbetar mot mobbning.|The school works against bullying.
+la reunión de padres|ett föräldramöte|parents' meeting|La reunión de padres es el martes.|Föräldramötet är på tisdag.|The parents' meeting is on Tuesday.
+la confianza|ett förtroende|trust|Hace falta confianza entre nosotros.|Det behövs förtroende mellan oss.|We need trust between us.
+- Crecer
+crecer|att växa upp|to grow up|Crecí en un pueblo pequeño.|Jag växte upp i en liten by.|I grew up in a small village.
+el adolescente|en tonåring|teenager|Los adolescentes duermen mucho.|Tonåringar sover mycket.|Teenagers sleep a lot.
+el adulto|en vuxen|adult|Los adultos pagan la entrada.|Vuxna betalar inträde.|Adults pay an entrance fee.
+el jubilado|en pensionär|retiree|Mi abuelo es jubilado.|Min morfar är pensionär.|My grandfather is a retiree.
+la boda|ett bröllop|wedding|La boda será en junio.|Bröllopet blir i juni.|The wedding will be in June.
+casarse|att gifta sig|to get married|Se casaron en el ayuntamiento.|De gifte sig i stadshuset.|They got married at city hall.
+divorciarse|att skilja sig|to get divorced|Sus padres se divorciaron.|Hennes föräldrar skilde sig.|Her parents got divorced.
+el sueño (ilusión)|en dröm|dream|Su sueño es ser arquitecta.|Hennes dröm är att bli arkitekt.|Her dream is to become an architect.
+el futuro|en framtid|future|Nadie conoce el futuro.|Ingen känner till framtiden.|Nobody knows the future.
+la herencia|ett arv|inheritance|La casa es una herencia de mi tía.|Huset är ett arv efter min moster.|The house is an inheritance from my aunt.
+# 3|vida|Dinero, banco e impuestos
+- En el banco
+la cuenta bancaria|ett konto|account|Quiero abrir una cuenta.|Jag vill öppna ett konto.|I want to open an account.
+la transferencia|en överföring|transfer|La transferencia tarda un día.|Överföringen tar en dag.|The transfer takes one day.
+ahorrar|att spara pengar|to save money|Ahorramos dinero para una casa.|Vi sparar pengar till ett hus.|We're saving money for a house.
+los ahorros|ett sparande|savings|Mis ahorros son pequeños.|Mitt sparande är litet.|My savings are small.
+el préstamo|ett lån|loan|Pidieron un préstamo al banco.|De tog ett lån på banken.|They took out a loan at the bank.
+la hipoteca|ett bolån|mortgage|La hipoteca es a treinta años.|Bolånet är på trettio år.|The mortgage is for thirty years.
+los intereses|en ränta|interest rate|Han subido los intereses.|Räntan har gått upp.|The interest rate has gone up.
+la deuda|en skuld|debt|No tengo deudas.|Jag har inga skulder.|I have no debts.
+sacar dinero|att ta ut pengar|to withdraw money|¿Dónde puedo sacar dinero?|Var kan jag ta ut pengar?|Where can I withdraw money?
+el cajero automático|en bankomat|ATM|El cajero está en la esquina.|Bankomaten ligger vid hörnet.|The ATM is on the corner.
+- Pagar y cobrar
+la cuota mensual|en månadsavgift|monthly fee|La cuota mensual incluye el agua.|Månadsavgiften inkluderar vatten.|The monthly fee includes water.
+el gasto|en utgift|expense|Tenemos muchos gastos este mes.|Vi har många utgifter den här månaden.|We have a lot of expenses this month.
+el ingreso|en inkomst|income|Sus ingresos cambian de un mes a otro.|Hans inkomst varierar från månad till månad.|His income varies from month to month.
+la nómina|en lönespecifikation|pay slip|La nómina llega por correo electrónico.|Lönespecifikationen kommer via mejl.|The pay slip comes by email.
+el presupuesto|en budget|budget|Nos ceñimos al presupuesto.|Vi håller oss till budgeten.|We stick to the budget.
+permitirse|att ha råd med|to afford|No nos podemos permitir un carro.|Vi har inte råd med en bil.|We can't afford a car.
+deber dinero|att vara skyldig|to owe|Me debes cien coronas.|Du är skyldig mig hundra kronor.|You owe me a hundred kronor.
+devolver el dinero|att betala tillbaka|to pay back|Te lo devuelvo el viernes.|Jag betalar tillbaka på fredag.|I'll pay you back on Friday.
+prestar|att låna ut|to lend|¿Me prestas tu carro?|Kan du låna ut din bil till mig?|Can you lend me your car?
+pedir prestado|att låna|to borrow|Pedí prestado un taladro.|Jag lånade en borr.|I borrowed a drill.
+- Comprar mejor
+la oferta|ett erbjudande|offer|La oferta vale hasta el domingo.|Erbjudandet gäller till söndag.|The offer is valid until Sunday.
+el descuento|en rabatt|discount|Los estudiantes tienen descuento.|Studenter får rabatt.|Students get a discount.
+las rebajas|en rea|sale|Compré el abrigo en las rebajas.|Jag köpte kappan på rea.|I bought the coat on sale.
+comparar|att jämföra|to compare|Compara los precios antes de comprar.|Jämför priserna innan du köper.|Compare prices before you buy.
+la garantía|en garanti|warranty|La garantía dura tres años.|Garantin gäller i tre år.|The warranty lasts three years.
+cambiar una compra|att byta ut|to exchange|Quiero cambiar esta camisa.|Jag vill byta ut den här skjortan.|I want to exchange this shirt.
+devolver una compra|att lämna tillbaka|to return|Devolví los zapatos.|Jag lämnade tillbaka skorna.|I returned the shoes.
+el cambio (monedas)|växel|change|Quédese con el cambio.|Behåll växeln.|Keep the change.
+la calidad|en kvalitet|quality|La calidad es mejor que el precio.|Kvaliteten är bättre än priset.|The quality is better than the price.
+de segunda mano|begagnad|used|Compramos un sofá de segunda mano.|Vi köpte en begagnad soffa.|We bought a used sofa.
+- Impuestos y seguros
+el impuesto|en skatt|tax|Pagamos el impuesto cada mes.|Vi betalar skatt varje månad.|We pay tax every month.
+la declaración de impuestos|en deklaration|tax return|Hay que entregar la declaración en mayo.|Deklarationen ska in i maj.|The tax return is due in May.
+la deducción|ett avdrag|deduction|Puedes hacer una deducción por viajes.|Du kan göra avdrag för resor.|You can make a deduction for travel.
+la devolución de impuestos|en skatteåterbäring|tax refund|Este año espero una devolución.|I år väntar jag på skatteåterbäring.|I'm expecting a tax refund this year.
+la pensión|en pension|pension|Su pensión es baja.|Hennes pension är låg.|Her pension is low.
+el seguro del hogar|en hemförsäkring|home insurance|El seguro del hogar es obligatorio aquí.|Hemförsäkring är ett krav här.|Home insurance is required here.
+el daño|en skada|damage|El seguro cubre el daño.|Försäkringen täcker skadan.|The insurance covers the damage.
+cubrir|att täcka|to cover|¿Qué cubre el seguro?|Vad täcker försäkringen?|What does the insurance cover?
+la indemnización|en ersättning|compensation|Recibió una indemnización.|Han fick ersättning.|He got compensation.
+la estafa|ett bedrägeri|fraud|Fue víctima de una estafa.|Hon blev utsatt för bedrägeri.|She was a victim of fraud.
+- Economía de casa
+el alquiler|en hyra|rent|El alquiler sube en enero.|Hyran höjs i januari.|The rent goes up in January.
+subir|att höja|to raise|Van a subir los precios.|De ska höja priserna.|They're going to raise prices.
+bajar|att sänka|to lower|El banco bajó los intereses.|Banken sänkte räntan.|The bank lowered the interest rate.
+el aumento|en ökning|increase|Es un aumento del tres por ciento.|Det är en ökning med tre procent.|It's an increase of three percent.
+el porcentaje|en procent|percent|Pagamos el diez por ciento.|Vi betalar tio procent.|We pay ten percent.
+el consumo|en förbrukning|consumption|Nuestro consumo de luz aumenta.|Vår förbrukning av el ökar.|Our electricity consumption is increasing.
+la suscripción|en prenumeration|subscription|Cancela la suscripción antes del viernes.|Säg upp din prenumeration före fredag.|Cancel your subscription before Friday.
+el valor|ett värde|value|El apartamento ha perdido valor.|Lägenheten har minskat i värde.|The apartment has lost value.
+invertir|att investera|to invest|Invierte un poco cada mes.|Hon investerar lite varje månad.|She invests a little every month.
+la acción|en aktie|share|Compró acciones de la empresa.|Han köpte aktier i företaget.|He bought shares in the company.
+# 4|vida|Noticias y sociedad
+- Las noticias
+el periodista|en journalist|journalist|El periodista hizo buenas preguntas.|Journalisten ställde bra frågor.|The journalist asked good questions.
+el artículo|en artikel|article|Leí un artículo sobre el clima.|Jag läste en artikel om klimatet.|I read an article about the climate.
+el titular|en rubrik|headline|El titular es exagerado.|Rubriken är överdriven.|The headline is exaggerated.
+la entrevista|en intervju|interview|La entrevista sale mañana.|Intervjun publiceras i morgon.|The interview comes out tomorrow.
+el suceso|en händelse|event|Fue un suceso muy triste.|Det var en mycket tråkig händelse.|It was a very sad event.
+según|enligt|according to|Según la policía, no hay heridos.|Enligt polisen är ingen skadad.|According to the police, no one is hurt.
+la fuente|en källa|source|¿Cuál es la fuente de la noticia?|Vad är källan till nyheten?|What is the source of the news?
+publicar|att publicera|to publish|Publicaron el informe ayer.|De publicerade rapporten i går.|They published the report yesterday.
+el programa|ett program|program|El programa empieza a las ocho.|Programmet börjar klockan åtta.|The program starts at eight.
+la publicidad|reklam|advertising|Hay demasiada publicidad en la tele.|Det är för mycket reklam på tv.|There's too much advertising on TV.
+- La política
+el gobierno|en regering|government|El gobierno presentó un plan.|Regeringen presenterade en plan.|The government presented a plan.
+el parlamento|en riksdag|parliament|El parlamento vota hoy.|Riksdagen röstar i dag.|The parliament votes today.
+las elecciones|ett val|election|Las elecciones son en septiembre.|Valet är i september.|The election is in September.
+votar|att rösta|to vote|Voté por primera vez.|Jag röstade för första gången.|I voted for the first time.
+el partido político|ett parti|party|Es miembro de un partido.|Hon är medlem i ett parti.|She's a member of a party.
+la ley|en lag|law|La ley cambia en enero.|Lagen ändras i januari.|The law changes in January.
+el primer ministro|en statsminister|prime minister|El primer ministro dimitió.|Statsministern avgick.|The prime minister resigned.
+el poder|en makt|power|El partido perdió el poder.|Partiet förlorade makten.|The party lost power.
+la manifestación|en demonstration|demonstration|Hubo una manifestación en el centro.|Det var en demonstration i centrum.|There was a demonstration downtown.
+la huelga|en strejk|strike|Los conductores están en huelga.|Förarna är i strejk.|The drivers are on strike.
+- La sociedad
+la sociedad|ett samhälle|society|Vivimos en una sociedad abierta.|Vi lever i ett öppet samhälle.|We live in an open society.
+la población|en befolkning|population|La población crece deprisa.|Befolkningen växer snabbt.|The population is growing fast.
+la igualdad|jämställdhet|gender equality|La igualdad es una meta importante.|Jämställdhet är ett viktigt mål.|Gender equality is an important goal.
+la libertad|en frihet|freedom|La libertad de prensa es básica.|Pressens frihet är grundläggande.|Freedom of the press is essential.
+el desempleo|arbetslöshet|unemployment|El desempleo ha bajado.|Arbetslösheten har minskat.|Unemployment has fallen.
+la pobreza|fattigdom|poverty|Luchan contra la pobreza.|De kämpar mot fattigdom.|They fight against poverty.
+el refugiado|en flykting|refugee|El país acogió a refugiados.|Landet tog emot flyktingar.|The country took in refugees.
+la guerra|ett krig|war|La guerra terminó hace años.|Kriget tog slut för flera år sedan.|The war ended years ago.
+la paz|en fred|peace|Todos quieren la paz.|Alla vill ha fred.|Everyone wants peace.
+el voluntario|en volontär|volunteer|Trabaja como voluntaria en verano.|Hon arbetar som volontär på sommaren.|She works as a volunteer in the summer.
+- Delitos y justicia
+el delito|ett brott|crime|El delito sigue sin resolver.|Brottet är fortfarande olöst.|The crime is still unsolved.
+la cárcel|ett fängelse|prison|Lo condenaron a dos años de cárcel.|Han dömdes till två års fängelse.|He was sentenced to two years in prison.
+el juicio|en rättegång|trial|El juicio dura una semana.|Rättegången pågår i en vecka.|The trial lasts a week.
+el abogado|en advokat|lawyer|Necesitas un buen abogado.|Du behöver en bra advokat.|You need a good lawyer.
+culpable|skyldig|guilty|Se declaró culpable.|Han erkände sig skyldig.|He pleaded guilty.
+inocente|oskyldig|innocent|Todos creen que es inocente.|Alla tror att hon är oskyldig.|Everyone thinks she's innocent.
+el testigo|ett vittne|witness|El testigo vio el carro.|Vittnet såg bilen.|The witness saw the car.
+la prueba|ett bevis|evidence|No hay pruebas suficientes.|Det finns inte tillräckligt med bevis.|There isn't enough evidence.
+la violencia|våld|violence|La violencia no resuelve nada.|Våld löser ingenting.|Violence solves nothing.
+detener|att gripa|to arrest|La policía detuvo a dos personas.|Polisen grep två personer.|The police arrested two people.
+- El mundo y el clima
+el cambio climático|en klimatförändring|climate change|El cambio climático afecta a todos.|Klimatförändringen påverkar alla.|Climate change affects everyone.
+la contaminación|en förorening|pollution|La contaminación del agua es grave.|Föroreningen av vattnet är allvarlig.|The water pollution is serious.
+la inundación|en översvämning|flood|La inundación dañó cien casas.|Översvämningen skadade hundra hus.|The flood damaged a hundred houses.
+el terremoto|en jordbävning|earthquake|El terremoto se notó en la capital.|Jordbävningen kändes i huvudstaden.|The earthquake was felt in the capital.
+el incendio forestal|en skogsbrand|forest fire|El incendio forestal duró días.|Skogsbranden varade i flera dagar.|The forest fire lasted for days.
+la crisis|en kris|crisis|Salimos más fuertes de la crisis.|Vi kom starkare ur krisen.|We came out of the crisis stronger.
+el desarrollo|en utveckling|development|El desarrollo va muy rápido.|Utvecklingen går väldigt fort.|The development is very fast.
+la causa|en orsak|cause|Investigan la causa del incendio.|De utreder orsaken till branden.|They're investigating the cause of the fire.
+la consecuencia|en konsekvens|consequence|Las consecuencias fueron graves.|Konsekvenserna blev allvarliga.|The consequences were serious.
+mundial|global|global|Es un problema mundial.|Det är ett globalt problem.|It's a global problem.
+# 5|oficina|Buscar empleo
+- La oferta de trabajo
+la vacante|en ledig tjänst|vacancy|Hay una vacante a partir de mayo.|Det finns en ledig tjänst från maj.|There's a vacancy from May.
+el anuncio de empleo|en platsannons|job ad|Vi el anuncio en internet.|Jag såg platsannonsen på nätet.|I saw the job ad online.
+buscar trabajo|att söka jobb|to look for a job|Busco trabajo desde marzo.|Jag har sökt jobb sedan mars.|I've been looking for a job since March.
+el solicitante|en sökande|applicant|Hubo cincuenta solicitantes.|Det kom femtio sökande.|There were fifty applicants.
+el empleador|en arbetsgivare|employer|Mi empleador paga el curso.|Min arbetsgivare betalar kursen.|My employer pays for the course.
+el empleado|en anställd|employee|La empresa tiene cien empleados.|Företaget har hundra anställda.|The company has a hundred employees.
+contratar|att anställa|to hire|Van a contratar a dos ingenieros.|De ska anställa två ingenjörer.|They're going to hire two engineers.
+la jornada completa|heltid|full time|Trabajo a jornada completa.|Jag arbetar heltid.|I work full time.
+la jornada parcial|deltid|part time|Prefiere trabajar a tiempo parcial.|Hon vill hellre jobba deltid.|She'd rather work part time.
+temporal|tillfällig|temporary|Es un contrato temporal.|Det är ett tillfälligt kontrakt.|It's a temporary contract.
+- El currículum
+el currículum|ett cv|resume|Mándame tu currículum.|Skicka ditt cv till mig.|Send me your resume.
+la carta de presentación|ett personligt brev|cover letter|Escribe una carta de presentación corta.|Skriv ett kort personligt brev.|Write a short cover letter.
+la referencia|en referens|reference|¿Tienes alguna referencia?|Har du någon referens?|Do you have any references?
+la trayectoria|en bakgrund|background|¿Cuál es tu trayectoria?|Vad har du för bakgrund?|What's your background?
+los conocimientos de idiomas|språkkunskaper|language skills|Piden buenos conocimientos de idiomas.|De kräver goda språkkunskaper.|They require good language skills.
+anterior|tidigare|previous|En mi trabajo anterior viajaba mucho.|I mitt tidigare jobb reste jag mycket.|In my previous job I traveled a lot.
+el logro|en prestation|achievement|Es un logro enorme.|Det är en enorm prestation.|It's a huge achievement.
+el punto fuerte|en styrka|strength|La paciencia es mi punto fuerte.|Tålamod är min styrka.|Patience is my strength.
+el punto débil|en svaghet|weakness|Habla de un punto débil real.|Berätta om en verklig svaghet.|Talk about a real weakness.
+la habilidad|en färdighet|skill|Aprendió nuevas habilidades.|Han lärde sig nya färdigheter.|He learned new skills.
+- La entrevista
+la entrevista de trabajo|en anställningsintervju|job interview|Mañana tengo una entrevista de trabajo.|I morgon har jag en anställningsintervju.|I have a job interview tomorrow.
+prepararse|att förbereda sig|to prepare|Me preparé durante dos días.|Jag förberedde mig i två dagar.|I prepared for two days.
+la impresión|ett intryck|impression|Dio una buena impresión.|Han gjorde ett gott intryck.|He made a good impression.
+la motivación|en drivkraft|motivation|¿Cuál es tu motivación?|Vad är din drivkraft?|What's your motivation?
+el reto|en utmaning|challenge|Busco un nuevo reto.|Jag söker en ny utmaning.|I'm looking for a new challenge.
+colaborar|att samarbeta|to cooperate|Colaboramos con el municipio.|Vi samarbetar med kommunen.|We cooperate with the municipality.
+independiente|självständig|independent|Trabaja de forma independiente.|Hon arbetar på ett självständigt sätt.|She works in an independent way.
+flexible|flexibel|flexible|El horario es flexible.|Arbetstiden är flexibel.|The working hours are flexible.
+la tarea del puesto|en arbetsuppgift|duty|¿Cuáles serían mis tareas?|Vilka blir mina arbetsuppgifter?|What would my duties be?
+negociar|att förhandla|to negotiate|Puedes negociar el sueldo.|Du kan förhandla om lönen.|You can negotiate the salary.
+- Condiciones
+el contrato de trabajo|ett anställningsavtal|employment contract|Lee el contrato antes de firmar.|Läs anställningsavtalet innan du skriver under.|Read the employment contract before you sign.
+el periodo de prueba|en provanställning|trial period|El periodo de prueba dura seis meses.|Provanställningen är på sex månader.|The trial period is six months.
+el contrato fijo|en fast anställning|permanent job|Por fin tengo un contrato fijo.|Äntligen har jag en fast anställning.|I finally have a permanent job.
+las horas extra|övertid|overtime|Esta semana hice horas extra.|Jag jobbade övertid den här veckan.|I worked overtime this week.
+el sindicato|ett fackförbund|union|El sindicato negocia por nosotros.|Fackförbundet förhandlar åt oss.|The union negotiates for us.
+el convenio colectivo|ett kollektivavtal|collective agreement|La empresa tiene convenio colectivo.|Företaget har kollektivavtal.|The company has a collective agreement.
+la baja por enfermedad|en sjukskrivning|sick leave|Su baja por enfermedad es de dos semanas.|Hans sjukskrivning gäller i två veckor.|His sick leave is for two weeks.
+el ambiente de trabajo|en arbetsmiljö|work environment|El ambiente de trabajo es bueno.|Arbetsmiljön är bra.|The work environment is good.
+el beneficio social|en förmån|perk|El carro es un beneficio de la empresa.|Bilen är en förmån från företaget.|The car is a company perk.
+el turno de noche|ett nattskift|night shift|Odio el turno de noche.|Jag hatar nattskift.|I hate the night shift.
+- Cambiar de trabajo
+dejar el trabajo|att säga upp sig|to resign|Decidió dejar el trabajo.|Hon bestämde sig för att säga upp sig.|She decided to resign.
+despedir|att avskeda|to fire|Despidieron al jefe de ventas.|De avskedade försäljningschefen.|They fired the sales manager.
+el preaviso|en uppsägningstid|notice period|El preaviso es de tres meses.|Uppsägningstiden är tre månader.|The notice period is three months.
+sustituir|att ersätta|to replace|Nadie puede sustituirla.|Ingen kan ersätta henne.|Nobody can replace her.
+el sustituto|en vikarie|substitute|Trabaja como sustituto en una escuela.|Han jobbar som vikarie på en skola.|He works as a substitute at a school.
+las prácticas|en praktik|internship|Hizo prácticas en una constructora.|Hon gjorde praktik på ett byggföretag.|She did an internship at a construction company.
+el aprendiz|en lärling|apprentice|El aprendiz sigue al electricista.|Lärlingen följer elektrikern.|The apprentice follows the electrician.
+la carrera|en karriär|career|Ha tenido una carrera brillante.|Hon har haft en lysande karriär.|She has had a brilliant career.
+el ascenso|en befordran|promotion|Le ofrecieron un ascenso.|Han erbjöds en befordran.|He was offered a promotion.
+autónomo|egenföretagare|self-employed|Soy autónomo desde hace un año.|Jag har varit egenföretagare i ett år.|I've been self-employed for a year.

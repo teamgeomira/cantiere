@@ -1,0 +1,280 @@
+# 6|viajes|Aeropuerto, hotel y carretera
+- En el aeropuerto
+el vuelo|ett flyg|flight|Nuestro vuelo sale a las diez.|Vårt flyg går klockan tio.|Our flight leaves at ten.
+el equipaje|ett bagage|luggage|El equipaje no llegó.|Bagaget kom inte fram.|The luggage didn't arrive.
+hacer el check-in|att checka in|to check in|Puedes hacer el check-in en línea.|Du kan checka in på nätet.|You can check in online.
+el control de seguridad|en säkerhetskontroll|security check|Hay mucha cola en el control de seguridad.|Det är lång kö till säkerhetskontrollen.|There is a long line at the security check.
+la aduana|en tull|customs|Pasamos la aduana sin problemas.|Vi gick genom tullen utan problem.|We went through customs without any problems.
+el retraso|en försening|delay|El retraso es de dos horas.|Förseningen är två timmar.|The delay is two hours.
+cancelado|inställd|canceled|El vuelo está cancelado por la nieve.|Flyget är inställt på grund av snön.|The flight is canceled because of the snow.
+aterrizar|att landa|to land|Vamos a aterrizar en diez minutos.|Vi ska landa om tio minuter.|We are going to land in ten minutes.
+el pasajero|en passagerare|passenger|Un pasajero perdió su pasaporte.|En passagerare tappade sitt pass.|A passenger lost his passport.
+el asiento|en plats|seat|¿Está libre este asiento?|Är den här platsen ledig?|Is this seat free?
+- En el hotel
+la recepción|en reception|reception|Pregunta en la recepción.|Fråga i receptionen.|Ask at the reception.
+la reserva|en bokning|reservation|Tengo una reserva a nombre de Ruiz.|Jag har en bokning i namnet Ruiz.|I have a reservation under the name Ruiz.
+la habitación doble|ett dubbelrum|double room|Queremos una habitación doble.|Vi vill ha ett dubbelrum.|We want a double room.
+la planta baja|en bottenvåning|ground floor|El desayuno se sirve en la planta baja.|Frukosten serveras på bottenvåningen.|Breakfast is served on the ground floor.
+completo|fullbokad|fully booked|El hotel está completo.|Hotellet är fullbokat.|The hotel is fully booked.
+la vista|en utsikt|view|La habitación tiene vista al mar.|Rummet har utsikt över havet.|The room has a view of the sea.
+la piscina|en pool|pool|La piscina está abierta hasta las nueve.|Poolen är öppen till klockan nio.|The pool is open until nine.
+dejar la habitación|att checka ut|to check out|Tenemos que dejar la habitación a las once.|Vi måste checka ut klockan elva.|We have to check out at eleven.
+quedarse|att stanna kvar|to stay|Queremos quedarnos una noche más.|Vi vill stanna kvar en natt till.|We want to stay one more night.
+silencioso|tyst|quiet|El cuarto es muy silencioso.|Rummet är mycket tyst.|The room is very quiet.
+- Conocer un lugar
+el guía|en guide|guide|El guía habla tres idiomas.|Guiden talar tre språk.|The guide speaks three languages.
+la excursión|en utflykt|excursion|Hacemos una excursión a la isla.|Vi gör en utflykt till ön.|We are going on an excursion to the island.
+el castillo|ett slott|castle|El rey vivía en este castillo.|Kungen bodde i det här slottet.|The king lived in this castle.
+la torre|ett torn|tower|Desde la torre se ve toda la ciudad.|Från tornet ser man hela staden.|From the tower you can see the whole city.
+la exposición|en utställning|exhibition|La exposición es sobre los vikingos.|Utställningen handlar om vikingarna.|The exhibition is about the Vikings.
+la postal|ett vykort|postcard|Mandé una postal a mi abuela.|Jag skickade ett vykort till min mormor.|I sent a postcard to my grandmother.
+el recuerdo|en souvenir|souvenir|Compré un recuerdo de madera.|Jag köpte en souvenir av trä.|I bought a wooden souvenir.
+famoso|känd|famous|Es un lugar muy famoso.|Det är en mycket känd plats.|It's a very famous place.
+antiguo|gammaldags|old-fashioned|Me gustan los cafés antiguos.|Jag gillar gammaldags kaféer.|I like old-fashioned cafés.
+la historia|en historia|history|La historia de la ciudad es larga.|Stadens historia är lång.|The history of the city is long.
+- En la carretera
+la gasolina|bensin|gasoline|Nos queda poca gasolina.|Vi har lite bensin kvar.|We don't have much gasoline left.
+la gasolinera|en bensinmack|gas station|Paramos en la próxima gasolinera.|Vi stannar vid nästa bensinmack.|We'll stop at the next gas station.
+la autopista|en motorväg|highway|La autopista está cerrada.|Motorvägen är avstängd.|The highway is closed.
+el tráfico|en trafik|traffic|Hay mucho tráfico por la mañana.|Det är mycket trafik på morgonen.|There is a lot of traffic in the morning.
+la licencia de conducir|ett körkort|driver's license|Saqué la licencia de conducir en Suecia.|Jag tog körkort i Sverige.|I got my driver's license in Sweden.
+la llanta|ett däck|tire|En invierno hay que cambiar las llantas.|På vintern måste man byta däck.|In winter you have to change your tires.
+el cinturón|ett bälte|belt|Ponte el cinturón.|Ta på dig bältet.|Put on your belt.
+la rotonda|en rondell|roundabout|En la rotonda, toma la segunda salida.|Ta andra utfarten i rondellen.|Take the second exit at the roundabout.
+la multa|böter|fine|Me pusieron una multa por exceso de velocidad.|Jag fick böter för fortkörning.|I got a fine for speeding.
+cargar (batería)|att ladda|to charge|Tengo que cargar el carro eléctrico.|Jag måste ladda elbilen.|I have to charge the electric car.
+- Problemas de viaje
+perder (algo)|att tappa bort|to lose|No vayas a perder la tarjeta.|Var rädd om kortet så att du inte tappar bort det.|Be careful not to lose your card.
+olvidar|att glömma|to forget|No olvides tu chaqueta.|Glöm inte din jacka.|Don't forget your jacket.
+robar|att stjäla|to steal|Me robaron la bicicleta.|Någon har stulit min cykel.|Someone stole my bicycle.
+el ladrón|en tjuv|thief|La policía atrapó al ladrón.|Polisen tog tjuven.|The police caught the thief.
+denunciar|att anmäla|to report|Hay que denunciar el robo.|Man måste anmäla stölden.|You have to report the theft.
+la embajada|en ambassad|embassy|Llama a la embajada.|Ring ambassaden.|Call the embassy.
+perdido|vilse|lost|Creo que estamos perdidos.|Jag tror att vi har gått vilse.|I think we are lost.
+traducir|att översätta|to translate|¿Puedes traducir este letrero?|Kan du översätta den här skylten?|Can you translate this sign?
+el efectivo|kontanter|cash|Aquí no aceptan efectivo.|Här tar man inte kontanter.|They don't take cash here.
+el problema|ett problem|problem|Tenemos un pequeño problema.|Vi har ett litet problem.|We have a small problem.
+# 7|obra|Suelo, cimientos y medidas
+- Mover la tierra
+la zanja|ett schakt|trench|La zanja tiene dos metros de profundidad.|Schaktet är två meter djupt.|The trench is two meters deep.
+la arcilla|en lera|clay|Debajo de la arena hay arcilla.|Under sanden finns det lera.|Under the sand there is clay.
+la grava|ett grus|gravel|Extiende la grava con la pala.|Sprid gruset med spaden.|Spread the gravel with the shovel.
+rellenar|att fylla|to fill|Vamos a rellenar el hoyo con arena.|Vi ska fylla hålet med sand.|We are going to fill the hole with sand.
+compactar|att packa|to compact|Hay que compactar cada capa.|Man måste packa varje lager.|You have to compact every layer.
+la capa|ett lager|layer|La primera capa es de grava.|Det första lagret är grus.|The first layer is gravel.
+la profundidad|ett djup|depth|Mide la profundidad otra vez.|Mät djupet igen.|Measure the depth again.
+la pendiente|en lutning|slope|La pendiente es demasiado fuerte.|Lutningen är för stor.|The slope is too steep.
+el montón|en hög|pile|Deja el montón de tierra allí.|Låt högen med jord ligga där.|Leave the pile of soil there.
+plano|platt|flat|El terreno es completamente plano.|Marken är helt platt.|The ground is completely flat.
+- La base del edificio
+el cimiento|en grund|foundation|La casa tiene un buen cimiento.|Huset har en bra grund.|The house has a good foundation.
+la losa|en platta|slab|La losa tiene veinte centímetros.|Plattan är tjugo centimeter tjock.|The slab is twenty centimeters thick.
+el pilar|en pelare|column|Los pilares sostienen el techo.|Pelarna håller upp taket.|The columns hold up the roof.
+la viga|en balk|beam|La viga es de acero.|Balken är av stål.|The beam is made of steel.
+la armadura|en armering|rebar|La armadura va dentro del hormigón.|Armeringen ligger inne i betongen.|The rebar goes inside the concrete.
+el encofrado|en form|formwork|Quitamos el encofrado mañana.|Vi tar bort formen i morgon.|We'll remove the formwork tomorrow.
+verter (hormigón)|att gjuta|to cast|El jueves vamos a verter la losa.|På torsdag ska vi gjuta plattan.|On Thursday we are going to cast the slab.
+la grieta|en spricka|crack|Hay una grieta en la pared.|Det finns en spricka i väggen.|There is a crack in the wall.
+la carga|en last|load|La carga es de dos toneladas.|Lasten är två ton.|The load is two tons.
+el terreno|en tomt|plot|Compraron un terreno junto al lago.|De köpte en tomt vid sjön.|They bought a plot by the lake.
+- Medidas
+el metro (medida)|en meter|meter|El muro mide tres metros de alto.|Muren är tre meter hög.|The wall is three meters high.
+el centímetro|en centimeter|centimeter|Falta un centímetro.|Det fattas en centimeter.|It's one centimeter short.
+el ancho|en bredd|width|¿Cuál es el ancho de la puerta?|Vilken bredd har dörren?|What is the width of the door?
+el largo|en längd|length|Apunta el largo del tubo.|Skriv upp rörets längd.|Write down the length of the pipe.
+la altura|en höjd|height|La altura del techo es normal.|Takets höjd är normal.|The height of the ceiling is normal.
+el grosor|en tjocklek|thickness|El grosor debe ser igual en todas partes.|Tjockleken ska vara lika överallt.|The thickness should be the same everywhere.
+la superficie|en yta|surface|La superficie está lisa.|Ytan är slät.|The surface is smooth.
+el volumen|en volym|volume|Calcula el volumen de la arena.|Räkna ut sandens volym.|Calculate the volume of the sand.
+la tonelada|ett ton|ton|El camión lleva diez toneladas.|Lastbilen kör tio ton.|The truck carries ten tons.
+la mitad|en hälft|half|Ya hicimos la mitad del trabajo.|Vi har gjort hälften av jobbet.|We have done half of the work.
+- Más máquinas
+el volquete|en dumper|dump truck|El volquete lleva la tierra.|Dumpern kör bort jorden.|The dump truck takes the soil away.
+la cargadora|en hjullastare|wheel loader|La cargadora mueve la grava.|Hjullastaren flyttar gruset.|The wheel loader moves the gravel.
+el rodillo|en vält|roller|El rodillo pasa seis veces.|Välten kör över sex gånger.|The roller goes over it six times.
+la bomba|en pump|pump|La bomba saca el agua de la zanja.|Pumpen suger upp vattnet ur schaktet.|The pump takes the water out of the trench.
+la manguera|en slang|hose|La manguera es demasiado corta.|Slangen är för kort.|The hose is too short.
+el motor|en motor|engine|El motor no arranca.|Motorn startar inte.|The engine won't start.
+el combustible|ett bränsle|fuel|La máquina necesita combustible.|Maskinen behöver bränsle.|The machine needs fuel.
+la cuchara (de excavadora)|en skopa|bucket|La cuchara está llena de piedras.|Skopan är full med stenar.|The bucket is full of stones.
+la cadena|en kedja|chain|La cadena es muy resistente.|Kedjan är mycket stark.|The chain is very strong.
+el operador|en maskinist|operator|El operador tiene mucha experiencia.|Maskinisten har lång erfarenhet.|The operator has a lot of experience.
+- Acabados
+el cemento|cement|cement|El saco de cemento pesa veinte kilos.|Säcken med cement väger tjugo kilo.|The bag of cement weighs twenty kilos.
+el cable|en kabel|cable|Cuidado con el cable.|Se upp för kabeln.|Watch out for the cable.
+el aislamiento|en isolering|insulation|El aislamiento mantiene el calor.|Isoleringen håller värmen inne.|The insulation keeps the heat in.
+la baldosa|en kakelplatta|tile|Se rompió una baldosa.|En kakelplatta gick sönder.|A tile broke.
+pintar|att måla|to paint|Vamos a pintar la pared de blanco.|Vi ska måla väggen vit.|We are going to paint the wall white.
+lijar|att slipa|to sand|Hay que lijar la madera primero.|Man måste slipa träet först.|You have to sand the wood first.
+pegar|att limma|to glue|Puedes pegar las dos piezas.|Du kan limma ihop delarna.|You can glue the pieces together.
+instalar|att installera|to install|Mañana van a instalar la cocina.|I morgon ska de installera köket.|Tomorrow they are going to install the kitchen.
+el marco|en ram|frame|El marco de la ventana es de madera.|Fönstrets ram är av trä.|The window frame is made of wood.
+el azulejista|en plattsättare|tiler|El azulejista termina el baño hoy.|Plattsättaren blir klar med badrummet i dag.|The tiler is finishing the bathroom today.
+# 8|obra|Seguridad en la obra
+- Equipo de protección
+el equipo de protección|en skyddsutrustning|protective gear|El equipo de protección es obligatorio.|Skyddsutrustningen är obligatorisk.|The protective gear is mandatory.
+las gafas de protección|skyddsglasögon|safety glasses|Ponte las gafas de protección.|Ta på dig skyddsglasögon.|Put on your safety glasses.
+la protección auditiva|hörselskydd|ear protection|Usa protección auditiva cerca de la máquina.|Använd hörselskydd nära maskinen.|Use ear protection near the machine.
+el arnés|en sele|harness|Revisa tu arnés antes de subir.|Kontrollera din sele innan du klättrar upp.|Check your harness before you climb up.
+la mascarilla|en mask|mask|Hay mucho polvo, usa una mascarilla.|Det är mycket damm, använd en mask.|There is a lot of dust, use a mask.
+la linterna|en ficklampa|flashlight|La linterna no tiene pilas.|Ficklampan har inga batterier.|The flashlight has no batteries.
+el reflectante|en reflex|reflector|Lleva un reflectante cuando está oscuro.|Ha en reflex när det är mörkt.|Wear a reflector when it's dark.
+la cuerda|ett rep|rope|La cuerda aguanta cien kilos.|Repet håller för hundra kilo.|The rope holds a hundred kilos.
+el botiquín|en förbandslåda|first aid kit|El botiquín está en la oficina.|Förbandslådan finns på kontoret.|The first aid kit is in the office.
+el calzado de seguridad|skyddsskor|safety shoes|El calzado de seguridad tiene punta de acero.|Skyddsskorna har stålhätta.|The safety shoes have a steel toe.
+- Señales y peligros
+la señal|en skylt|sign|Lee la señal antes de entrar.|Läs skylten innan du går in.|Read the sign before you go in.
+la advertencia|en varning|warning|Es solo una advertencia.|Det är bara en varning.|It's just a warning.
+prohibido|förbjuden|forbidden|Está prohibido pasar.|Det är förbjudet att gå in.|It's forbidden to enter.
+la salida de emergencia|en nödutgång|emergency exit|La salida de emergencia está al fondo.|Nödutgången är längst bort.|The emergency exit is at the far end.
+el extintor|en brandsläckare|fire extinguisher|¿Dónde está el extintor?|Var är brandsläckaren?|Where is the fire extinguisher?
+el incendio|en brand|fire|Llama al 112 si hay un incendio.|Ring 112 om det är brand.|Call 112 if there is a fire.
+la alarma|ett larm|alarm|La alarma suena cada lunes.|Larmet går varje måndag.|The alarm goes off every Monday.
+venenoso|giftig|poisonous|Este líquido es venenoso.|Den här vätskan är giftig.|This liquid is poisonous.
+el riesgo|en risk|risk|El riesgo es pequeño.|Risken är liten.|The risk is small.
+el gas|en gas|gas|Huele a gas aquí.|Det luktar gas här.|It smells of gas here.
+- Tener cuidado
+proteger|att skydda|to protect|El casco protege la cabeza.|Hjälmen skyddar huvudet.|The helmet protects your head.
+advertir|att varna|to warn|Tenemos que advertir a los demás.|Vi måste varna de andra.|We have to warn the others.
+revisar|att kontrollera|to check|Revisa la máquina cada mañana.|Kontrollera maskinen varje morgon.|Check the machine every morning.
+resbalar|att halka|to slip|Es fácil resbalar en el hielo.|Det är lätt att halka på isen.|It's easy to slip on the ice.
+tropezar|att snubbla|to trip|Puedes tropezar con el cable.|Du kan snubbla på kabeln.|You could trip on the cable.
+sostener|att hålla|to hold|¿Puedes sostener la escalera?|Kan du hålla stegen?|Can you hold the ladder?
+evacuar|att utrymma|to evacuate|Hay que evacuar el edificio.|Man måste utrymma byggnaden.|We have to evacuate the building.
+pasar (ocurrir)|att hända|to happen|¿Qué puede pasar?|Vad kan hända?|What can happen?
+gritar|att ropa|to shout|Grita si necesitas ayuda.|Ropa om du behöver hjälp.|Shout if you need help.
+el cuidado|försiktighet|caution|Trabaja con cuidado.|Arbeta med försiktighet.|Work with caution.
+- Reglas y papeles
+la regla|en regel|rule|La regla es igual para todos.|Regeln är lika för alla.|The rule is the same for everyone.
+la instrucción|en instruktion|instruction|Sigue las instrucciones.|Följ instruktionerna.|Follow the instructions.
+la responsabilidad|ett ansvar|responsibility|La seguridad es responsabilidad de todos.|Säkerheten är allas ansvar.|Safety is everyone's responsibility.
+el permiso|ett tillstånd|permit|Necesitamos un permiso para cavar.|Vi behöver tillstånd för att gräva.|We need a permit to dig.
+el curso|en kurs|course|El curso dura un día.|Kursen tar en dag.|The course takes one day.
+el certificado|ett intyg|certificate|Muestra tu certificado en la entrada.|Visa ditt intyg vid ingången.|Show your certificate at the entrance.
+seguir|att följa|to follow|Hay que seguir las reglas.|Man måste följa reglerna.|You have to follow the rules.
+obligatorio|obligatorisk|mandatory|El casco es obligatorio aquí.|Hjälm är obligatorisk här.|A helmet is mandatory here.
+la distancia|ett avstånd|distance|Mantén la distancia con la grúa.|Håll avstånd till kranen.|Keep your distance from the crane.
+la velocidad|en hastighet|speed|La velocidad máxima es de treinta.|Högsta tillåtna hastighet är trettio.|The maximum speed is thirty.
+- Un día de obra
+el turno|ett skift|shift|Mi turno empieza a las seis.|Mitt skift börjar klockan sex.|My shift starts at six.
+el almuerzo|en lunch|lunch|El almuerzo es a las once y media.|Lunchen är halv tolv.|Lunch is at half past eleven.
+el vestuario|ett omklädningsrum|changing room|Deja tu ropa en el vestuario.|Lämna dina kläder i omklädningsrummet.|Leave your clothes in the changing room.
+la bodega|ett förråd|storage room|Los tubos están en la bodega.|Rören ligger i förrådet.|The pipes are in the storage room.
+la entrega|en leverans|delivery|La entrega llega a las ocho.|Leveransen kommer klockan åtta.|The delivery arrives at eight.
+descargar|att lasta av|to unload|Vamos a descargar el camión.|Vi ska lasta av lastbilen.|We are going to unload the truck.
+el material|ett material|material|Falta material.|Det saknas material.|Some material is missing.
+el contenedor|en container|container|Tira la madera en el contenedor.|Släng träet i containern.|Throw the wood in the container.
+la barrera|en avspärrning|barrier|No cruces la barrera.|Gå inte förbi avspärrningen.|Don't go past the barrier.
+terminado|färdig|finished|El edificio está terminado.|Byggnaden är färdig.|The building is finished.
+# 9|oficina|Teléfono, correo y citas
+- Por teléfono
+la llamada|ett samtal|call|Tengo que hacer una llamada.|Jag måste ringa ett samtal.|I have to make a call.
+el número|ett nummer|number|¿Me das tu número?|Kan jag få ditt nummer?|Can I have your number?
+el mensaje|ett meddelande|message|Deja un mensaje, por favor.|Lämna ett meddelande, tack.|Please leave a message.
+colgar|att lägga på|to hang up|¡Espera, no cuelgues!|Vänta, lägg inte på!|Wait, don't hang up!
+el buzón de voz|en röstbrevlåda|voicemail|Solo escucho el buzón de voz.|Jag kommer bara till röstbrevlådan.|I only get the voicemail.
+el contacto|en kontakt|contact|Es mi contacto en la empresa.|Hon är min kontakt på företaget.|She is my contact at the company.
+un momento|ett ögonblick|moment|Un momento, voy a preguntar.|Ett ögonblick, jag ska fråga.|One moment, I'll ask.
+devolver la llamada|att ringa tillbaka|to call back|¿Puede devolverme la llamada?|Kan du ringa tillbaka?|Can you call back?
+la cobertura|en täckning|signal|No hay cobertura en el bosque.|Det finns ingen täckning i skogen.|There is no signal in the forest.
+hablar más alto|att prata högre|to speak up|¿Puedes hablar más alto?|Kan du prata högre?|Can you speak up?
+- Archivos y correos
+el archivo|en fil|file|Abre el archivo que te mandé.|Öppna filen som jag skickade.|Open the file I sent.
+adjuntar|att bifoga|to attach|Olvidé adjuntar el plano.|Jag glömde att bifoga ritningen.|I forgot to attach the drawing.
+el asunto|ett ämne|subject|Escribe el asunto del correo.|Skriv mejlets ämne.|Write the subject of the email.
+borrar|att radera|to delete|No borres esta carpeta.|Radera inte den här mappen.|Don't delete this folder.
+guardar|att spara|to save|Guarda el documento antes de cerrar.|Spara dokumentet innan du stänger.|Save the document before you close it.
+imprimir|att skriva ut|to print|¿Puedes imprimir dos copias?|Kan du skriva ut två kopior?|Can you print two copies?
+bajar (un archivo)|att ladda ner|to download|Tienes que bajar la aplicación.|Du måste ladda ner appen.|You have to download the app.
+la dirección|en adress|address|¿Cuál es tu dirección?|Vad har du för adress?|What is your address?
+el enlace|en länk|link|El enlace no funciona.|Länken fungerar inte.|The link doesn't work.
+la carpeta|en mapp|folder|Los planos están en la carpeta azul.|Ritningarna ligger i den blå mappen.|The drawings are in the blue folder.
+- Ponerse de acuerdo
+la cita|en tid|appointment|Quiero pedir una cita.|Jag vill boka en tid.|I want to book an appointment.
+ponerse de acuerdo|att komma överens|to agree|Tenemos que ponernos de acuerdo en el precio.|Vi måste komma överens om priset.|We have to agree on the price.
+aplazar|att skjuta upp|to postpone|¿Podemos aplazar la reunión?|Kan vi skjuta upp mötet?|Can we postpone the meeting?
+cancelar|att avboka|to cancel|Quiero cancelar mi cita.|Jag vill avboka min tid.|I want to cancel my appointment.
+puntual|punktlig|punctual|En Suecia hay que ser puntual.|I Sverige ska man vara punktlig.|In Sweden you have to be punctual.
+confirmar|att bekräfta|to confirm|¿Puede confirmar la hora?|Kan du bekräfta tiden?|Can you confirm the time?
+proponer|att föreslå|to suggest|Quiero proponer otra fecha.|Jag vill föreslå ett annat datum.|I want to suggest another date.
+la propuesta|ett förslag|proposal|Es una buena propuesta.|Det är ett bra förslag.|It's a good proposal.
+quedar bien (convenir)|att passa|to suit|El martes me queda bien.|Tisdag passar bra för mig.|Tuesday suits me well.
+durar|att hålla på|to last|¿Cuánto va a durar la reunión?|Hur länge ska mötet hålla på?|How long is the meeting going to last?
+- Datos y formularios
+el apellido|ett efternamn|last name|¿Cómo se escribe su apellido?|Hur stavas ditt efternamn?|How do you spell your last name?
+el nombre de pila|ett förnamn|first name|Escribe tu nombre de pila aquí.|Skriv ditt förnamn här.|Write your first name here.
+el código postal|ett postnummer|zip code|Falta el código postal.|Postnumret saknas.|The zip code is missing.
+el formulario|en blankett|form|Llena el formulario con letra clara.|Fyll i blanketten med tydlig text.|Fill in the form in clear writing.
+llenar|att fylla i|to fill in|Tienes que llenar todas las casillas.|Du måste fylla i alla rutor.|You have to fill in all the boxes.
+firmar|att skriva under|to sign|¿Dónde tengo que firmar?|Var ska jag skriva under?|Where do I have to sign?
+la firma|en underskrift|signature|Falta tu firma.|Din underskrift saknas.|Your signature is missing.
+la copia|en kopia|copy|Guarda una copia del contrato.|Spara en kopia av kontraktet.|Keep a copy of the contract.
+la nacionalidad|en nationalitet|nationality|Escribe tu nacionalidad en el formulario.|Skriv din nationalitet på blanketten.|Write your nationality on the form.
+correcto|rätt|correct|¿Es correcta esta dirección?|Är den här adressen rätt?|Is this address correct?
+- Trabajo en equipo
+la tarea|en uppgift|task|Mi tarea es ordenar los papeles.|Min uppgift är att sortera papperen.|My task is to sort the papers.
+la lista|en lista|list|Tu nombre está en la lista.|Ditt namn står på listan.|Your name is on the list.
+el cuaderno|en anteckningsbok|notebook|Lo tengo apuntado en mi cuaderno.|Jag har det i min anteckningsbok.|I have it in my notebook.
+apuntar|att anteckna|to take notes|¿Quién puede apuntar en la reunión?|Vem kan anteckna på mötet?|Who can take notes at the meeting?
+la experiencia|en erfarenhet|experience|Tengo diez años de experiencia.|Jag har tio års erfarenhet.|I have ten years of experience.
+el plazo|en deadline|deadline|Nuestro plazo es el viernes.|Vår deadline är på fredag.|Our deadline is on Friday.
+el proyecto|ett projekt|project|El proyecto termina en junio.|Projektet slutar i juni.|The project ends in June.
+el grupo|en grupp|group|Trabajamos en grupos pequeños.|Vi arbetar i små grupper.|We work in small groups.
+explicar|att förklara|to explain|¿Me puedes explicar esto?|Kan du förklara det här för mig?|Can you explain this to me?
+resolver|att lösa|to solve|Podemos resolver el problema juntos.|Vi kan lösa problemet tillsammans.|We can solve the problem together.
+# 10|vida|Sentimientos y opiniones
+- Cómo te sientes
+enojado|arg|angry|¿Estás enojado conmigo?|Är du arg på mig?|Are you angry with me?
+satisfecho|nöjd|satisfied|El cliente está satisfecho.|Kunden är nöjd.|The customer is satisfied.
+nervioso|nervös|nervous|Me pongo nervioso antes de un examen.|Jag blir nervös före ett prov.|I get nervous before a test.
+asustado|rädd|afraid|El perro tiene miedo de los truenos.|Hunden är rädd för åskan.|The dog is afraid of thunder.
+sorprendido|förvånad|surprised|Todos quedaron sorprendidos.|Alla blev förvånade.|Everyone was surprised.
+orgulloso|stolt|proud|Estoy orgulloso de ti.|Jag är stolt över dig.|I'm proud of you.
+solitario|ensam|lonely|Al principio me sentía solitario.|I början kände jag mig ensam.|At first I felt lonely.
+preocupado|orolig|worried|Mi madre siempre está preocupada.|Min mamma är alltid orolig.|My mother is always worried.
+tranquilo|lugn|calm|Quédate tranquilo.|Var lugn.|Stay calm.
+celoso|svartsjuk|jealous|Su novio es muy celoso.|Hennes pojkvän är mycket svartsjuk.|Her boyfriend is very jealous.
+- Mostrar sentimientos
+llorar|att gråta|to cry|El bebé empezó a llorar.|Bebisen började gråta.|The baby started to cry.
+sonreír|att le|to smile|Me gusta verte sonreír.|Jag gillar att se dig le.|I like to see you smile.
+esperar (tener esperanza)|att hoppas|to hope|Espero que todo salga bien.|Jag hoppas att allt går bra.|I hope everything goes well.
+extrañar|att sakna|to miss|Extraño a mi familia.|Jag saknar min familj.|I miss my family.
+odiar|att hata|to hate|Odio levantarme temprano.|Jag hatar att gå upp tidigt.|I hate getting up early.
+confiar|att lita på|to trust|Puedes confiar en mí.|Du kan lita på mig.|You can trust me.
+molestar|att störa|to disturb|Perdón, no quiero molestar.|Förlåt, jag vill inte störa.|Sorry, I don't want to disturb you.
+agradecer|att tacka|to thank|Quiero agradecerte por todo.|Jag vill tacka dig för allt.|I want to thank you for everything.
+perdonar|att förlåta|to forgive|¿Me puedes perdonar?|Kan du förlåta mig?|Can you forgive me?
+abrazar|att krama|to hug|Quiero abrazar a mi abuela.|Jag vill krama min mormor.|I want to hug my grandmother.
+- Dar tu opinión
+la opinión|en åsikt|opinion|¿Cuál es tu opinión?|Vad är din åsikt?|What is your opinion?
+estar de acuerdo|att hålla med|to agree with|Estoy de acuerdo contigo.|Jag håller med dig.|I agree with you.
+el motivo|en anledning|reason|No hay motivo para llorar.|Det finns ingen anledning att gråta.|There is no reason to cry.
+verdadero|sann|true|Es una historia verdadera.|Det är en sann historia.|It's a true story.
+falso|falsk|false|La noticia es falsa.|Nyheten är falsk.|The news is false.
+la mentira|en lögn|lie|Eso es una mentira.|Det är en lögn.|That is a lie.
+la verdad|en sanning|truth|Dime la verdad.|Säg sanningen.|Tell me the truth.
+quizás|kanske|maybe|Quizás llueva mañana.|Det kanske regnar i morgon.|Maybe it will rain tomorrow.
+seguro (sin duda)|säkert|surely|Seguro que llegan pronto.|De kommer säkert snart.|They will surely be here soon.
+interesante|intressant|interesting|Es una pregunta interesante.|Det är en intressant fråga.|It's an interesting question.
+- Carácter
+amable|snäll|kind|Fue muy amable conmigo.|Han var mycket snäll mot mig.|He was very kind to me.
+perezoso|lat|lazy|El gato es muy perezoso.|Katten är väldigt lat.|The cat is very lazy.
+trabajador|flitig|hardworking|Es una alumna muy trabajadora.|Hon är en mycket flitig elev.|She is a very hardworking student.
+tímido|blyg|shy|De niño era muy tímido.|Som barn var jag mycket blyg.|As a child I was very shy.
+valiente|modig|brave|Fuiste muy valiente.|Du var mycket modig.|You were very brave.
+generoso|generös|generous|Mi abuelo es generoso.|Min morfar är generös.|My grandfather is generous.
+honesto|ärlig|honest|Prefiero a la gente honesta.|Jag föredrar ärliga människor.|I prefer honest people.
+terco|envis|stubborn|Mi hijo es muy terco.|Min son är mycket envis.|My son is very stubborn.
+paciente|tålmodig|patient|Hay que ser paciente con los niños.|Man måste vara tålmodig med barn.|You have to be patient with children.
+curioso|nyfiken|curious|Los gatos son curiosos.|Katter är nyfikna.|Cats are curious.
+- Unir ideas
+porque|eftersom|because|Me quedo en casa porque estoy enfermo.|Jag stannar hemma eftersom jag är sjuk.|I'm staying home because I'm sick.
+si|om|if|Llámame si tienes tiempo.|Ring mig om du har tid.|Call me if you have time.
+aunque|även om|even though|Salimos aunque llueve.|Vi går ut även om det regnar.|We are going out even though it's raining.
+entonces|då|then|¿Nos vemos a las seis entonces?|Ses vi klockan sex då?|See you at six then?
+después|sedan|afterwards|Primero comemos y después paseamos.|Först äter vi och sedan promenerar vi.|First we eat and afterwards we go for a walk.
+antes de que|innan|before|Lávate las manos antes de comer.|Tvätta händerna innan du äter.|Wash your hands before you eat.
+mientras|medan|while|Escucho música mientras cocino.|Jag lyssnar på musik medan jag lagar mat.|I listen to music while I cook.
+hasta que|tills|until|Espera hasta que yo vuelva.|Vänta tills jag kommer tillbaka.|Wait until I come back.
+por eso|därför|that's why|Está cansada, por eso duerme.|Hon är trött, därför sover hon.|She is tired, that's why she is sleeping.
+además|dessutom|besides|El hotel es bonito y además barato.|Hotellet är fint och dessutom billigt.|The hotel is nice and besides, it's cheap.

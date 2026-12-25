@@ -1,0 +1,140 @@
+@c101|Al grano
+Anna|Vamos al grano: el cliente está harto de los retrasos.|Låt oss komma till saken: kunden är trött på förseningarna.|Let's get to the point: the client is fed up with the delays.
+Erik|Con razón. Hemos metido la pata dos veces.|Med all rätt. Vi har gjort bort oss två gånger.|And rightly so. We've made fools of ourselves twice.
+Anna|Y ahora hay que abordarlo en serio.|Och nu måste vi ta itu med det på allvar.|And now we have to tackle it for real.
+Erik|Yo no tiro la toalla. Todavía podemos llegar a tiempo.|Jag kastar inte in handduken. Vi kan fortfarande hinna.|I'm not throwing in the towel. We can still make it.
+Anna|¿Cómo? No corre prisa, dijiste en mayo.|Hur då? Ingen ko på isen, sa du i maj.|How? No rush, you said in May.
+Erik|Entre nosotros, me equivoqué. Pero tengo un plan.|Oss emellan hade jag fel. Men jag har en plan.|Between you and me, I was wrong. But I have a plan.
+Anna|Te escucho.|Jag lyssnar.|I'm listening.
+Erik|Si montamos y pintamos a la vez, matamos dos pájaros de un tiro.|Om vi monterar och målar samtidigt slår vi två flugor i en smäll.|If we assemble and paint at the same time, we kill two birds with one stone.
+Anna|Has dado en el clavo. ¿Cuánto cuesta?|Där slog du huvudet på spiken. Vad kostar det?|You hit the nail on the head. What does it cost?
+Erik|Un ojo de la cara. Pero menos que perder al cliente.|Skjortan. Men mindre än att förlora kunden.|An arm and a leg. But less than losing the client.
+?¿Por qué está harto el cliente?|Por los retrasos|Por el precio|Por el ruido
+?¿Cuál es el plan de Erik?|Montar y pintar a la vez|Contratar otra empresa|Esperar hasta mayo
+?¿Qué dice Erik del precio?|Que es muy alto, pero vale la pena|Que es barato|Que lo paga el cliente
+@c102|Dos hermanos
+Sofia|Mi hermano y yo no nos hablábamos desde hacía un año.|Min bror och jag hade inte pratat på ett år.|My brother and I hadn't spoken for a year.
+Lars|¿Qué pasó?|Vad hände?|What happened?
+Sofia|Me dejó en la estacada con la herencia. Yo no lo aguantaba.|Han svek mig när det gällde arvet. Jag stod inte ut med honom.|He let me down over the inheritance. I couldn't put up with him.
+Lars|¿Y ahora?|Och nu?|And now?
+Sofia|Apareció ayer en mi puerta, sin avisar.|Han dök upp vid min dörr i går, utan att säga till.|He showed up at my door yesterday, without warning.
+Lars|¿Qué quería?|Vad ville han?|What did he want?
+Sofia|Resultó que también él me echaba de menos.|Det visade sig att han också hade saknat mig.|It turned out he had missed me too.
+Lars|Entonces hicieron las paces.|Så ni blev sams.|So you made peace.
+Sofia|Sí. Me di cuenta de que era una tontería seguir enojada.|Ja. Jag insåg att det var dumt att fortsätta vara arg.|Yes. I realized it was silly to stay angry.
+Lars|Tarde o temprano alguien tiene que dar el primer paso.|Förr eller senare måste någon ta första steget.|Sooner or later someone has to take the first step.
+?¿Por qué se enojaron?|Por la herencia|Por un trabajo|Por una fiesta
+?¿Qué hizo el hermano ayer?|Apareció en su puerta|Mandó una carta|Llamó por teléfono
+?¿De qué se dio cuenta Sofia?|De que era una tontería seguir enojada|De que la casa era suya|De que él mentía
+@c103|La carta que nadie entiende
+Omar|«Por consiguiente, y de acuerdo con lo anterior…» ¿Qué quiere decir esto?|”Följaktligen, och i enlighet med ovanstående…” Vad betyder det här?|"Consequently, and in accordance with the above…" What does this mean?
+Karin|Que tienes que pagar.|Att du måste betala.|That you have to pay.
+Omar|¿Y por qué no lo escriben así?|Varför skriver de inte så då?|Then why don't they write it like that?
+Karin|Porque es una carta formal. Mira, aquí lamentan las molestias.|För att det är ett formellt brev. Titta, här beklagar de besväret.|Because it's a formal letter. Look, here they regret the inconvenience.
+Omar|¿Y esta frase de cinco líneas?|Och den här meningen på fem rader?|And this five-line sentence?
+Karin|Dice que puedes recurrir en tres semanas.|Den säger att du kan överklaga inom tre veckor.|It says you can appeal within three weeks.
+Omar|Eso es lo más importante, y está escondido.|Det är det viktigaste, och det är gömt.|That's the most important part, and it's hidden.
+Karin|En Suecia hay una ley que exige lenguaje claro en la administración.|I Sverige finns det en lag som kräver klarspråk av myndigheter.|In Sweden there's a law that requires plain language from government agencies.
+Omar|Pues escribámosles una carta. Muy clara.|Då skriver vi ett brev till dem. Ett mycket tydligt.|Then let's write them a letter. A very clear one.
+?¿Qué quiere decir la carta?|Que Omar tiene que pagar|Que Omar ha ganado un premio|Que la oficina cierra
+?¿Qué puede hacer Omar?|Recurrir en tres semanas|Pagar la mitad|Cambiar de oficina
+?¿Qué exige la ley, según Karin?|Lenguaje claro|Cartas largas|Pagos rápidos
+@c104|La última oferta
+Eva|Cuarenta millones. Es nuestra última oferta.|Fyrtio miljoner. Det är vårt sista bud.|Forty million. That's our final offer.
+Lars|Con todo el respeto, eso no cubre ni los materiales.|Med all respekt, det täcker inte ens materialet.|With all due respect, that doesn't even cover the materials.
+Eva|Otra empresa lo hace por ese precio.|Ett annat företag gör det för det priset.|Another company will do it for that price.
+Lars|Quizá. ¿Han visto ellos el suelo?|Kanske det. Har de sett marken?|Maybe so. Have they seen the ground?
+Eva|¿Qué insinúas?|Vad antyder du?|What are you hinting at?
+Lars|Nada. Solo que hay ocho metros de arcilla blanda.|Ingenting. Bara att det är åtta meter lös lera.|Nothing. Just that there are eight meters of soft clay.
+Eva|¿Dónde nos encontramos? ¿A medio camino?|Var vill du mötas? På halva vägen?|Where do you want to meet? Halfway?
+Lars|Cuarenta y cuatro, y nosotros asumimos el riesgo del suelo.|Fyrtiofyra, så tar vi risken för marken.|Forty-four, and we take on the risk of the ground.
+Eva|Déjame consultarlo con la almohada.|Låt mig sova på saken.|Let me sleep on it.
+Lars|Claro. La oferta vale hasta el viernes.|Självklart. Anbudet gäller till fredag.|Of course. The bid is valid until Friday.
+?¿Qué ofrece Eva al principio?|40 millones|44 millones|8 millones
+?¿Qué problema tiene el terreno?|Ocho metros de arcilla blanda|Agua contaminada|Roca dura
+?¿Qué ofrece Lars a cambio del precio?|Asumir el riesgo del suelo|Terminar antes|Pagar los materiales
+@c105|Vender o no vender
+Sara|Una empresa alemana quiere comprar el negocio.|Ett tyskt företag vill köpa firman.|A German company wants to buy the business.
+Erik|¿El que fundó tu abuelo en un garaje?|Den som din farfar grundade i ett garage?|The one your grandfather founded in a garage?
+Sara|El mismo. La demanda ha crecido y nos falta capital.|Just den. Efterfrågan har ökat och vi saknar kapital.|That very one. Demand has grown and we lack capital.
+Erik|¿Y qué dicen los números?|Och vad säger siffrorna?|And what do the numbers say?
+Sara|Que es una oferta excelente. Demasiado buena.|Att det är ett utmärkt bud. Nästan för bra.|That it's an excellent offer. Almost too good.
+Erik|¿Dónde está la trampa?|Var är haken?|Where's the catch?
+Sara|Quieren la marca, no a la gente. Cerrarían el taller.|De vill ha varumärket, inte personalen. De skulle stänga verkstaden.|They want the brand, not the staff. They would close the workshop.
+Erik|Entonces no es una venta. Es un entierro.|Då är det ingen försäljning. Det är en begravning.|Then it's not a sale. It's a funeral.
+Sara|Justo. Por eso he hablado con el banco y con los empleados.|Precis. Därför har jag pratat med banken och de anställda.|Exactly. That's why I've talked to the bank and the employees.
+Erik|¿Y?|Och?|And?
+Sara|Compran el cuarenta por ciento entre todos. Nos quedamos.|De köper fyrtio procent tillsammans. Vi blir kvar.|Together they're buying forty percent. We're staying.
+?¿Qué quiere la empresa alemana?|La marca|El taller|Al personal
+?¿Qué pasaría con el taller?|Lo cerrarían|Lo ampliarían|Lo moverían a Alemania
+?¿Quién compra el cuarenta por ciento?|Los empleados|El banco|El abuelo
+@c106|El vecino que recurre
+Karin|El vecino ha recurrido la licencia otra vez.|Grannen har överklagat bygglovet igen.|The neighbor has appealed the building permit again.
+Omar|¿Con qué argumento?|Med vilket argument?|On what grounds?
+Karin|Que la casa le quita la vista al lago.|Att huset tar hans utsikt över sjön.|That the house blocks his view of the lake.
+Omar|¿Y es verdad?|Och stämmer det?|And is it true?
+Karin|Solo desde el cuarto de baño, si se sube a una silla.|Bara från badrummet, om han står på en stol.|Only from the bathroom, if he stands on a chair.
+Omar|Entonces el tribunal lo rechazará.|Då kommer domstolen att avslå det.|Then the court will reject it.
+Karin|Seguro, pero tarda un año. Y cada mes cuesta dinero.|Säkert, men det tar ett år. Och varje månad kostar pengar.|Surely, but it takes a year. And every month costs money.
+Omar|¿Has hablado con él? Sin abogados, digo.|Har du pratat med honom? Utan advokater, menar jag.|Have you talked to him? Without lawyers, I mean.
+Karin|No. ¿Qué le ofrezco?|Nej. Vad ska jag erbjuda?|No. What should I offer?
+Omar|Una ventana en el tejado. Con vistas al lago.|Ett takfönster. Med utsikt över sjön.|A skylight. With a view of the lake.
+?¿Qué ha hecho el vecino?|Recurrir la licencia|Vender su casa|Romper una ventana
+?¿Desde dónde perdería la vista?|Desde el baño|Desde el salón|Desde el jardín
+?¿Qué solución propone Omar?|Regalarle una ventana en el tejado|Ir a juicio|Hacer la casa más baja
+@c107|El puente que canta
+Sofia|Los vecinos dicen que el puente canta.|Grannarna säger att bron sjunger.|The neighbors say the bridge sings.
+Omar|¿Que canta? ¿Cuándo?|Sjunger? När då?|Sings? When?
+Sofia|Cuando el viento viene del oeste, a doce metros por segundo.|När vinden kommer från väster, tolv meter per sekund.|When the wind comes from the west, at twelve meters per second.
+Omar|Entonces son los cables. El viento los hace vibrar.|Då är det kablarna. Vinden får dem att vibrera.|Then it's the cables. The wind makes them vibrate.
+Sofia|¿Es peligroso?|Är det farligt?|Is it dangerous?
+Omar|Hoy no. Pero con los años, la fatiga puede romper el acero.|Inte i dag. Men med åren kan utmattning knäcka stålet.|Not today. But over the years, fatigue can break the steel.
+Sofia|¿Qué hacemos?|Vad gör vi?|What do we do?
+Omar|Poner amortiguadores y medir la tensión en cada cable.|Vi sätter in dämpare och mäter spänningen i varje kabel.|We put in dampers and measure the stress in each cable.
+Sofia|Una vecina ha preguntado si se puede conservar el sonido.|En granne har frågat om man kan behålla ljudet.|One neighbor has asked if we can keep the sound.
+Omar|Dile que lo grabe. En abril se calla.|Säg åt henne att spela in det. I april tystnar den.|Tell her to record it. In April it goes quiet.
+?¿Qué produce el sonido?|Los cables que vibran con el viento|Los carros|Una máquina
+?¿Qué peligro hay a largo plazo?|La fatiga del acero|El ruido|La lluvia
+?¿Qué van a instalar?|Amortiguadores|Altavoces|Ventanas
+@c108|El experimento del café
+Erik|Tengo una hipótesis: tomamos demasiado café.|Jag har en hypotes: vi dricker för mycket kaffe.|I have a hypothesis: we drink too much coffee.
+Sara|Eso no es una hipótesis, es un hecho.|Det är ingen hypotes, det är ett faktum.|That's not a hypothesis, it's a fact.
+Erik|Quiero demostrarlo. Esta semana, medio grupo toma descafeinado.|Jag vill bevisa det. Den här veckan får halva gruppen koffeinfritt.|I want to prove it. This week, half the group gets decaf.
+Sara|¿Y lo saben?|Och vet de om det?|And do they know?
+Erik|No. Si lo supieran, el experimento no valdría.|Nej. Om de visste det skulle experimentet inte gälla.|No. If they knew, the experiment wouldn't count.
+Sara|¿Y la ética?|Och etiken då?|What about ethics?
+Erik|Solo es café, Sara.|Det är bara kaffe, Sara.|It's only coffee, Sara.
+Sara|Llevo tres días con dolor de cabeza.|Jag har haft huvudvärk i tre dagar.|I've had a headache for three days.
+Erik|Interesante. Es un dato muy valioso.|Intressant. Det är mycket värdefull data.|Interesting. That's very valuable data.
+Sara|Erik. Dame un café. De verdad.|Erik. Ge mig en kaffe. En riktig.|Erik. Give me a coffee. A real one.
+?¿Qué hace Erik en secreto?|Dar café descafeinado a medio grupo|Esconder el café|Vender café
+?¿Por qué no se lo dice al grupo?|El experimento no valdría|Se enojarían con Sara|Se le olvidó
+?¿Qué le pasa a Sara?|Le duele la cabeza|No puede dormir|Está de vacaciones
+@c109|Lo que no se dice
+Lucía|¿Por qué nunca hablas de tu padre?|Varför pratar du aldrig om din pappa?|Why don't you ever talk about your father?
+Johan|Es un hombre difícil. Orgulloso y callado.|Han är en svår man. Stolt och tystlåten.|He's a difficult man. Proud and quiet.
+Lucía|Me suena de algo.|Det låter bekant.|That sounds familiar.
+Johan|Muy graciosa. Discutimos hace diez años y ninguno pidió perdón.|Mycket roligt. Vi grälade för tio år sedan och ingen bad om ursäkt.|Very funny. We had an argument ten years ago and neither of us apologized.
+Lucía|¿Por qué discutieron?|Vad grälade ni om?|What did you argue about?
+Johan|Sinceramente, no me acuerdo.|Ärligt talat minns jag inte.|Honestly, I don't remember.
+Lucía|¿Y él se acordará?|Tror du att han minns det?|Do you think he remembers?
+Johan|Seguro. No olvida nada.|Säkert. Han glömmer ingenting.|Surely. He never forgets anything.
+Lucía|Entonces llámalo y pregúntale. Es una buena excusa.|Ring och fråga honom då. Det är en bra ursäkt.|Then call and ask him. It's a good excuse.
+Johan|Está sonando. ¿Papá? Soy yo. Sí… yo también.|Det ringer. Pappa? Det är jag. Ja… jag också.|It's ringing. Dad? It's me. Yes… me too.
+?¿Cómo describe Johan a su padre?|Orgulloso y callado|Alegre y hablador|Perezoso
+?¿Por qué discutieron?|Johan no se acuerda|Por dinero|Por una mujer
+?¿Qué hace Johan al final?|Llama a su padre|Escribe una carta|Se va de viaje
+@c110|El titular
+Karin|«El ingeniero que salvó el pueblo». Sales en la portada.|”Ingenjören som räddade byn”. Du är på förstasidan.|"The engineer who saved the village". You're on the front page.
+Omar|Qué vergüenza. Solo cerré una válvula.|Så pinsamt. Jag stängde bara en ventil.|How embarrassing. I only closed a valve.
+Karin|El reportaje dice que «desafió a la corriente».|Reportaget säger att du ”trotsade strömmen”.|The story says you "defied the current".
+Omar|El agua me llegaba a los tobillos.|Vattnet gick mig till anklarna.|The water came up to my ankles.
+Karin|Es una metáfora. Los periodistas necesitan héroes.|Det är en metafor. Journalister behöver hjältar.|It's a metaphor. Journalists need heroes.
+Omar|¿Y no mencionan a los bomberos?|Nämner de inte brandmännen?|Don't they mention the firefighters?
+Karin|En la página doce, en letra pequeña.|På sidan tolv, med liten text.|On page twelve, in small print.
+Omar|Voy a llamar al periódico. Que lo corrijan.|Jag ringer tidningen. De får rätta det.|I'm calling the paper. They'll have to correct it.
+Karin|¿Y perder la fama?|Och förlora berömmelsen?|And lose your fame?
+Omar|La fama dura un día. A los bomberos los vuelvo a ver el lunes.|Berömmelsen varar en dag. Brandmännen träffar jag igen på måndag.|Fame lasts a day. I'll see the firefighters again on Monday.
+?¿Qué hizo Omar en realidad?|Cerrar una válvula|Salvar a un niño|Construir un dique
+?¿A quién casi no menciona el periódico?|A los bomberos|Al alcalde|A Karin
+?¿Qué decide hacer Omar?|Pedir que lo corrijan|Dar otra entrevista|Guardar el periódico

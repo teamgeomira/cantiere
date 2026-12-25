@@ -1,0 +1,280 @@
+# 1|vida|Primeras palabras
+- Saludar y despedirse
+hola|hej|hello|Hola, ¿cómo estás?|Hej, hur mår du?|Hello, how are you?
+buenos días|god morgon|good morning|Buenos días, Erik.|God morgon, Erik.|Good morning, Erik.
+buenas noches|god natt|good night|Buenas noches, duerme bien.|God natt, sov gott.|Good night, sleep well.
+adiós|hej då|goodbye|Adiós, nos vemos mañana.|Hej då, vi ses i morgon.|Goodbye, see you tomorrow.
+gracias|tack|thank you|Gracias por la ayuda.|Tack för hjälpen.|Thank you for the help.
+de nada|varsågod|you're welcome|De nada, no fue nada.|Varsågod, det var så lite.|You're welcome, it was nothing.
+perdón|ursäkta|excuse me|Perdón, ¿dónde está el baño?|Ursäkta, var är toaletten?|Excuse me, where is the toilet?
+lo siento|förlåt|sorry|Lo siento, llego tarde.|Förlåt, jag är sen.|Sorry, I'm late.
+sí|ja|yes|Sí, quiero café.|Ja, jag vill ha kaffe.|Yes, I want coffee.
+no|nej|no|No, hoy no puedo.|Nej, jag kan inte i dag.|No, I can't today.
+- Yo, tú, nosotros
+yo|jag|I|Yo soy de Ecuador.|Jag kommer från Ecuador.|I am from Ecuador.
+tú|du|you|¿Tú hablas sueco?|Pratar du svenska?|Do you speak Swedish?
+él|han|he|Él trabaja en Estocolmo.|Han arbetar i Stockholm.|He works in Stockholm.
+ella|hon|she|Ella es mi hermana.|Hon är min syster.|She is my sister.
+nosotros|vi|we|Nosotros vivimos aquí.|Vi bor här.|We live here.
+ustedes|ni|you (plural)|¿Ustedes son amigos?|Är ni vänner?|Are you friends?
+ellos|de|they|Ellos tienen dos hijos.|De har två barn.|They have two children.
+quién|vem|who|¿Quién es él?|Vem är han?|Who is he?
+qué|vad|what|¿Qué es eso?|Vad är det?|What is that?
+esto|det här|this|Esto es para ti.|Det här är till dig.|This is for you.
+- Presentarse
+llamarse|att heta|to be called|Me llamo Sofía.|Jag heter Sofia.|My name is Sofia.
+ser, estar|att vara|to be|Estoy muy cansado.|Jag är mycket trött.|I am very tired.
+tener|att ha|to have|Tengo un perro.|Jag har en hund.|I have a dog.
+venir|att komma|to come|¿Vienes con nosotros?|Kommer du med oss?|Are you coming with us?
+vivir (en un lugar)|att bo|to live|Vivo en Malmö.|Jag bor i Malmö.|I live in Malmö.
+hablar|att prata|to speak|Hablamos español en casa.|Vi pratar spanska hemma.|We speak Spanish at home.
+el nombre|ett namn|name|¿Cuál es tu nombre?|Vad är ditt namn?|What is your name?
+el país|ett land|country|Suecia es un país grande.|Sverige är ett stort land.|Sweden is a big country.
+el idioma|ett språk|language|Aprendo un idioma nuevo.|Jag lär mig ett nytt språk.|I'm learning a new language.
+de dónde|varifrån|where from|¿De dónde vienes?|Varifrån kommer du?|Where do you come from?
+- Entender y preguntar
+entender|att förstå|to understand|No entiendo la pregunta.|Jag förstår inte frågan.|I don't understand the question.
+saber|att veta|to know|No sé la respuesta.|Jag vet inte svaret.|I don't know the answer.
+aprender|att lära sig|to learn|Quiero aprender sueco.|Jag vill lära mig svenska.|I want to learn Swedish.
+repetir|att upprepa|to repeat|¿Puedes repetir la palabra?|Kan du upprepa ordet?|Can you repeat the word?
+preguntar|att fråga|to ask|Siempre puedes preguntar.|Du kan alltid fråga.|You can always ask.
+responder|att svara|to answer|Ella responde rápido.|Hon svarar snabbt.|She answers quickly.
+la palabra|ett ord|word|Es una palabra difícil.|Det är ett svårt ord.|It's a difficult word.
+la pregunta|en fråga|question|Tengo una pregunta.|Jag har en fråga.|I have a question.
+despacio|långsamt|slowly|Él habla despacio.|Han pratar långsamt.|He speaks slowly.
+otra vez|igen|again|Dilo otra vez.|Säg det igen.|Say it again.
+- Dónde, cuándo, por qué
+dónde|var|where|¿Dónde vives?|Var bor du?|Where do you live?
+cuándo|när|when|¿Cuándo empieza la clase?|När börjar lektionen?|When does the class start?
+por qué|varför|why|¿Por qué lloras?|Varför gråter du?|Why are you crying?
+cómo|hur|how|¿Cómo se escribe eso?|Hur stavas det?|How do you spell that?
+cuánto|hur mycket|how much|¿Cuánto cuesta?|Hur mycket kostar det?|How much does it cost?
+aquí|här|here|Estoy aquí.|Jag är här.|I am here.
+allí|där|there|El baño está allí.|Toaletten är där.|The toilet is there.
+ahora|nu|now|Comemos ahora.|Vi äter nu.|We are eating now.
+también|också|also|Yo también tengo hambre.|Jag är också hungrig.|I am also hungry.
+pero|men|but|Es caro, pero bueno.|Det är dyrt men bra.|It's expensive but good.
+# 2|vida|La gente y la familia
+- La familia cercana
+la familia|en familj|family|Mi familia vive en Quito.|Min familj bor i Quito.|My family lives in Quito.
+la madre|en mamma|mother|Mi madre se llama Rosa.|Min mamma heter Rosa.|My mother's name is Rosa.
+el padre|en pappa|father|Mi padre trabaja mucho.|Min pappa arbetar mycket.|My father works a lot.
+el hermano|en bror|brother|Tengo un hermano mayor.|Jag har en äldre bror.|I have an older brother.
+la hermana|en syster|sister|Mi hermana estudia en Lund.|Min syster studerar i Lund.|My sister studies in Lund.
+el hijo|en son|son|Su hijo tiene cinco años.|Hennes son är fem år.|Her son is five years old.
+la hija|en dotter|daughter|Nuestra hija canta bien.|Vår dotter sjunger bra.|Our daughter sings well.
+el niño|ett barn|child|El niño juega en el parque.|Barnet leker i parken.|The child is playing in the park.
+los padres|föräldrar|parents|Mis padres están jubilados.|Mina föräldrar är pensionärer.|My parents are retired.
+el bebé|en bebis|baby|El bebé duerme.|Bebisen sover.|The baby is sleeping.
+- Hombres, mujeres, amigos
+el hombre|en man|man|Ese hombre es mi jefe.|Den mannen är min chef.|That man is my boss.
+la mujer|en kvinna|woman|La mujer lee un libro.|Kvinnan läser en bok.|The woman is reading a book.
+el chico|en pojke|boy|El chico tiene una bicicleta.|Pojken har en cykel.|The boy has a bicycle.
+la chica|en flicka|girl|La chica habla inglés.|Flickan pratar engelska.|The girl speaks English.
+el amigo|en vän|friend|Erik es un buen amigo.|Erik är en god vän.|Erik is a good friend.
+la persona|en person|person|Es una persona tranquila.|Det är en lugn person.|He is a calm person.
+la gente|folk|people|Hay mucha gente aquí.|Det är mycket folk här.|There are a lot of people here.
+el vecino|en granne|neighbor|Nuestro vecino es amable.|Vår granne är snäll.|Our neighbor is kind.
+el esposo|en make|husband|Mi esposo cocina hoy.|Min make lagar mat i dag.|My husband is cooking today.
+la esposa|en fru|wife|Su esposa es sueca.|Hans fru är svensk.|His wife is Swedish.
+- Abuelos, tíos y primos
+la abuela materna|en mormor|grandmother|Mi abuela hace un pan muy rico.|Min mormor bakar gott bröd.|My grandmother bakes tasty bread.
+el abuelo paterno|en farfar|grandfather|Mi abuelo tiene ochenta años.|Min farfar är åttio år.|My grandfather is eighty years old.
+el tío|en farbror|uncle|Mi tío vive en España.|Min farbror bor i Spanien.|My uncle lives in Spain.
+la tía|en moster|aunt|Visitamos a mi tía los domingos.|Vi besöker min moster på söndagar.|We visit my aunt on Sundays.
+el primo|en kusin|cousin|Mi primo es bombero.|Min kusin är brandman.|My cousin is a firefighter.
+el nieto|ett barnbarn|grandchild|Tienen tres nietos.|De har tre barnbarn.|They have three grandchildren.
+el novio|en pojkvän|boyfriend|Su novio es de Perú.|Hennes pojkvän kommer från Peru.|Her boyfriend is from Peru.
+la novia|en flickvän|girlfriend|Mi novia estudia medicina.|Min flickvän läser medicin.|My girlfriend studies medicine.
+la mascota|ett husdjur|pet|¿Tienes una mascota?|Har du ett husdjur?|Do you have a pet?
+el gato|en katt|cat|El gato está en el sofá.|Katten ligger i soffan.|The cat is on the sofa.
+- Cómo es la gente
+joven|ung|young|Ella es muy joven.|Hon är mycket ung.|She is very young.
+viejo|gammal|old|Mi carro es viejo.|Min bil är gammal.|My car is old.
+alto|lång|tall|Tu hermano es muy alto.|Din bror är väldigt lång.|Your brother is very tall.
+bajo|kort|short|Soy más bajo que tú.|Jag är kortare än du.|I am shorter than you.
+grande|stor|big|Tienen una casa grande.|De har ett stort hus.|They have a big house.
+pequeño|liten|small|Vivimos en un pueblo pequeño.|Vi bor i en liten by.|We live in a small village.
+bonito|vacker|beautiful|¡Qué día tan bonito!|Vilken vacker dag!|What a beautiful day!
+simpático|trevlig|nice|Tu amiga es muy simpática.|Din vän är mycket trevlig.|Your friend is very nice.
+fuerte|stark|strong|El café está muy fuerte.|Kaffet är mycket starkt.|The coffee is very strong.
+inteligente|smart|smart|Es una niña inteligente.|Hon är en smart flicka.|She is a smart girl.
+- La vida juntos
+casado|gift|married|¿Estás casado?|Är du gift?|Are you married?
+soltero|singel|single|Mi hermano está soltero.|Min bror är singel.|My brother is single.
+la edad|en ålder|age|Tenemos la misma edad.|Vi är i samma ålder.|We are the same age.
+nacer|att födas|to be born|Nací en Ecuador.|Jag föddes i Ecuador.|I was born in Ecuador.
+amar|att älska|to love|Te amo.|Jag älskar dig.|I love you.
+gustar|att gilla|to like|Me gusta la música.|Jag gillar musik.|I like music.
+ayudar|att hjälpa|to help|¿Me puedes ayudar?|Kan du hjälpa mig?|Can you help me?
+conocer|att känna|to know|¿Conoces a Karin?|Känner du Karin?|Do you know Karin?
+juntos|tillsammans|together|Comemos juntos cada domingo.|Vi äter tillsammans varje söndag.|We eat together every Sunday.
+la vida|ett liv|life|La vida en Suecia es tranquila.|Livet i Sverige är lugnt.|Life in Sweden is calm.
+# 3|vida|Números, tiempo y fechas
+- Del uno al diez
+uno|ett|one|Quiero un pan y un café.|Jag vill ha ett bröd och en kaffe.|I want one bread roll and one coffee.
+dos|två|two|Tengo dos gatos.|Jag har två katter.|I have two cats.
+tres|tre|three|Trabajo tres días a la semana.|Jag arbetar tre dagar i veckan.|I work three days a week.
+cuatro|fyra|four|Somos cuatro en la familia.|Vi är fyra i familjen.|There are four of us in the family.
+cinco|fem|five|El tren sale en cinco minutos.|Tåget går om fem minuter.|The train leaves in five minutes.
+seis|sex|six|Me levanto a las seis.|Jag går upp klockan sex.|I get up at six.
+siete|sju|seven|La semana tiene siete días.|Veckan har sju dagar.|The week has seven days.
+ocho|åtta|eight|Duermo ocho horas.|Jag sover åtta timmar.|I sleep eight hours.
+nueve|nio|nine|Abrimos a las nueve.|Vi öppnar klockan nio.|We open at nine.
+diez|tio|ten|Cuesta diez coronas.|Det kostar tio kronor.|It costs ten kronor.
+- Números más grandes
+cero|noll|zero|Hoy hace cero grados.|Det är noll grader i dag.|It's zero degrees today.
+once|elva|eleven|Son las once.|Klockan är elva.|It's eleven o'clock.
+doce|tolv|twelve|Almorzamos a las doce.|Vi äter lunch klockan tolv.|We have lunch at twelve.
+trece|tretton|thirteen|Hay trece sillas.|Det finns tretton stolar.|There are thirteen chairs.
+quince|femton|fifteen|Espera quince minutos.|Vänta i femton minuter.|Wait fifteen minutes.
+veinte|tjugo|twenty|Tengo veinte años.|Jag är tjugo år.|I am twenty years old.
+treinta|trettio|thirty|El curso dura treinta días.|Kursen är trettio dagar lång.|The course is thirty days long.
+cincuenta|femtio|fifty|La multa es de cincuenta coronas.|Böterna är på femtio kronor.|The fine is fifty kronor.
+cien|hundra|hundred|El boleto cuesta cien coronas.|Biljetten kostar hundra kronor.|The ticket costs a hundred kronor.
+mil|tusen|thousand|Son mil kilómetros.|Det är tusen kilometer.|It's a thousand kilometers.
+- Los días de la semana
+lunes|måndag|Monday|El lunes tengo una reunión.|På måndag har jag ett möte.|On Monday I have a meeting.
+martes|tisdag|Tuesday|Los martes voy al gimnasio.|På tisdagar går jag till gymmet.|On Tuesdays I go to the gym.
+miércoles|onsdag|Wednesday|El miércoles está cerrado.|På onsdag är det stängt.|It's closed on Wednesday.
+jueves|torsdag|Thursday|Los jueves comemos sopa.|På torsdagar äter vi soppa.|On Thursdays we eat soup.
+viernes|fredag|Friday|¡Por fin es viernes!|Äntligen är det fredag!|It's finally Friday!
+sábado|lördag|Saturday|El sábado hay fiesta.|På lördag är det fest.|There's a party on Saturday.
+domingo|söndag|Sunday|El domingo descansamos.|På söndag vilar vi.|On Sunday we rest.
+el día|en dag|day|Hoy es un buen día.|I dag är en bra dag.|Today is a good day.
+la semana|en vecka|week|La próxima semana viajo.|Nästa vecka reser jag.|Next week I'm traveling.
+el fin de semana|en helg|weekend|¿Qué haces este fin de semana?|Vad gör du i helgen?|What are you doing this weekend?
+- La hora y el día
+la hora|en timme|hour|Vuelvo en una hora.|Jag är tillbaka om en timme.|I'll be back in an hour.
+el minuto|en minut|minute|Espera un minuto.|Vänta en minut.|Wait a minute.
+el reloj|en klocka|clock|El reloj está en la pared.|Klockan hänger på väggen.|The clock is on the wall.
+la mañana|en morgon|morning|Corro por la mañana.|Jag springer på morgonen.|I run in the morning.
+la tarde|en eftermiddag|afternoon|Nos vemos en la tarde.|Vi ses i eftermiddag.|See you this afternoon.
+la noche (antes de dormir)|en kväll|evening|En la noche vemos una película.|På kvällen ser vi en film.|In the evening we watch a movie.
+la noche|en natt|night|La noche es oscura.|Natten är mörk.|The night is dark.
+hoy|i dag|today|Hoy hace sol.|I dag är det soligt.|It's sunny today.
+mañana|i morgon|tomorrow|Mañana trabajo desde casa.|I morgon arbetar jag hemifrån.|Tomorrow I'm working from home.
+ayer|i går|yesterday|Ayer llovió.|Det regnade i går.|It rained yesterday.
+- Meses, estaciones y frecuencia
+el mes|en månad|month|Me quedo un mes.|Jag stannar en månad.|I'm staying for a month.
+la fecha|ett datum|date|¿Qué fecha es hoy?|Vilket datum är det i dag?|What is today's date?
+el cumpleaños|en födelsedag|birthday|Mañana es mi cumpleaños.|I morgon är det min födelsedag.|Tomorrow is my birthday.
+la primavera|en vår|spring|En primavera hay flores.|På våren finns det blommor.|In spring there are flowers.
+el verano|en sommar|summer|El verano en Suecia es corto.|Sommaren i Sverige är kort.|Summer in Sweden is short.
+el otoño|en höst|fall|En otoño llueve mucho.|På hösten regnar det mycket.|In the fall it rains a lot.
+el invierno|en vinter|winter|El invierno es largo y frío.|Vintern är lång och kall.|Winter is long and cold.
+siempre|alltid|always|Ella siempre llega a tiempo.|Hon kommer alltid i tid.|She always arrives on time.
+a veces|ibland|sometimes|A veces trabajo de noche.|Ibland arbetar jag på natten.|Sometimes I work at night.
+nunca|aldrig|never|Nunca bebo café en la noche.|Jag dricker aldrig kaffe på kvällen.|I never drink coffee in the evening.
+# 4|vida|La casa
+- Las habitaciones
+la casa|ett hus|house|La casa tiene dos pisos.|Huset har två våningar.|The house has two floors.
+el apartamento|en lägenhet|apartment|Buscamos un apartamento.|Vi letar efter en lägenhet.|We are looking for an apartment.
+el cuarto|ett rum|room|Mi cuarto es pequeño.|Mitt rum är litet.|My room is small.
+la cocina|ett kök|kitchen|Comemos en la cocina.|Vi äter i köket.|We eat in the kitchen.
+el baño|ett badrum|bathroom|El baño está ocupado.|Badrummet är upptaget.|The bathroom is occupied.
+el dormitorio|ett sovrum|bedroom|El dormitorio da al jardín.|Sovrummet ligger mot trädgården.|The bedroom faces the garden.
+la sala|ett vardagsrum|living room|La tele está en la sala.|Teven står i vardagsrummet.|The TV is in the living room.
+la puerta|en dörr|door|Cierra la puerta, por favor.|Stäng dörren, tack.|Close the door, please.
+la ventana|ett fönster|window|La ventana está abierta.|Fönstret är öppet.|The window is open.
+la llave|en nyckel|key|No encuentro la llave.|Jag hittar inte nyckeln.|I can't find the key.
+- Los muebles
+la mesa|ett bord|table|Los platos están en la mesa.|Tallrikarna står på bordet.|The plates are on the table.
+la silla|en stol|chair|Esta silla es cómoda.|Den här stolen är bekväm.|This chair is comfortable.
+la cama|en säng|bed|El niño está en la cama.|Barnet ligger i sängen.|The child is in bed.
+el sofá|en soffa|sofa|Compramos un sofá nuevo.|Vi köpte en ny soffa.|We bought a new sofa.
+la lámpara|en lampa|lamp|La lámpara no funciona.|Lampan fungerar inte.|The lamp doesn't work.
+el armario|en garderob|closet|La ropa está en el armario.|Kläderna hänger i garderoben.|The clothes are in the closet.
+el refrigerador|ett kylskåp|refrigerator|La leche está en el refrigerador.|Mjölken står i kylskåpet.|The milk is in the refrigerator.
+la cocina (aparato)|en spis|stove|La cocina está caliente.|Spisen är varm.|The stove is hot.
+el espejo|en spegel|mirror|Hay un espejo en el baño.|Det finns en spegel i badrummet.|There is a mirror in the bathroom.
+la alfombra|en matta|rug|La alfombra es roja.|Mattan är röd.|The rug is red.
+- El edificio
+el piso (planta)|en våning|floor|Vivo en el tercer piso.|Jag bor på tredje våningen.|I live on the third floor.
+la escalera|en trappa|stairs|Subimos por la escalera.|Vi går uppför trappan.|We go up the stairs.
+el ascensor|en hiss|elevator|El ascensor está dañado.|Hissen är trasig.|The elevator is broken.
+el balcón|en balkong|balcony|Tomamos café en el balcón.|Vi dricker kaffe på balkongen.|We drink coffee on the balcony.
+el jardín|en trädgård|garden|El jardín tiene un manzano.|Trädgården har ett äppelträd.|The garden has an apple tree.
+la pared|en vägg|wall|El cuadro está en la pared.|Tavlan hänger på väggen.|The picture is on the wall.
+el suelo|ett golv|floor|El suelo está mojado.|Golvet är vått.|The floor is wet.
+el techo|ett tak|roof|El techo es de metal.|Taket är av plåt.|The roof is made of metal.
+la lavandería|en tvättstuga|laundry room|La lavandería está en el sótano.|Tvättstugan ligger i källaren.|The laundry room is in the basement.
+la basura|sopor|garbage|Saca la basura, por favor.|Gå ut med soporna, tack.|Take out the garbage, please.
+- Hacer cosas en casa
+abrir|att öppna|to open|¿Puedes abrir la ventana?|Kan du öppna fönstret?|Can you open the window?
+cerrar|att stänga|to close|La tienda cierra a las ocho.|Affären stänger klockan åtta.|The store closes at eight.
+limpiar|att städa|to clean|Limpiamos la casa los sábados.|Vi städar huset på lördagar.|We clean the house on Saturdays.
+cocinar|att laga mat|to cook|Me gusta cocinar.|Jag gillar att laga mat.|I like to cook.
+lavar|att tvätta|to wash|Tengo que lavar la ropa.|Jag måste tvätta kläderna.|I have to wash the clothes.
+dormir|att sova|to sleep|Los niños duermen.|Barnen sover.|The children are sleeping.
+sentarse|att sätta sig|to sit down|Puedes sentarte aquí.|Du kan sätta dig här.|You can sit down here.
+encender|att tända|to turn on|Enciende la luz.|Tänd lampan.|Turn on the light.
+apagar|att släcka|to turn off|Apaga la luz.|Släck lampan.|Turn off the light.
+mudarse|att flytta|to move|Nos mudamos en mayo.|Vi flyttar i maj.|We are moving in May.
+- Dónde están las cosas
+en, dentro de|i|in|El libro está en la mochila.|Boken ligger i ryggsäcken.|The book is in the backpack.
+sobre|på|on|Las llaves están sobre la mesa.|Nycklarna ligger på bordet.|The keys are on the table.
+debajo de|under|under|El gato está debajo de la cama.|Katten är under sängen.|The cat is under the bed.
+al lado de|bredvid|next to|El banco está al lado de la farmacia.|Banken ligger bredvid apoteket.|The bank is next to the pharmacy.
+entre|mellan|between|Me siento entre mis hermanos.|Jag sitter mellan mina bröder.|I sit between my brothers.
+delante de|framför|in front of|Hay un carro delante de la casa.|Det står en bil framför huset.|There is a car in front of the house.
+detrás de|bakom|behind|El jardín está detrás de la casa.|Trädgården ligger bakom huset.|The garden is behind the house.
+cerca|nära|near|Vivo cerca del trabajo.|Jag bor nära jobbet.|I live near work.
+afuera|utomhus|outside|Los niños juegan afuera.|Barnen leker utomhus.|The children are playing outside.
+en casa|hemma|at home|Hoy me quedo en casa.|I dag stannar jag hemma.|Today I'm staying at home.
+# 5|vida|Comida y compras
+- El desayuno
+el pan|ett bröd|bread|Compro pan fresco cada día.|Jag köper färskt bröd varje dag.|I buy fresh bread every day.
+la leche|mjölk|milk|¿Quieres leche en el café?|Vill du ha mjölk i kaffet?|Do you want milk in your coffee?
+el agua|vatten|water|Un vaso de agua, por favor.|Ett glas vatten, tack.|A glass of water, please.
+el café|kaffe|coffee|Los suecos beben mucho café.|Svenskar dricker mycket kaffe.|Swedes drink a lot of coffee.
+el té|te|tea|Prefiero té verde.|Jag föredrar grönt te.|I prefer green tea.
+el queso|ost|cheese|El queso es muy rico.|Osten är mycket god.|The cheese is very tasty.
+el huevo|ett ägg|egg|Desayuno dos huevos.|Jag äter två ägg till frukost.|I have two eggs for breakfast.
+la mantequilla|smör|butter|Pan con mantequilla y queso.|Bröd med smör och ost.|Bread with butter and cheese.
+el azúcar|socker|sugar|Tomo el café sin azúcar.|Jag dricker kaffe utan socker.|I drink coffee without sugar.
+el desayuno|en frukost|breakfast|El desayuno está listo.|Frukosten är klar.|Breakfast is ready.
+- Frutas y verduras
+la manzana|ett äpple|apple|Una manzana al día.|Ett äpple om dagen.|An apple a day.
+el plátano|en banan|banana|El plátano está maduro.|Bananen är mogen.|The banana is ripe.
+la naranja|en apelsin|orange|Quiero dos naranjas.|Jag vill ha två apelsiner.|I want two oranges.
+la papa|en potatis|potato|Comemos papas con carne.|Vi äter potatis med kött.|We eat potatoes with meat.
+el tomate|en tomat|tomato|Los tomates son de España.|Tomaterna kommer från Spanien.|The tomatoes are from Spain.
+la cebolla|en lök|onion|Corta la cebolla.|Hacka löken.|Chop the onion.
+la zanahoria|en morot|carrot|Al conejo le gustan las zanahorias.|Kaninen gillar morötter.|The rabbit likes carrots.
+la ensalada|en sallad|salad|Hago una ensalada grande.|Jag gör en stor sallad.|I'm making a big salad.
+la fruta|en frukt|fruit|La fruta es sana.|Frukt är nyttigt.|Fruit is healthy.
+la verdura|en grönsak|vegetable|Come más verduras.|Ät mer grönsaker.|Eat more vegetables.
+- El almuerzo y la cena
+la carne|kött|meat|No como carne.|Jag äter inte kött.|I don't eat meat.
+el pollo|kyckling|chicken|Pollo con arroz, por favor.|Kyckling med ris, tack.|Chicken with rice, please.
+el pescado|fisk|fish|Los viernes comemos pescado.|På fredagar äter vi fisk.|On Fridays we eat fish.
+el arroz|ris|rice|El arroz está listo.|Riset är klart.|The rice is ready.
+la sopa|en soppa|soup|La sopa está muy caliente.|Soppan är mycket varm.|The soup is very hot.
+la sal|salt|salt|Falta un poco de sal.|Det behövs lite salt.|It needs a little salt.
+la cerveza|en öl|beer|Una cerveza fría, por favor.|En kall öl, tack.|A cold beer, please.
+el vino|ett vin|wine|Este vino es de Chile.|Det här vinet kommer från Chile.|This wine is from Chile.
+el helado|en glass|ice cream|¿Compramos un helado?|Ska vi köpa en glass?|Shall we buy an ice cream?
+la cena|en middag|dinner|La cena es a las seis.|Middagen är klockan sex.|Dinner is at six.
+- En la tienda
+la tienda|en affär|store|La tienda abre a las diez.|Affären öppnar klockan tio.|The store opens at ten.
+el dinero|pengar|money|No tengo dinero.|Jag har inga pengar.|I don't have any money.
+el precio|ett pris|price|¿Cuál es el precio?|Vad är priset?|What is the price?
+la caja|en kassa|checkout|Hay cola en la caja.|Det är kö i kassan.|There is a line at the checkout.
+la bolsa|en påse|bag|¿Necesita una bolsa?|Behöver du en påse?|Do you need a bag?
+el recibo|ett kvitto|receipt|¿Quiere el recibo?|Vill du ha kvittot?|Do you want the receipt?
+la tarjeta|ett kort|card|Pago con tarjeta.|Jag betalar med kort.|I'm paying by card.
+caro|dyr|expensive|El restaurante es caro.|Restaurangen är dyr.|The restaurant is expensive.
+barato|billig|cheap|Este abrigo es barato.|Den här jackan är billig.|This coat is cheap.
+gratis|gratis|free|El agua es gratis.|Vattnet är gratis.|The water is free.
+- Comer, beber, comprar
+comer|att äta|to eat|¿Dónde quieres comer?|Var vill du äta?|Where do you want to eat?
+beber|att dricka|to drink|Hay que beber mucha agua.|Man ska dricka mycket vatten.|You should drink a lot of water.
+comprar|att köpa|to buy|Voy a comprar leche.|Jag ska köpa mjölk.|I'm going to buy milk.
+pagar|att betala|to pay|¿Puedo pagar con el celular?|Kan jag betala med mobilen?|Can I pay with my phone?
+costar|att kosta|to cost|¿Cuánto cuesta la camisa?|Vad kostar skjortan?|How much does the shirt cost?
+necesitar|att behöva|to need|Necesito ayuda.|Jag behöver hjälp.|I need help.
+querer|att vilja|to want|Ella quiere ir a casa.|Hon vill gå hem.|She wants to go home.
+con hambre|hungrig|hungry|El perro tiene hambre.|Hunden är hungrig.|The dog is hungry.
+con sed|törstig|thirsty|Tengo mucha sed.|Jag är mycket törstig.|I am very thirsty.
+rico|god|tasty|La comida está muy rica.|Maten är mycket god.|The food is very tasty.

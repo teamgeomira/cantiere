@@ -1,0 +1,115 @@
+sv:varsågod|Se dice al dar algo y también para responder a «gracias».
+sv:ursäkta|Para llamar la atención de alguien. Para pedir perdón se dice förlåt.
+sv:förlåt|Para pedir perdón. Para llamar a un mesero o pasar, ursäkta.
+sv:hej då|Más informal todavía: hej hej o vi ses.
+sv:du|Se usa con todo el mundo, también con jefes y médicos.
+sv:de|Se escribe de, pero se dice «dom».
+sv:att veta|Saber un dato. Conocer a una persona es känna.
+sv:att känna|Conocer a alguien, y también sentir. Saber un dato es veta.
+sv:en mormor|Abuela por parte de madre. La madre del padre es farmor.
+sv:en farfar|Abuelo por parte de padre. El padre de la madre es morfar.
+sv:en farbror|Tío por parte de padre. El hermano de la madre es morbror.
+sv:en moster|Tía por parte de madre. La hermana del padre es faster.
+sv:en kusin|Sirve para primo y para prima.
+sv:ett barnbarn|Literalmente, hijo de hijo.
+sv:att gå|Ir andando. En carro, tren o avión se dice åka.
+sv:att åka|Ir en un vehículo. Andando se dice gå.
+sv:att köra|Manejar tú. Ir de pasajero es åka.
+sv:att få|También es «poder, tener permiso»: får jag sitta här?
+sv:att tro|Creer sin estar seguro. Para dar una opinión se dice tycka.
+sv:att tänka|Pensar, y también «tener la intención de».
+sv:att handla|Hacer la compra. Handla om es «tratar de».
+sv:en fika|Pausa con café y algo dulce, casi sagrada en el trabajo.
+sv:lagom|Ni mucho ni poco: lo justo. Muy sueco y sin traducción exacta.
+sv:en öl|En öl es una cerveza, un vaso. La bebida en general es öl, sin artículo.
+sv:en semester|Vacaciones del trabajo. Las del colegio son lov.
+sv:att leka|Jugar de niños. A un deporte, a las cartas o un instrumento: spela.
+sv:en våning|Es una planta del edificio. También se usa para un apartamento grande.
+sv:hemma|Estar en casa. Ir a casa es hem.
+sv:här|Aquí, sin movimiento. Hacia aquí es hit.
+sv:där|Allí, sin movimiento. Hacia allí es dit.
+sv:var|Dónde. Adónde es vart. También es el pasado de är.
+sv:kanske|El verbo va detrás: kanske kommer han.
+sv:rolig|Divertido, gracioso. Aburrido es tråkig.
+sv:få|Pocos. Es la misma forma que el verbo få, recibir.
+sv:ett pris|Es precio y también premio. El contexto lo aclara.
+sv:att sluta|Dejar de o terminar. Att stänga es cerrar.
+sv:i dag|También se escribe junto: idag.
+sv:i morgon|También se escribe junto: imorgon. Por la mañana es på morgonen.
+sv:i går|También se escribe junto: igår.
+sv:en tid|En el médico o en una oficina, tid es la cita.
+sv:en kö|Se lee con k, no con «sh».
+sv:att låna|Pedir prestado. Prestar es låna ut.
+sv:att låna ut|Prestar. Pedir prestado es låna.
+sv:en vikarie|Muy habitual en colegios y hospitales.
+sv:en sambo|Pareja con la que vives sin estar casado. Särbo, si cada uno vive en su casa.
+sv:allemansrätten|Permite andar, acampar una noche y recoger bayas en terreno ajeno, sin molestar.
+sv:midsommar|Se celebra el fin de semana más cercano al 21 de junio.
+sv:julafton|En Suecia la fiesta grande es el 24 de diciembre, no el 25.
+sv:en myndighet|Se usa para Skatteverket, Försäkringskassan, Migrationsverket…
+sv:ett personnummer|Fecha de nacimiento y cuatro cifras. Lo piden en todas partes.
+sv:en förskola|Mucha gente la sigue llamando dagis.
+sv:ett bygglov|Lo concede el municipio, kommunen.
+sv:en detaljplan|La aprueba el municipio y decide qué se puede construir.
+sv:en egenkontroll|El constructor comprueba y firma su propio trabajo.
+sv:en besiktningsman|Hoy se prefiere besiktningsperson, sin género.
+sv:en talesperson|Antes se decía talesman.
+sv:ingen ko på isen|Literalmente: no hay ninguna vaca en el hielo.
+sv:att köpa grisen i säcken|Literalmente: comprar el cerdo dentro del saco.
+sv:att gå som katten kring het gröt|Literalmente: andar como el gato alrededor de las gachas calientes.
+sv:att slå två flugor i en smäll|Literalmente: matar dos moscas de un golpe.
+sv:att kosta skjortan|Literalmente: costar la camisa.
+sv:att ha huvudet i det blå|Literalmente: tener la cabeza en lo azul.
+sv:morgonstund har guld i mund|Literalmente: la mañana tiene oro en la boca.
+sv:mycket skrik för lite ull|Literalmente: mucho grito y poca lana.
+sv:att springa på|La fuerza va en på. Sin fuerza, es correr sobre algo.
+sv:att hälsa på|Con la fuerza en på, visitar. Con la fuerza en hälsa, saludar.
+en:you|Sirve para tú, usted y ustedes.
+en:to know|Vale para saber y para conocer.
+en:to be|Es ser y estar. También la edad y el hambre: I'm thirty, I'm hungry.
+en:apartment|En el Reino Unido se dice flat.
+en:elevator|En el Reino Unido se dice lift.
+en:truck|En el Reino Unido se dice lorry.
+en:subway|En el Reino Unido se dice underground, y en Londres, Tube.
+en:pants|En el Reino Unido, pants es ropa interior. El pantalón es trousers.
+en:soccer|En el Reino Unido se dice football.
+en:garbage|En el Reino Unido se dice rubbish.
+en:trash|En el Reino Unido se dice rubbish.
+en:sidewalk|En el Reino Unido se dice pavement.
+en:floor|En Estados Unidos, first floor es la planta baja. En el Reino Unido, el primer piso.
+en:closet|En el Reino Unido se dice wardrobe.
+en:store|En el Reino Unido se dice shop.
+en:gas station|En el Reino Unido se dice petrol station.
+en:highway|En el Reino Unido se dice motorway.
+en:driver's license|En el Reino Unido se dice driving licence.
+en:vacation|En el Reino Unido se dice holiday.
+en:resume|En el Reino Unido se dice CV.
+en:round trip|En el Reino Unido se dice return.
+en:drywall|En el Reino Unido se dice plasterboard.
+en:crosswalk|En el Reino Unido se dice zebra crossing.
+en:traffic circle|En el Reino Unido se dice roundabout.
+en:to borrow|Pedir prestado. Prestar es lend.
+en:to lend|Prestar. Pedir prestado es borrow.
+en:sensible|Significa sensato. Sensible es sensitive.
+en:sensitive|Es sensible. Sensible, en inglés, es sensato.
+en:library|Es biblioteca. La librería es bookstore.
+en:to realize|Es darse cuenta. Realizar es carry out.
+en:information|No se cuenta: some information, nunca informations.
+en:advice|No se cuenta: a piece of advice.
+en:luggage|No se cuenta: two pieces of luggage.
+en:homework|No se cuenta: no lleva plural.
+en:news|Parece plural pero va con is: the news is good.
+en:staff|Es un grupo: the staff is o the staff are.
+en:to teach|Enseñar. Aprender es learn.
+en:to rent|Vale para el que alquila y para el inquilino.
+en:success|Es éxito. Suceso es event.
+en:argument|También es discusión, pelea con palabras.
+en:to make|Crear algo. Realizar una tarea es do.
+en:to do|Realizar una tarea. Crear algo es make.
+en:engineer|Lleva an: an engineer.
+en:to say|Decir algo. Decir a alguien es tell: he told me.
+en:to hear|Oír sin querer. Escuchar es listen to.
+en:to listen|Con un objeto lleva to: listen to me.
+en:to look for|Buscar. Look at es mirar.
+en:to look at|Mirar. Buscar es look for.
+en:actually|Es en realidad. Actualmente es currently.

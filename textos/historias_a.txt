@@ -1,0 +1,255 @@
+@a101|El vecino nuevo
+Elsa|¡Hola! ¿Eres nuevo aquí?|Hej! Är du ny här?|Hi! Are you new here?
+Omar|¡Hola! Sí, me llamo Omar.|Hej! Ja, jag heter Omar.|Hi! Yes, my name is Omar.
+Elsa|Yo me llamo Elsa. También vivo aquí.|Jag heter Elsa. Jag bor också här.|My name is Elsa. I live here too.
+Omar|Perdón, ¿qué? Un poco más despacio, por favor.|Förlåt, vad? Lite långsammare, tack.|Sorry, what? A little slower, please.
+Elsa|Vivo aquí. ¿Entiendes?|Jag bor här. Förstår du?|I live here. Do you understand?
+Omar|Sí, ahora entiendo. ¡Gracias!|Ja, nu förstår jag. Tack!|Yes, now I understand. Thank you!
+Elsa|¿De dónde eres, Omar?|Varifrån kommer du, Omar?|Where are you from, Omar?
+Omar|Soy de Chile. ¿Y tú?|Jag kommer från Chile. Och du?|I'm from Chile. And you?
+Elsa|Soy de aquí. ¡Adiós, Omar, nos vemos!|Jag kommer härifrån. Hej då, Omar, vi ses!|I'm from here. Goodbye, Omar, see you!
+?¿De dónde es Omar?|De Chile|De Suecia|No lo dice
+?¿Qué pide Omar?|Que hable más despacio|Que repita su nombre|Que abra la puerta
+?¿Dónde vive Elsa?|En el mismo sitio que Omar|En Chile|En otra ciudad
+@a102|La foto
+Anna|¿Quiénes son las personas de la foto?|Vilka är personerna på bilden?|Who are the people in the photo?
+Johan|Es mi familia. Esta es mi madre.|Det är min familj. Det här är min mamma.|It's my family. This is my mother.
+Anna|¡Qué joven es! ¿Y el hombre alto?|Vad ung hon är! Och den långa mannen?|She's so young! And the tall man?
+Johan|Es mi hermano. Está casado y tiene dos hijos.|Det är min bror. Han är gift och har två barn.|That's my brother. He's married and has two children.
+Anna|¿Y quién es la niña pequeña?|Och vem är den lilla flickan?|And who is the little girl?
+Johan|Es su hija, Maja. Tiene cuatro años.|Det är hans dotter, Maja. Hon är fyra år.|That's his daughter, Maja. She's four years old.
+Anna|¿Y el gato?|Och katten?|And the cat?
+Johan|El gato es el jefe de la familia.|Katten är familjens chef.|The cat is the boss of the family.
+?¿Quién es el hombre alto?|El hermano de Johan|El padre de Johan|Un vecino
+?¿Cuántos hijos tiene el hermano?|Dos|Uno|Cuatro
+?Según Johan, ¿quién manda en la familia?|El gato|La madre|Maja
+@a103|El cumpleaños
+Sara|¿Cuándo es tu cumpleaños?|När är din födelsedag?|When is your birthday?
+Erik|El quince de mayo. ¿Y el tuyo?|Den femtonde maj. Och din?|May fifteenth. And yours?
+Sara|Es el viernes. ¡Cumplo treinta!|Det är på fredag. Jag fyller trettio!|It's on Friday. I'm turning thirty!
+Erik|¿Este viernes? ¿Vas a hacer una fiesta?|Nu på fredag? Ska du ha fest?|This Friday? Are you having a party?
+Sara|Sí, el sábado por la noche, a las siete.|Ja, på lördag kväll, klockan sju.|Yes, on Saturday night, at seven o'clock.
+Erik|El sábado trabajo hasta las ocho.|På lördag jobbar jag till åtta.|On Saturday I work until eight.
+Sara|No importa. Ven a las ocho y media.|Det gör inget. Kom halv nio.|That's okay. Come at half past eight.
+Erik|¡Perfecto! Siempre llego a tiempo para el pastel.|Perfekt! Jag kommer alltid i tid till tårtan.|Perfect! I'm always on time for the cake.
+?¿Cuántos años cumple Sara?|Treinta|Trece|Quince
+?¿A qué hora empieza la fiesta?|A las siete|A las ocho|A las ocho y media
+?¿A qué hora llegará Erik?|A las ocho y media|A las siete|A las nueve y media
+@a104|El apartamento
+Karin|Este es el apartamento. La cocina está aquí.|Det här är lägenheten. Köket är här.|This is the apartment. The kitchen is here.
+Omar|Es grande. ¿Cuántas habitaciones tiene el apartamento?|Det är stort. Hur många rum har lägenheten?|It's big. How many rooms does the apartment have?
+Karin|Tres. El dormitorio está al lado del baño.|Tre. Sovrummet är bredvid badrummet.|Three. The bedroom is next to the bathroom.
+Omar|¿Hay ascensor?|Finns det hiss?|Is there an elevator?
+Karin|No, pero solo es el segundo piso.|Nej, men det är bara andra våningen.|No, but it's only the second floor.
+Omar|¿Y dónde lavo la ropa?|Och var tvättar jag kläderna?|And where do I wash my clothes?
+Karin|En la lavandería, en el sótano.|I tvättstugan, i källaren.|In the laundry room, in the basement.
+Omar|Me gusta el balcón. ¿Cuándo me puedo mudar?|Jag gillar balkongen. När kan jag flytta in?|I like the balcony. When can I move in?
+?¿Qué hay al lado del dormitorio?|El baño|La cocina|El balcón
+?¿Qué no tiene el edificio?|Ascensor|Lavandería|Sótano
+?¿Qué le gusta a Omar?|El balcón|La cocina|La escalera
+@a105|En la caja
+Eva|¡Hola! ¿Quieres una bolsa?|Hej! Vill du ha en påse?|Hi! Do you want a bag?
+Johan|No, gracias. Tengo una.|Nej tack. Jag har en.|No, thanks. I have one.
+Eva|Leche, pan, queso y doce huevos.|Mjölk, bröd, ost och tolv ägg.|Milk, bread, cheese and twelve eggs.
+Johan|Espera, ¿cuánto cuestan las manzanas?|Vänta, vad kostar äpplena?|Wait, how much are the apples?
+Eva|Veinticinco coronas el kilo. Hoy están baratas.|Tjugofem kronor kilot. De är billiga i dag.|Twenty-five kronor a kilo. They're cheap today.
+Johan|Bien, me llevo cuatro.|Bra, jag tar fyra.|Good, I'll take four.
+Eva|Son ciento ochenta coronas. ¿Con tarjeta?|Det blir hundraåttio kronor. Med kort?|That's one hundred and eighty kronor. By card?
+Johan|Sí. ¡Ay, no! Mi tarjeta está en casa.|Ja. Åh nej! Mitt kort är hemma.|Yes. Oh no! My card is at home.
+Eva|También puedes pagar con el celular.|Du kan betala med mobilen också.|You can pay with your phone too.
+?¿Cuántas manzanas compra Johan?|Cuatro|Doce|Ninguna
+?¿Cuánto es en total?|180 coronas|118 coronas|80 coronas
+?¿Qué problema tiene Johan?|Dejó la tarjeta en casa|No tiene bolsa|No quedan huevos
+@a106|¿Dónde está la estación?
+Lucía|Perdone, ¿dónde está la estación?|Ursäkta, var ligger stationen?|Excuse me, where is the station?
+Lars|Siga recto y gire a la izquierda en la iglesia.|Gå rakt fram och sväng vänster vid kyrkan.|Go straight ahead and turn left at the church.
+Lucía|¿Está lejos?|Är det långt?|Is it far?
+Lars|No, diez minutos a pie.|Nej, tio minuter till fots.|No, ten minutes on foot.
+Lucía|Mi tren sale dentro de ocho minutos.|Mitt tåg går om åtta minuter.|My train leaves in eight minutes.
+Lars|Entonces tome el autobús. La parada está ahí.|Ta bussen då. Hållplatsen är där.|Then take the bus. The stop is over there.
+Lucía|¿Dónde compro el boleto?|Var köper jag biljetten?|Where do I buy the ticket?
+Lars|En el celular. ¡Corra, ya viene el autobús!|I mobilen. Spring, bussen kommer nu!|On your phone. Run, the bus is coming now!
+?¿Dónde hay que girar?|En la iglesia|En el semáforo|En el puente
+?¿Cuánto falta para el tren?|Ocho minutos|Diez minutos|Dieciocho minutos
+?¿Cómo va a ir Lucía?|En autobús|A pie|En taxi
+@a107|Primer día en la obra
+Karin|Buenos días. ¿Eres el ingeniero nuevo?|God morgon. Är du den nya ingenjören?|Good morning. Are you the new engineer?
+Omar|Sí, me llamo Omar. ¿Quién es el jefe?|Ja, jag heter Omar. Vem är chefen?|Yes, my name is Omar. Who is the boss?
+Karin|Soy yo. Aquí tienes un casco y un chaleco.|Det är jag. Här är en hjälm och en väst.|I am. Here's a helmet and a vest.
+Omar|Gracias. ¿Qué hacemos hoy?|Tack. Vad gör vi i dag?|Thanks. What are we doing today?
+Karin|La excavadora cava para el muro nuevo.|Grävmaskinen gräver för den nya muren.|The excavator is digging for the new wall.
+Omar|En el plano, el agujero es más grande.|På ritningen är hålet större.|On the drawing, the hole is bigger.
+Karin|¿De verdad? Enséñame.|Verkligen? Visa mig.|Really? Show me.
+Omar|Mira: seis metros, no cinco.|Titta: sex meter, inte fem.|Look: six meters, not five.
+Karin|Tienes razón. ¡Buen trabajo para un primer día!|Du har rätt. Bra jobbat för en första dag!|You're right. Good work for a first day!
+?¿Quién es la jefa?|Karin|La jefa no está|La chofer de la grúa
+?¿Qué descubre Omar?|Que el agujero es demasiado pequeño|Que falta un casco|Que el muro está sucio
+?¿Cuánto debe medir el agujero?|Seis metros|Cinco metros|Dieciséis metros
+@a108|El cliente espera
+Anna|Johan, ¿has mandado el correo al cliente?|Johan, har du skickat mejlet till kunden?|Johan, have you sent the email to the customer?
+Johan|No lo encuentro. La computadora es muy lenta.|Jag hittar det inte. Datorn är så långsam.|I can't find it. The computer is so slow.
+Anna|La reunión empieza dentro de diez minutos.|Mötet börjar om tio minuter.|The meeting starts in ten minutes.
+Johan|¿Puedes buscar el documento en papel?|Kan du leta efter dokumentet på papper?|Can you look for the paper document?
+Anna|Está en tu escritorio, debajo del periódico.|Det ligger på ditt skrivbord, under tidningen.|It's on your desk, under the newspaper.
+Johan|¡Qué bien! ¿Tienes un bolígrafo?|Vad bra! Har du en penna?|Great! Do you have a pen?
+Anna|Sí, toma. Y el cliente acaba de llamar.|Ja, varsågod. Och kunden har precis ringt.|Yes, here you go. And the customer just called.
+Johan|¿Qué ha dicho?|Vad sa han?|What did he say?
+Anna|Que está enfermo. La reunión es mañana.|Att han är sjuk. Mötet är i morgon.|That he's sick. The meeting is tomorrow.
+?¿Dónde está el documento?|Debajo del periódico|En la computadora|En la impresora
+?¿Por qué no hay reunión hoy?|El cliente está enfermo|La computadora no funciona|Johan llega tarde
+?¿Cuándo es la reunión?|Mañana|Dentro de diez minutos|El lunes
+@a109|Hace frío
+Sofia|¿Por qué no llevas gorro? ¡Hace muchísimo frío!|Varför har du ingen mössa? Det är jättekallt!|Why aren't you wearing a hat? It's freezing!
+Omar|En mi país no tenemos inviernos así.|I mitt land har vi inga sådana vintrar.|In my country we don't have winters like this.
+Sofia|Tienes la nariz roja y estás tosiendo.|Du är röd om näsan och du hostar.|Your nose is red and you're coughing.
+Omar|Estoy bien. Solo me duele la garganta.|Jag mår bra. Jag har bara ont i halsen.|I'm fine. I just have a sore throat.
+Sofia|¿Y la cabeza?|Och huvudet?|And your head?
+Omar|También. Y los pies. Y la espalda.|Också. Och fötterna. Och ryggen.|That too. And my feet. And my back.
+Sofia|Estás resfriado. Vamos a la farmacia.|Du är förkyld. Vi går till apoteket.|You have a cold. Let's go to the pharmacy.
+Omar|¿Y después?|Och sedan?|And then?
+Sofia|Después te compramos una chaqueta. ¡Y calcetines!|Sedan köper vi en jacka till dig. Och strumpor!|Then we'll buy you a jacket. And socks!
+?¿Qué tiene Omar?|Un resfriado|Fiebre alta|Un pie roto
+?¿Adónde van primero?|A la farmacia|Al hospital|A casa
+?¿Qué van a comprar después?|Una chaqueta y calcetines|Un gorro y guantes|Unos zapatos rojos
+@a110|La maleta
+Erik|Tu maleta pesa muchísimo. ¿Qué llevas?|Din resväska är jättetung. Vad har du i den?|Your suitcase is really heavy. What's in it?
+Lucía|Solo ropa. Y algunos libros.|Bara kläder. Och några böcker.|Just clothes. And a few books.
+Erik|¿Cuántos libros?|Hur många böcker?|How many books?
+Lucía|Doce. Me gusta leer cuando descanso.|Tolv. Jag gillar att läsa när jag vilar.|Twelve. I like to read when I rest.
+Erik|¡Pero si nos vamos dos días!|Men vi åker i två dagar!|But we're going for two days!
+Lucía|Nunca se sabe. Puede llover.|Man vet aldrig. Det kan regna.|You never know. It might rain.
+Erik|Deja diez libros en casa, por favor.|Lämna tio böcker hemma, tack.|Leave ten books at home, please.
+Lucía|Está bien. Pero entonces me llevo todos los zapatos.|Okej. Men då tar jag med alla skor.|Okay. But then I'm taking all my shoes.
+?¿Por qué pesa la maleta?|Lleva doce libros|Lleva muchos zapatos|Lleva herramientas
+?¿Cuánto dura el viaje?|Dos días|Doce días|Diez días
+?¿Qué quiere llevar Lucía al final?|Todos sus zapatos|Todos sus libros|Un paraguas
+@a201|El concierto
+Anna|¿Qué haces el sábado?|Vad gör du på lördag?|What are you doing on Saturday?
+Johan|Primero duermo sin despertador. Luego voy a entrenar.|Först sover jag utan väckarklocka. Sedan ska jag träna.|First I'll sleep without an alarm clock. Then I'm going to work out.
+Anna|¿Quieres venir a un concierto por la noche?|Vill du följa med på en konsert på kvällen?|Do you want to come to a concert in the evening?
+Johan|Depende. ¿Quién toca?|Det beror på. Vem spelar?|It depends. Who's playing?
+Anna|Mi hermano. Canta y toca la guitarra.|Min bror. Han sjunger och spelar gitarr.|My brother. He sings and plays the guitar.
+Johan|¿Es bueno?|Är han bra?|Is he good?
+Anna|Digamos que practica mucho.|Han övar mycket, kan man säga.|Let's say he practices a lot.
+Johan|Está bien, voy. Pero me siento cerca de la salida.|Okej, jag kommer. Men jag sitter nära utgången.|Okay, I'll come. But I'm sitting near the exit.
+?¿Qué va a hacer Johan antes del concierto?|Entrenar|Trabajar|Tocar la guitarra
+?¿Quién da el concierto?|El hermano de Anna|Un grupo famoso|Johan
+?¿Qué sospecha Johan?|Que la música quizá no sea buena|Que la entrada es cara|Que va a llover
+@a202|Hongos
+Karin|Mira, ¡cuántos hongos hay aquí!|Titta, vad mycket svamp det finns här!|Look, there are so many mushrooms here!
+Omar|¿Se pueden comer todos?|Kan man äta alla?|Can you eat all of them?
+Karin|¡No! Los blancos son venenosos. Recoge solo los amarillos.|Nej! De vita är giftiga. Plocka bara de gula.|No! The white ones are poisonous. Only pick the yellow ones.
+Omar|Qué silencio hay en el bosque. Espera, ¿qué es ese ruido?|Det är så tyst i skogen. Vänta, vad är det för ljud?|It's so quiet in the forest. Wait, what's that sound?
+Karin|Quédate quieto. Hay un alce detrás del árbol.|Stå stilla. Det står en älg bakom trädet.|Stand still. There's a moose behind the tree.
+Omar|¡Es enorme! ¿Es peligroso?|Den är enorm! Är den farlig?|It's huge! Is it dangerous?
+Karin|Normalmente no. Pero no lo molestes.|Vanligtvis inte. Men stör den inte.|Usually not. But don't disturb it.
+Omar|Se está comiendo nuestras bayas.|Den äter upp våra bär.|It's eating our berries.
+Karin|Entonces hoy cenamos solo hongos.|Då blir det bara svamp till middag.|Then it's just mushrooms for dinner.
+?¿Qué hongos se pueden recoger?|Los amarillos|Los blancos|Todos
+?¿Qué ven detrás del árbol?|Un alce|Un oso|Un ciervo
+?¿Qué se come el animal?|Las bayas|Los hongos|Los sándwiches
+@a203|La fuga
+Lucía|Hola, soy la inquilina del tercer piso. Hay una fuga debajo del fregadero.|Hej, jag är hyresgästen på tredje våningen. Det läcker under diskbänken.|Hi, I'm the tenant on the third floor. There's a leak under the sink.
+Lars|¿Desde hace cuánto gotea?|Hur länge har det läckt?|How long has it been leaking?
+Lucía|Desde ayer. He puesto un cubo, pero ya está lleno.|Sedan i går. Jag har ställt dit en hink, men den är redan full.|Since yesterday. I've put a bucket there, but it's already full.
+Lars|¿Has cerrado el agua?|Har du stängt av vattnet?|Have you turned off the water?
+Lucía|No sé dónde se cierra.|Jag vet inte var man stänger av det.|I don't know where you turn it off.
+Lars|En el armario, a la izquierda. Hay una llave roja.|I skåpet, till vänster. Det finns en röd kran.|In the cupboard, on the left. There's a red valve.
+Lucía|Ya está. ¿Cuándo viene alguien?|Så där. När kommer någon?|Done. When is someone coming?
+Lars|El plomero llega dentro de una hora.|Rörmokaren kommer om en timme.|The plumber will be there in an hour.
+Lucía|Gracias. Voy a buscar otro cubo, por si acaso.|Tack. Jag hämtar en hink till, för säkerhets skull.|Thanks. I'll get another bucket, just in case.
+?¿Desde cuándo hay una fuga?|Desde ayer|Desde hace una hora|Desde el lunes
+?¿Dónde se cierra el agua?|En el armario|En el sótano|En el baño
+?¿Cuándo llega el plomero?|En una hora|Mañana|Por la tarde
+@a204|En el centro de salud
+Ingrid|¿Qué ha pasado?|Vad har hänt?|What happened?
+Johan|Me caí de una escalera en el trabajo.|Jag ramlade från en stege på jobbet.|I fell off a ladder at work.
+Ingrid|¿Dónde te duele?|Var gör det ont?|Where does it hurt?
+Johan|El brazo. No puedo moverlo.|I armen. Jag kan inte röra den.|My arm. I can't move it.
+Ingrid|Está hinchado. Tenemos que hacer una radiografía.|Den är svullen. Vi måste röntga den.|It's swollen. We have to X-ray it.
+Johan|¿Está roto?|Är den bruten?|Is it broken?
+Ingrid|Todavía no lo sé. ¿Eres alérgico a algo?|Det vet jag inte än. Är du allergisk mot något?|I don't know yet. Are you allergic to anything?
+Johan|Solo a los lunes.|Bara mot måndagar.|Only to Mondays.
+Ingrid|Entonces te doy la baja hasta el martes.|Då sjukskriver jag dig till tisdag.|Then I'll sign you off sick until Tuesday.
+?¿Cómo se hizo daño Johan?|Se cayó de una escalera|Chocó con la bici|Levantó una caja
+?¿Qué le van a hacer?|Una radiografía|Un análisis de sangre|Una vacuna
+?¿A qué dice que es alérgico?|A los lunes|A los antibióticos|A las nueces
+@a205|Una mesa para dos
+Eva|Bienvenidos. ¿Reservaron una mesa?|Välkomna. Har ni bokat bord?|Welcome. Have you booked a table?
+Erik|No. ¿Hay una mesa libre para dos?|Nej. Finns det ett ledigt bord för två?|No. Is there a free table for two?
+Eva|Sí, junto a la ventana. Aquí está la carta.|Ja, vid fönstret. Här är menyn.|Yes, by the window. Here's the menu.
+Sara|¿Qué nos recomiendas?|Vad rekommenderar du?|What do you recommend?
+Eva|El salmón es fresco de hoy. Y las albóndigas son receta de mi abuela.|Laxen är färsk i dag. Och köttbullarna är mormors recept.|The salmon is fresh today. And the meatballs are my grandmother's recipe.
+Sara|Yo no como carne. El salmón, por favor.|Jag äter inte kött. Laxen, tack.|I don't eat meat. The salmon, please.
+Erik|Para mí, las albóndigas. Y dos aguas.|Köttbullarna för mig. Och två vatten.|The meatballs for me. And two waters.
+Eva|¿Algo más?|Något mer?|Anything else?
+Erik|Sí. ¿Podemos pedir ya el postre?|Ja. Kan vi beställa efterrätten redan nu?|Yes. Can we order dessert right away?
+?¿Dónde está la mesa?|Junto a la ventana|En la terraza|Cerca de la cocina
+?¿Qué pide Sara?|Salmón|Albóndigas|Solo agua
+?¿Qué quiere hacer Erik ya?|Pedir el postre|Pagar la cuenta|Cambiar de mesa
+@a206|Vuelo cancelado
+Lucía|Perdone, en la pantalla pone que mi vuelo está cancelado.|Ursäkta, det står på skärmen att mitt flyg är inställt.|Excuse me, the screen says my flight is canceled.
+Lars|Sí, hay una tormenta de nieve. Hoy no sale nada.|Ja, det är snöstorm. Ingenting går i dag.|Yes, there's a snowstorm. Nothing is leaving today.
+Lucía|¿Y mi equipaje? Ya lo he facturado.|Och mitt bagage? Jag har redan checkat in det.|And my luggage? I've already checked it in.
+Lars|Se queda aquí hasta mañana.|Det stannar här till i morgon.|It stays here until tomorrow.
+Lucía|¿Pagan ustedes el hotel?|Betalar ni hotellet?|Do you pay for the hotel?
+Lars|Sí, aquí tiene un vale para la habitación y la cena.|Ja, här är en kupong för rum och middag.|Yes, here's a voucher for a room and dinner.
+Lucía|¿A qué hora sale el vuelo nuevo?|Hur dags går det nya flyget?|What time does the new flight leave?
+Lars|A las seis y cuarto de la mañana.|Kvart över sex på morgonen.|At a quarter past six in the morning.
+Lucía|¡Qué temprano! Bueno, al menos ceno gratis.|Så tidigt! Nåja, jag får i alla fall gratis middag.|So early! Well, at least I get a free dinner.
+?¿Por qué se cancela el vuelo?|Por una tormenta de nieve|Por una huelga|Por una avería
+?¿Dónde se queda el equipaje?|En el aeropuerto|En el hotel|Con Lucía
+?¿Cuándo sale el vuelo nuevo?|A las 6:15|A las 6:45|A las 5:45
+@a207|Agua en la excavación
+Omar|Karin, hay agua en la excavación.|Karin, det är vatten i schaktet.|Karin, there's water in the pit.
+Karin|¿Mucha?|Mycket?|A lot?
+Omar|Unos treinta centímetros. Ha llovido toda la noche.|Ungefär trettio centimeter. Det har regnat hela natten.|About thirty centimeters. It has rained all night.
+Karin|Entonces no podemos hormigonar hoy.|Då kan vi inte gjuta i dag.|Then we can't pour the concrete today.
+Omar|El hormigón llega a las diez.|Betongen kommer klockan tio.|The concrete arrives at ten o'clock.
+Karin|Llama ahora y cambia la entrega a mañana.|Ring nu och flytta leveransen till i morgon.|Call now and move the delivery to tomorrow.
+Omar|¿Y el agua?|Och vattnet?|And the water?
+Karin|Trae la bomba grande y dos mangueras.|Hämta den stora pumpen och två slangar.|Get the big pump and two hoses.
+Omar|También tenemos que revisar la armadura.|Vi måste också kontrollera armeringen.|We also have to check the reinforcement.
+Karin|Exacto. Y el suelo: la arcilla está muy blanda.|Precis. Och marken: leran är väldigt mjuk.|Exactly. And the ground: the clay is very soft.
+?¿Por qué hay agua?|Ha llovido toda la noche|Se rompió un tubo|Dejaron una manguera abierta
+?¿Qué hay que cambiar de día?|La entrega del hormigón|La reunión con el cliente|El trabajo de la grúa
+?¿Qué tiene que traer Omar?|Una bomba y dos mangueras|Dos bombas|Más armadura
+@a208|Casi un accidente
+Karin|¡Cuidado! ¡No pases por ahí!|Akta dig! Gå inte där!|Watch out! Don't walk there!
+Johan|¿Por qué? ¿Qué pasa?|Varför? Vad är det?|Why? What is it?
+Karin|La grúa está levantando vigas encima de ti.|Kranen lyfter balkar ovanför dig.|The crane is lifting beams above you.
+Johan|No vi ninguna valla. ¿Dónde está?|Jag såg ingen avspärrning. Var är den?|I didn't see any barrier. Where is it?
+Karin|Alguien la ha quitado. Eso está prohibido.|Någon har tagit bort den. Det är förbjudet.|Someone has removed it. That's forbidden.
+Johan|La vuelvo a poner. ¿Escribo un informe?|Jag sätter tillbaka den. Ska jag skriva en rapport?|I'll put it back. Should I write a report?
+Karin|Sí, siempre, aunque no haya pasado nada.|Ja, alltid, även om ingenting har hänt.|Yes, always, even if nothing has happened.
+Johan|¿Y mi casco? No estaba abrochado.|Och min hjälm? Den var inte knäppt.|And my helmet? It wasn't fastened.
+Karin|Escríbelo también. Así aprendemos todos.|Skriv det också. Då lär vi oss alla.|Write that too. That way we all learn.
+?¿Qué peligro había?|Vigas levantadas por la grúa|Un agujero sin tapar|Un cable eléctrico
+?¿Qué había hecho alguien?|Quitar la valla|Parar la grúa|Romper un casco
+?¿Cuándo hay que escribir un informe?|Siempre, aunque no pase nada|Solo si hay heridos|Solo los viernes
+@a209|Una cita que cambia
+Sofia|Construcciones Berg, habla Sofia.|Bergs Bygg, det är Sofia.|Berg Construction, this is Sofia speaking.
+Erik|Hola, me llamo Erik Lind. ¿Puedo hablar con Anna?|Hej, jag heter Erik Lind. Kan jag få prata med Anna?|Hello, my name is Erik Lind. Can I speak to Anna?
+Sofia|Está en una reunión. ¿Quieres dejar un mensaje?|Hon sitter i möte. Vill du lämna ett meddelande?|She's in a meeting. Would you like to leave a message?
+Erik|Sí. Tenemos una cita mañana a las dos, pero no puedo.|Ja. Vi har en tid i morgon klockan två, men jag kan inte.|Yes. We have an appointment tomorrow at two, but I can't make it.
+Sofia|¿Quieres aplazarla?|Vill du skjuta upp den?|Do you want to postpone it?
+Erik|Sí, si puede ser al jueves, a la misma hora.|Ja, gärna till torsdag, samma tid.|Yes, to Thursday if possible, same time.
+Sofia|El jueves le va bien. Te mando una confirmación.|Torsdag passar henne. Jag skickar en bekräftelse.|Thursday works for her. I'll send you a confirmation.
+Erik|Perfecto. Mi correo es Erik punto Lind…|Perfekt. Min mejl är Erik punkt Lind…|Perfect. My email is Erik dot Lind…
+Sofia|Perdona, hay mala cobertura. ¿Puedes hablar más alto?|Ursäkta, det är dålig täckning. Kan du prata högre?|Sorry, the signal is bad. Can you speak up?
+?¿Dónde está Anna?|En una reunión|De vacaciones|En casa
+?¿A qué día cambian la cita?|Al jueves|Al martes|Al viernes
+?¿Por qué le pide Sofia que hable más alto?|Hay mala cobertura|Hay una fiesta|Erik está enfermo
+@a210|La llamada
+Lucía|Estás muy callado. ¿Estás preocupado?|Du är så tyst. Är du orolig?|You're so quiet. Are you worried?
+Omar|Un poco nervioso. Hoy me contestan sobre el trabajo.|Lite nervös. I dag får jag svar om jobbet.|A little nervous. I get the answer about the job today.
+Lucía|Eres trabajador y honrado. Seguro que va bien.|Du är flitig och ärlig. Det går säkert bra.|You're hardworking and honest. I'm sure it will go well.
+Omar|Había otros veinte candidatos, y hablan mejor que yo.|Det var tjugo andra sökande, och de pratar bättre än jag.|There were twenty other applicants, and they speak better than me.
+Lucía|Quizá, pero tú eres más valiente. ¡Suena el teléfono!|Kanske, men du är modigare. Telefonen ringer!|Maybe, but you're braver. The phone is ringing!
+Omar|¿Sí? Sí, soy yo. Entiendo. ¡Muchas gracias!|Hallå? Ja, det är jag. Jag förstår. Tack så mycket!|Hello? Yes, that's me. I understand. Thank you so much!
+Lucía|¿Y? ¡Cuéntame!|Och? Berätta!|And? Tell me!
+Omar|¡Empiezo el lunes!|Jag börjar på måndag!|I start on Monday!
+Lucía|¡Lo sabía! Estoy muy orgullosa de ti.|Jag visste det! Jag är så stolt över dig.|I knew it! I'm so proud of you.
+?¿Qué espera Omar?|La respuesta de un trabajo|El resultado de un examen|Un paquete
+?¿Cuántos candidatos más había?|Veinte|Doce|Dos
+?¿Cuándo empieza?|El lunes|Mañana|Dentro de un mes

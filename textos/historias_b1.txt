@@ -1,0 +1,132 @@
+@b101|La cola
+Lucía|Buenos días. Quiero renovar mi permiso de residencia.|God morgon. Jag vill förnya mitt uppehållstillstånd.|Good morning. I want to renew my residence permit.
+Lars|¿Tienes número de turno?|Har du en nummerlapp?|Do you have a queue ticket?
+Lucía|Sí, el ochenta y siete. Espero desde las nueve.|Ja, åttiosju. Jag har väntat sedan nio.|Yes, eighty-seven. I've been waiting since nine.
+Lars|Aquí falta un documento. Tu contrato de trabajo.|Här saknas ett dokument. Ditt anställningsavtal.|There's a document missing here. Your employment contract.
+Lucía|Lo mandé por internet la semana pasada.|Jag skickade det på nätet förra veckan.|I sent it online last week.
+Lars|Ah, aquí está. Entonces todo está completo.|Jaha, här är det. Då är allt komplett.|Ah, here it is. Then everything is complete.
+Lucía|¿Cuánto tarda la decisión?|Hur lång tid tar beslutet?|How long does the decision take?
+Lars|Normalmente dos meses. Puedes seguir trabajando mientras tanto.|Vanligtvis två månader. Du får jobba under tiden.|Usually two months. You can keep working in the meantime.
+Lucía|Perfecto. ¿Necesito firmar algo?|Perfekt. Behöver jag skriva under något?|Perfect. Do I need to sign anything?
+Lars|Aquí, aquí y aquí. Y bienvenida otra vez dentro de dos años.|Här, här och här. Och välkommen tillbaka om två år.|Here, here and here. And welcome back in two years.
+?¿Qué quiere hacer Lucía?|Renovar su permiso de residencia|Pedir la ciudadanía|Buscar trabajo
+?¿Qué documento parecía faltar?|El contrato de trabajo|El pasaporte|La partida de nacimiento
+?¿Qué puede hacer mientras espera?|Seguir trabajando|Viajar gratis|Cambiar de número
+@b102|Reunión de padres
+Ingrid|Bienvenidos. Empezamos con los deberes.|Välkomna. Vi börjar med läxorna.|Welcome. Let's start with homework.
+Johan|Mi hija dice que nunca tiene deberes.|Min dotter säger att hon aldrig har läxor.|My daughter says she never has any homework.
+Ingrid|Tiene matemáticas todos los martes.|Hon har matematik varje tisdag.|She has math every Tuesday.
+Johan|Interesante. Los martes siempre «va a la biblioteca».|Intressant. På tisdagar går hon alltid ”till biblioteket”.|Interesting. On Tuesdays she always "goes to the library".
+Ingrid|Es muy buena alumna, pero sueña despierta en clase.|Hon är en duktig elev, men hon dagdrömmer på lektionerna.|She's a good pupil, but she daydreams in class.
+Johan|Eso lo ha heredado de mí.|Det har hon ärvt av mig.|She got that from me.
+Ingrid|El examen es dentro de dos semanas. Tiene que practicar.|Provet är om två veckor. Hon måste öva.|The test is in two weeks. She has to practice.
+Johan|Practicaremos juntos. ¿Es difícil?|Vi ska öva tillsammans. Är det svårt?|We'll practice together. Is it hard?
+Ingrid|Para ella no. Para los padres, un poco.|Inte för henne. För föräldrarna, lite.|Not for her. For the parents, a little.
+?¿Qué hace la hija los martes, según Johan?|Ir a la biblioteca|Hacer matemáticas|Entrenar
+?¿Qué problema tiene en clase?|Sueña despierta|Pelea con otros|Llega tarde
+?¿Cuándo es el examen?|En dos semanas|El martes|Mañana
+@b103|El préstamo
+Eva|Entonces quieren comprar un apartamento. ¿Cuánto han ahorrado?|Så ni vill köpa en lägenhet. Hur mycket har ni sparat?|So you want to buy an apartment. How much have you saved?
+Erik|Doscientas mil coronas, en seis años.|Tvåhundratusen kronor, på sex år.|Two hundred thousand kronor, in six years.
+Eva|Muy bien. ¿Tienen otras deudas?|Bra jobbat. Har ni andra skulder?|Well done. Do you have any other debts?
+Sara|Solo el carro. Lo terminamos de pagar en marzo.|Bara bilen. Den är betald i mars.|Just the car. It'll be paid off in March.
+Eva|Con sus ingresos, el banco les puede prestar dos millones.|Med er inkomst kan banken låna ut två miljoner.|With your income, the bank can lend you two million.
+Erik|¿Y si suben los intereses?|Och om räntan går upp?|And if the interest rate goes up?
+Eva|Buena pregunta. Miren esta tabla.|Bra fråga. Titta på den här tabellen.|Good question. Look at this table.
+Sara|Vaya. Entonces no nos podemos permitir vacaciones.|Oj. Då har vi inte råd med semester.|Wow. Then we can't afford a vacation.
+Erik|No importa. Tendremos balcón.|Det gör inget. Vi får ju en balkong.|That's okay. We'll have a balcony.
+?¿Cuánto han ahorrado?|200.000 coronas|2 millones|6.000 coronas
+?¿Qué deuda tienen?|La del carro|La de los estudios|Ninguna
+?¿Qué preocupa a Erik?|Que suban los intereses|Que el apartamento sea pequeño|Que no haya balcón
+@b104|Las noticias
+Karin|¿Has leído el titular? «El puente se hunde».|Har du läst rubriken? ”Bron sjunker”.|Have you read the headline? "The bridge is sinking".
+Omar|¿Nuestro puente? ¿Quién lo dice?|Vår bro? Vem säger det?|Our bridge? Who says so?
+Karin|El artículo dice «según una fuente».|I artikeln står det ”enligt en källa”.|The article says "according to a source".
+Omar|El puente se ha movido dos milímetros. Es normal.|Bron har rört sig två millimeter. Det är normalt.|The bridge has moved two millimeters. That's normal.
+Karin|Lo sé, pero la gente tiene miedo. Me ha llamado un periodista.|Jag vet, men folk är rädda. En journalist har ringt mig.|I know, but people are scared. A journalist called me.
+Omar|¿Qué le has contestado?|Vad svarade du?|What did you answer?
+Karin|Que publicamos todas las medidas mañana.|Att vi publicerar alla mått i morgon.|That we'll publish all the measurements tomorrow.
+Omar|Bien. Los hechos son la mejor respuesta.|Bra. Fakta är det bästa svaret.|Good. Facts are the best answer.
+Karin|Y esta tarde cruzamos el puente andando, con la prensa.|Och i eftermiddag går vi över bron med pressen.|And this afternoon we'll walk across the bridge with the press.
+?¿Cuánto se ha movido el puente?|Dos milímetros|Dos centímetros|Dos metros
+?¿Qué va a publicar Karin?|Todas las medidas|Una foto|El nombre de la fuente
+?¿Qué harán por la tarde?|Cruzar el puente con la prensa|Cerrar el puente|Llamar a la policía
+@b105|La entrevista
+Anna|Cuéntame de ti. ¿Por qué quieres este trabajo?|Berätta om dig själv. Varför vill du ha det här jobbet?|Tell me about yourself. Why do you want this job?
+Omar|Busco un nuevo reto. Conozco bien el hormigón.|Jag söker en ny utmaning. Jag kan betong.|I'm looking for a new challenge. I know concrete well.
+Anna|¿Cuál es tu punto débil?|Vad är din svaghet?|What's your weakness?
+Omar|En las reuniones hablo despacio.|På möten pratar jag långsamt.|I speak slowly in meetings.
+Anna|Eso aquí es una ventaja. Así todos tienen tiempo de pensar.|Det är en fördel här. Då hinner alla tänka.|That's an advantage here. Then everyone has time to think.
+Omar|Gracias. ¿Puedo preguntar por el horario?|Tack. Får jag fråga om arbetstiden?|Thank you. May I ask about the working hours?
+Anna|Es flexible, pero la obra empieza a las siete.|Den är flexibel, men bygget börjar klockan sju.|They're flexible, but the site starts at seven.
+Omar|No hay problema. Me levanto a las cinco.|Inga problem. Jag går upp klockan fem.|No problem. I get up at five.
+Anna|¿Cuándo puedes empezar?|När kan du börja?|When can you start?
+Omar|Tengo un preaviso de un mes.|Jag har en månads uppsägningstid.|I have a one-month notice period.
+?¿Qué busca Omar?|Un nuevo reto|Un horario corto|Un apartamento
+?¿A qué hora empieza la obra?|A las siete|A las cinco|A las ocho
+?¿Cuándo puede empezar Omar?|Dentro de un mes|Mañana|Dentro de tres meses
+@b106|La reunión interminable
+Lars|Tenemos cinco puntos en el orden del día y una hora.|Vi har fem punkter på dagordningen och en timme.|We have five items on the agenda and one hour.
+Sofia|Primero, el calendario. Vamos dos semanas tarde.|Först tidsplanen. Vi ligger två veckor efter.|First, the timetable. We're two weeks behind.
+Johan|Es por la lluvia. No es culpa nuestra.|Det beror på regnet. Det är inte vårt fel.|It's because of the rain. It's not our fault.
+Sofia|Lo sé. ¿Qué alternativas tenemos?|Jag vet. Vilka alternativ har vi?|I know. What alternatives do we have?
+Johan|Podemos trabajar los sábados o alquilar otra grúa.|Vi kan jobba på lördagar eller hyra en kran till.|We can work on Saturdays or rent another crane.
+Lars|La segunda grúa cuesta menos que las horas extra.|En kran till kostar mindre än övertiden.|Another crane costs less than the overtime.
+Sofia|¿Estamos todos de acuerdo?|Är alla överens?|Does everyone agree?
+Johan|Sí. ¿Quién escribe el acta?|Ja. Vem skriver protokollet?|Yes. Who's writing the minutes?
+Lars|Tú. Siempre pregunta el que la escribe.|Du. Den som frågar får skriva.|You. Whoever asks, writes.
+?¿Cuánto retraso llevan?|Dos semanas|Una hora|Cinco días
+?¿Qué deciden?|Alquilar otra grúa|Trabajar los sábados|Esperar
+?¿Quién escribe el acta?|Johan|Lars|Sofia
+@b107|El hormigón de las siete
+Karin|El camión hormigonera llega en veinte minutos. ¿Está todo listo?|Betongbilen kommer om tjugo minuter. Är allt klart?|The concrete truck arrives in twenty minutes. Is everything ready?
+Omar|Casi. Faltan separadores en la esquina norte.|Nästan. Det saknas distansklossar i norra hörnet.|Almost. There are spacers missing in the north corner.
+Karin|¿Cuánto recubrimiento tenemos ahí?|Hur stort är täckskiktet där?|How much concrete cover do we have there?
+Omar|Un centímetro. Tienen que ser tres.|En centimeter. Det ska vara tre.|One centimeter. It should be three.
+Karin|Entonces no hormigonamos antes de arreglarlo.|Då gjuter vi inte förrän det är fixat.|Then we won't pour until it's fixed.
+Omar|Lo hago en diez minutos. ¿Me ayudas a levantar la malla?|Jag gör det på tio minuter. Kan du hjälpa mig att lyfta nätet?|I'll do it in ten minutes. Can you help me lift the mesh?
+Karin|Claro. Y saca una foto para el control.|Visst. Och ta en bild till kontrollen.|Sure. And take a photo for the inspection.
+Omar|Listo. Tres centímetros en todas partes.|Klart. Tre centimeter överallt.|Done. Three centimeters everywhere.
+Karin|Justo a tiempo. Oigo el camión.|Precis i tid. Jag hör bilen.|Just in time. I can hear the truck.
+?¿Qué faltaba?|Separadores en una esquina|Hormigón|Una grúa
+?¿Cuánto recubrimiento debe haber?|Tres centímetros|Un centímetro|Diez centímetros
+?¿Para qué sacan una foto?|Para el control|Para el periódico|Para el cliente
+@b108|El tubo misterioso
+Omar|Karin, hemos encontrado un tubo que no está en el plano.|Karin, vi har hittat ett rör som inte finns på ritningen.|Karin, we've found a pipe that isn't on the drawing.
+Karin|Para la excavadora. ¿Es de agua o de gas?|Stoppa grävmaskinen. Är det vatten eller gas?|Stop the excavator. Is it water or gas?
+Omar|No lo sé. Es de hierro y muy viejo.|Jag vet inte. Det är av järn och väldigt gammalt.|I don't know. It's iron and very old.
+Karin|Llama al municipio. Que nadie lo toque.|Ring kommunen. Ingen får röra det.|Call the municipality. Nobody touches it.
+Omar|Dicen que mandan a alguien enseguida.|De säger att de skickar någon direkt.|They say they're sending someone right away.
+Lars|Buenos días. A ver… Este tubo es de 1890.|God morgon. Få se… Det här röret är från artonhundranittio.|Good morning. Let's see… This pipe is from eighteen ninety.
+Karin|¿Todavía se usa?|Används det fortfarande?|Is it still in use?
+Lars|No, pero va directo a la antigua fábrica de cerveza.|Nej, men det går rakt till det gamla bryggeriet.|No, but it goes straight to the old brewery.
+Omar|Qué lástima que esté vacío.|Synd att det är tomt.|Too bad it's empty.
+?¿Dónde no aparecía el tubo?|En el plano|En la calle|En la factura
+?¿A quién llaman?|Al municipio|A la policía|Al cliente
+?¿Adónde llevaba el tubo?|A una fábrica de cerveza|Al hospital|Al lago
+@b109|Dos centímetros
+Sofia|Las alturas no coinciden. Aquí hay un error.|Höjderna stämmer inte. Det är ett fel här.|The elevations don't match. There's an error here.
+Erik|¿Cuánto?|Hur mycket?|How much?
+Sofia|Dos centímetros. Siempre dos centímetros.|Två centimeter. Alltid två centimeter.|Two centimeters. Always two centimeters.
+Erik|Si siempre es igual, el problema es el punto fijo.|Om det alltid är lika är problemet fixpunkten.|If it's always the same, the problem is the benchmark.
+Sofia|¿Quién lo midió?|Vem mätte den?|Who measured it?
+Erik|Yo, en enero, con mucha nieve.|Jag, i januari, i djup snö.|I did, in January, in deep snow.
+Sofia|¿Y pusiste el trípode sobre el hielo?|Och du ställde stativet på isen?|And you put the tripod on the ice?
+Erik|Puede ser. Hacía veinte grados bajo cero.|Kanske. Det var minus tjugo grader.|Maybe. It was minus twenty degrees.
+Sofia|Vamos a medir otra vez. Hoy no hay excusas.|Vi mäter om. I dag finns inga ursäkter.|Let's measure again. There are no excuses today.
+?¿De cuánto es el error?|Dos centímetros|Veinte centímetros|Dos metros
+?¿Cuál es la causa probable?|El punto fijo está mal medido|El plano es viejo|La cinta está rota
+?¿Qué tiempo hacía cuando midió Erik?|Mucho frío y nieve|Lluvia|Mucho viento
+@b110|Midsommar
+Sara|¿Es tu primer solsticio en Suecia?|Är det din första midsommar i Sverige?|Is it your first Midsummer in Sweden?
+Omar|Sí. ¿Qué tengo que saber?|Ja. Vad behöver jag veta?|Yes. What do I need to know?
+Sara|Que siempre llueve, y que bailamos como ranas.|Att det alltid regnar, och att vi dansar som grodor.|That it always rains, and that we dance like frogs.
+Omar|¿Como ranas? ¿Por qué?|Som grodor? Varför då?|Like frogs? Why?
+Sara|Nadie lo sabe. Es una tradición.|Ingen vet. Det är en tradition.|Nobody knows. It's a tradition.
+Omar|¿Y qué se come?|Och vad äter man?|And what do you eat?
+Sara|Arenque, papas nuevas y fresas.|Sill, färskpotatis och jordgubbar.|Herring, new potatoes and strawberries.
+Omar|Son las once de la noche y todavía hay sol.|Klockan är elva på kvällen och solen skiner än.|It's eleven at night and the sun is still shining.
+Sara|Por eso no nos vamos a casa. Ven, ¡a bailar!|Det är därför vi inte går hem. Kom, nu dansar vi!|That's why we're not going home. Come on, let's dance!
+?¿Qué animal imitan al bailar?|La rana|El alce|El pájaro
+?¿Qué se come en la fiesta?|Arenque, papas y fresas|Jamón y queso|Pizza
+?¿Qué sorprende a Omar por la noche?|Que todavía hay sol|Que hace calor|Que no hay música

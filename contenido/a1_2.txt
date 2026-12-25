@@ -1,0 +1,280 @@
+# 6|viajes|La ciudad y el transporte
+- Lugares de la ciudad
+la ciudad|en stad|city|Gotemburgo es una ciudad bonita.|Göteborg är en fin stad.|Gothenburg is a nice city.
+la calle|en gata|street|La calle es muy larga.|Gatan är mycket lång.|The street is very long.
+la plaza|ett torg|square|Hay un mercado en la plaza.|Det är marknad på torget.|There is a market in the square.
+el parque|en park|park|Caminamos por el parque.|Vi promenerar i parken.|We walk in the park.
+el puente|en bro|bridge|El puente cruza el río.|Bron går över floden.|The bridge crosses the river.
+la iglesia|en kyrka|church|La iglesia es muy antigua.|Kyrkan är mycket gammal.|The church is very old.
+la escuela|en skola|school|La escuela empieza en agosto.|Skolan börjar i augusti.|School starts in August.
+el hospital|ett sjukhus|hospital|Mi madre trabaja en el hospital.|Min mamma arbetar på sjukhuset.|My mother works at the hospital.
+la biblioteca|ett bibliotek|library|En la biblioteca hay libros en español.|På biblioteket finns det böcker på spanska.|At the library there are books in Spanish.
+el banco|en bank|bank|El banco abre a las diez.|Banken öppnar klockan tio.|The bank opens at ten.
+- Medios de transporte
+el autobús|en buss|bus|El autobús llega tarde.|Bussen är sen.|The bus is late.
+el tren|ett tåg|train|El tren va a Uppsala.|Tåget går till Uppsala.|The train goes to Uppsala.
+el metro (tren)|en tunnelbana|subway|Voy al trabajo en metro.|Jag åker tunnelbana till jobbet.|I take the subway to work.
+el carro|en bil|car|El carro está en el garaje.|Bilen står i garaget.|The car is in the garage.
+la bicicleta|en cykel|bicycle|Mi bicicleta es nueva.|Min cykel är ny.|My bicycle is new.
+el avión|ett flygplan|airplane|El avión vuela alto.|Flygplanet flyger högt.|The airplane flies high.
+el barco|en båt|boat|El barco va a la isla.|Båten går till ön.|The boat goes to the island.
+la parada|en hållplats|bus stop|La parada está cerca.|Hållplatsen ligger nära.|The bus stop is nearby.
+la estación|en station|station|Nos vemos en la estación.|Vi ses på stationen.|See you at the station.
+el boleto|en biljett|ticket|Necesitas un boleto.|Du behöver en biljett.|You need a ticket.
+- Encontrar el camino
+a la izquierda|till vänster|to the left|El baño está a la izquierda.|Toaletten är till vänster.|The toilet is to the left.
+a la derecha|till höger|to the right|Gira a la derecha.|Sväng till höger.|Turn to the right.
+todo recto|rakt fram|straight ahead|Sigue todo recto.|Gå rakt fram.|Go straight ahead.
+el semáforo|ett trafikljus|traffic light|El semáforo está en rojo.|Trafikljuset är rött.|The traffic light is red.
+la esquina|ett hörn|corner|La tienda está en la esquina.|Affären ligger på hörnet.|The store is on the corner.
+el mapa|en karta|map|¿Tienes un mapa?|Har du en karta?|Do you have a map?
+el camino|en väg|road|Este camino lleva al lago.|Den här vägen går till sjön.|This road goes to the lake.
+lejos|långt|far|¿Está lejos?|Är det långt?|Is it far?
+el norte|norr|north|Kiruna está en el norte.|Kiruna ligger i norr.|Kiruna is in the north.
+el sur|söder|south|Malmö está en el sur.|Malmö ligger i söder.|Malmö is in the south.
+- Moverse
+caminar|att gå|to walk|Camino al trabajo.|Jag går till jobbet.|I walk to work.
+ir (en vehículo)|att åka|to go|Vamos a Estocolmo en tren.|Vi åker till Stockholm med tåg.|We are going to Stockholm by train.
+manejar|att köra|to drive|Él maneja con cuidado.|Han kör försiktigt.|He drives carefully.
+montar en bicicleta|att cykla|to cycle|Ella va en bicicleta a la escuela.|Hon cyklar till skolan.|She cycles to school.
+esperar|att vänta|to wait|Esperamos el autobús.|Vi väntar på bussen.|We are waiting for the bus.
+llegar|att anlända|to arrive|El tren llega a las tres.|Tåget anländer klockan tre.|The train arrives at three.
+girar|att svänga|to turn|Giramos en el semáforo.|Vi svänger vid trafikljuset.|We turn at the traffic light.
+parar|att stanna|to stop|El autobús para aquí.|Bussen stannar här.|The bus stops here.
+estacionar|att parkera|to park|No puedes estacionar aquí.|Du får inte parkera här.|You may not park here.
+visitar|att besöka|to visit|Vamos a visitar el museo.|Vi ska besöka museet.|We are going to visit the museum.
+- De viaje
+el viaje|en resa|trip|El viaje dura dos horas.|Resan tar två timmar.|The trip takes two hours.
+el pasaporte|ett pass|passport|Tu pasaporte, por favor.|Ditt pass, tack.|Your passport, please.
+la maleta|en resväska|suitcase|La maleta pesa mucho.|Resväskan är tung.|The suitcase is heavy.
+el hotel|ett hotell|hotel|El hotel está en el centro.|Hotellet ligger i centrum.|The hotel is downtown.
+el aeropuerto|en flygplats|airport|El aeropuerto está lejos.|Flygplatsen ligger långt bort.|The airport is far away.
+el turista|en turist|tourist|En verano hay muchos turistas.|På sommaren är det många turister.|In the summer there are many tourists.
+la entrada|en ingång|entrance|La entrada está aquí.|Ingången är här.|The entrance is here.
+la salida|en utgång|exit|¿Dónde está la salida?|Var är utgången?|Where is the exit?
+la playa|en strand|beach|La playa está llena de gente.|Stranden är full av folk.|The beach is full of people.
+el centro|ett centrum|city center|Trabajo en el centro.|Jag arbetar i centrum.|I work in the city center.
+# 7|obra|La obra
+- Máquinas y ropa de trabajo
+la obra|en byggarbetsplats|construction site|Es peligroso entrar a la obra.|Det är farligt att gå in på byggarbetsplatsen.|It is dangerous to enter the construction site.
+la excavadora|en grävmaskin|excavator|La excavadora abre una zanja.|Grävmaskinen gräver ett dike.|The excavator is digging a ditch.
+la grúa|en kran|crane|La grúa levanta el acero.|Kranen lyfter stålet.|The crane lifts the steel.
+el camión|en lastbil|truck|El camión trae arena.|Lastbilen kommer med sand.|The truck brings sand.
+la máquina|en maskin|machine|La máquina hace mucho ruido.|Maskinen låter mycket.|The machine makes a lot of noise.
+el casco|en hjälm|helmet|Todos llevan casco.|Alla har hjälm.|Everyone wears a helmet.
+el guante|en handske|glove|Me falta un guante.|Jag saknar en handske.|I'm missing a glove.
+la bota|en stövel|boot|Las botas están sucias.|Stövlarna är smutsiga.|The boots are dirty.
+el chaleco|en väst|vest|Ponte el chaleco amarillo.|Ta på dig den gula västen.|Put on the yellow vest.
+el andamio|en byggnadsställning|scaffolding|El andamio es seguro.|Byggnadsställningen är säker.|The scaffolding is safe.
+- Herramientas
+la herramienta|ett verktyg|tool|¿Tienes la herramienta correcta?|Har du rätt verktyg?|Do you have the right tool?
+el martillo|en hammare|hammer|Dame el martillo.|Ge mig hammaren.|Give me the hammer.
+la pala|en spade|shovel|La pala está en el carro.|Spaden ligger i bilen.|The shovel is in the car.
+la sierra|en såg|saw|La sierra corta bien.|Sågen skär bra.|The saw cuts well.
+el taladro|en borrmaskin|drill|El taladro necesita batería.|Borrmaskinen behöver batteri.|The drill needs a battery.
+el destornillador|en skruvmejsel|screwdriver|Necesito un destornillador pequeño.|Jag behöver en liten skruvmejsel.|I need a small screwdriver.
+el tornillo|en skruv|screw|Falta un tornillo.|Det saknas en skruv.|A screw is missing.
+el clavo|en spik|nail|El clavo está torcido.|Spiken är böjd.|The nail is bent.
+la cinta métrica|ett måttband|tape measure|Mide con la cinta métrica.|Mät med måttbandet.|Measure with the tape measure.
+la escalera (de mano)|en stege|ladder|Sujeta la escalera.|Håll i stegen.|Hold the ladder.
+- Materiales
+la madera|trä|wood|La mesa es de madera.|Bordet är av trä.|The table is made of wood.
+el acero|stål|steel|El puente es de acero.|Bron är av stål.|The bridge is made of steel.
+el hormigón|betong|concrete|El hormigón todavía está blando.|Betongen är fortfarande mjuk.|The concrete is still soft.
+la piedra|en sten|stone|Hay una piedra en el camino.|Det ligger en sten på vägen.|There is a stone on the road.
+la arena|sand|sand|Los niños juegan con arena.|Barnen leker med sand.|The children play with sand.
+la tierra|jord|soil|La tierra está seca.|Jorden är torr.|The soil is dry.
+el ladrillo|en tegelsten|brick|La casa es de ladrillos rojos.|Huset är byggt av röda tegelstenar.|The house is built of red bricks.
+el vidrio|glas|glass|Cuidado, es vidrio.|Var försiktig, det är glas.|Be careful, it's glass.
+el tubo|ett rör|pipe|El tubo tiene una fuga.|Röret läcker.|The pipe is leaking.
+la pintura|en målarfärg|paint|La pintura está fresca.|Målarfärgen är inte torr.|The paint is still wet.
+- Trabajar en la obra
+construir|att bygga|to build|Construyen una escuela nueva.|De bygger en ny skola.|They are building a new school.
+trabajar|att arbeta|to work|Trabajo de lunes a viernes.|Jag arbetar måndag till fredag.|I work Monday to Friday.
+cavar|att gräva|to dig|Vamos a cavar un hoyo.|Vi ska gräva en grop.|We are going to dig a hole.
+levantar|att lyfta|to lift|No puedo levantar esta caja.|Jag kan inte lyfta den här lådan.|I can't lift this box.
+medir|att mäta|to measure|Mide la pared, por favor.|Mät väggen, tack.|Measure the wall, please.
+cortar|att skära|to cut|Corta el pan con este cuchillo.|Skär brödet med den här kniven.|Cut the bread with this knife.
+mezclar|att blanda|to mix|Mezcla el cemento con agua.|Blanda cementen med vatten.|Mix the cement with water.
+empujar|att trycka|to push|Empuja el botón rojo.|Tryck på den röda knappen.|Push the red button.
+cargar (llevar)|att bära|to carry|¿Me ayudas a cargar la mesa?|Hjälper du mig att bära bordet?|Will you help me carry the table?
+reparar|att laga|to fix|Él sabe reparar bicicletas.|Han kan laga cyklar.|He knows how to fix bicycles.
+- Gente y seguridad
+el obrero|en byggarbetare|construction worker|El obrero lleva botas.|Byggarbetaren har stövlar.|The construction worker wears boots.
+el ingeniero|en ingenjör|engineer|La ingeniera revisa el plano.|Ingenjören kontrollerar ritningen.|The engineer checks the drawing.
+el jefe|en chef|boss|Mi jefa es muy justa.|Min chef är mycket rättvis.|My boss is very fair.
+el edificio|en byggnad|building|El edificio tiene diez pisos.|Byggnaden har tio våningar.|The building has ten floors.
+el muro|en mur|stone wall|El muro es de piedra.|Muren är av sten.|The wall is made of stone.
+el plano|en ritning|drawing|El plano está en la mesa.|Ritningen ligger på bordet.|The drawing is on the table.
+el hoyo|ett hål|hole|Hay un hoyo en la calle.|Det är ett hål i gatan.|There is a hole in the street.
+peligroso|farlig|dangerous|Este trabajo es peligroso.|Det här arbetet är farligt.|This job is dangerous.
+seguro|säker|safe|Aquí estamos seguros.|Här är vi säkra.|We are safe here.
+la ayuda|hjälp|help|¡Necesitamos ayuda!|Vi behöver hjälp!|We need help!
+# 8|oficina|El trabajo
+- En la oficina
+el trabajo|ett jobb|job|Busco un trabajo nuevo.|Jag söker ett nytt jobb.|I'm looking for a new job.
+la oficina|ett kontor|office|La oficina está en el segundo piso.|Kontoret ligger på andra våningen.|The office is on the second floor.
+el colega|en kollega|colleague|Almuerzo con mis colegas.|Jag äter lunch med mina kollegor.|I have lunch with my colleagues.
+el cliente|en kund|customer|El cliente siempre pregunta el precio.|Kunden frågar alltid om priset.|The customer always asks about the price.
+la empresa|ett företag|company|La empresa tiene cien empleados.|Företaget har hundra anställda.|The company has a hundred employees.
+la reunión|ett möte|meeting|La reunión empieza a las nueve.|Mötet börjar klockan nio.|The meeting starts at nine.
+el celular|en mobil|cell phone|Mi celular no tiene batería.|Min mobil har inget batteri.|My cell phone has no battery.
+la computadora|en dator|computer|La computadora es lenta.|Datorn är långsam.|The computer is slow.
+el correo electrónico|ett mejl|email|Te mando un correo.|Jag skickar ett mejl till dig.|I'll send you an email.
+la impresora|en skrivare|printer|La impresora no tiene papel.|Skrivaren har inget papper.|The printer has no paper.
+- Papeles y pantallas
+el papel|ett papper|paper|Escribe tu nombre en el papel.|Skriv ditt namn på pappret.|Write your name on the paper.
+el bolígrafo|en penna|pen|¿Me prestas un bolígrafo?|Kan jag låna en penna?|Can I borrow a pen?
+el libro|en bok|book|Este libro es interesante.|Den här boken är intressant.|This book is interesting.
+la carta|ett brev|letter|Llegó una carta del banco.|Det kom ett brev från banken.|A letter came from the bank.
+la pantalla|en skärm|screen|La pantalla está negra.|Skärmen är svart.|The screen is black.
+el escritorio|ett skrivbord|desk|Mi escritorio está ordenado.|Mitt skrivbord är städat.|My desk is tidy.
+el documento|ett dokument|document|Firma el documento aquí.|Skriv under dokumentet här.|Sign the document here.
+la contraseña|ett lösenord|password|Olvidé mi contraseña.|Jag har glömt mitt lösenord.|I forgot my password.
+la noticia|en nyhet|news|Tengo una buena noticia.|Jag har en god nyhet.|I have good news.
+el periódico|en tidning|newspaper|Mi padre lee el periódico.|Min pappa läser tidningen.|My father reads the newspaper.
+- Tareas de cada día
+escribir|att skriva|to write|Escribo un informe.|Jag skriver en rapport.|I'm writing a report.
+leer|att läsa|to read|Lee el texto otra vez.|Läs texten igen.|Read the text again.
+llamar (por teléfono)|att ringa|to call|Te llamo mañana.|Jag ringer dig i morgon.|I'll call you tomorrow.
+enviar|att skicka|to send|¿Puedes enviar la foto?|Kan du skicka bilden?|Can you send the picture?
+recibir|att få|to get|Hoy recibí un regalo.|I dag fick jag en present.|I got a present today.
+empezar|att börja|to start|El trabajo empieza a las siete.|Jobbet börjar klockan sju.|Work starts at seven.
+terminar|att sluta|to finish|Termino a las cuatro.|Jag slutar klockan fyra.|I finish at four.
+buscar|att leta|to look for|Busco mis llaves.|Jag letar efter mina nycklar.|I'm looking for my keys.
+encontrar|att hitta|to find|No encuentro el archivo.|Jag hittar inte filen.|I can't find the file.
+mostrar|att visa|to show|Muéstrame cómo se hace.|Visa mig hur man gör.|Show me how to do it.
+- Profesiones
+el profesor|en lärare|teacher|El profesor es paciente.|Läraren är tålmodig.|The teacher is patient.
+el médico|en läkare|doctor|El médico habla español.|Läkaren pratar spanska.|The doctor speaks Spanish.
+el enfermero|en sjuksköterska|nurse|La enfermera trabaja de noche.|Sjuksköterskan arbetar på natten.|The nurse works at night.
+el cocinero|en kock|cook|El cocinero prepara la sopa.|Kocken lagar soppan.|The cook is making the soup.
+el chofer|en förare|driver|El chofer conoce la ciudad.|Föraren känner till staden.|The driver knows the city.
+el electricista|en elektriker|electrician|Llama a un electricista.|Ring en elektriker.|Call an electrician.
+el plomero|en rörmokare|plumber|El plomero viene a las dos.|Rörmokaren kommer klockan två.|The plumber is coming at two.
+el carpintero|en snickare|carpenter|El carpintero hace una puerta.|Snickaren gör en dörr.|The carpenter is making a door.
+el policía|en polis|police officer|Pregúntale al policía.|Fråga polisen.|Ask the police officer.
+el estudiante|en student|student|Es estudiante en Uppsala.|Hon är student i Uppsala.|She is a student in Uppsala.
+- Horarios y descansos
+el sueldo|en lön|salary|El sueldo llega el veinticinco.|Lönen kommer den tjugofemte.|The salary comes on the twenty-fifth.
+las vacaciones|en semester|vacation|En julio tengo vacaciones.|I juli har jag semester.|In July I'm on vacation.
+el descanso|en rast|break|Tenemos descanso a las diez.|Vi har rast klockan tio.|We have a break at ten.
+el horario|ett schema|schedule|¿Me mandas el horario?|Kan du skicka schemat?|Can you send me the schedule?
+la pausa del café|en fika|coffee break|¿Hacemos una pausa para el café?|Ska vi ta en fika?|Shall we have a coffee break?
+temprano|tidigt|early|Me levanto temprano.|Jag går upp tidigt.|I get up early.
+tarde|sent|late|Hoy trabajo hasta tarde.|Jag jobbar sent i dag.|I'm working late today.
+ocupado|upptagen|busy|Estoy ocupado ahora.|Jag är upptagen nu.|I'm busy now.
+libre|ledig|off work|Mañana estoy libre.|I morgon är jag ledig.|I'm off work tomorrow.
+listo|klar|ready|¿Estás listo?|Är du klar?|Are you ready?
+# 9|vida|Cuerpo, salud y ropa
+- La cabeza
+la cabeza|ett huvud|head|Me duele la cabeza.|Jag har ont i huvudet.|My head hurts.
+el ojo|ett öga|eye|Cierra los ojos.|Blunda med ögonen.|Close your eyes.
+la oreja|ett öra|ear|El perro tiene orejas grandes.|Hunden har stora öron.|The dog has big ears.
+la nariz|en näsa|nose|Tengo la nariz fría.|Min näsa är kall.|My nose is cold.
+la boca|en mun|mouth|Abre la boca, por favor.|Öppna munnen, tack.|Open your mouth, please.
+el diente|en tand|tooth|Me duele un diente.|Jag har ont i en tand.|I have a sore tooth.
+el pelo|ett hår|hair|Tiene el pelo largo.|Hon har långt hår.|She has long hair.
+la cara|ett ansikte|face|Lávate la cara.|Tvätta ansiktet.|Wash your face.
+la garganta|en hals|throat|Me duele la garganta.|Jag har ont i halsen.|I have a sore throat.
+la voz|en röst|voice|Tienes una voz bonita.|Du har en vacker röst.|You have a beautiful voice.
+- El cuerpo
+la mano|en hand|hand|Dame la mano.|Ge mig handen.|Give me your hand.
+el brazo|en arm|arm|Se rompió el brazo.|Han bröt armen.|He broke his arm.
+la pierna|ett ben|leg|Me duelen las piernas.|Jag har ont i benen.|My legs hurt.
+el pie|en fot|foot|Tengo los pies fríos.|Mina fötter är kalla.|My feet are cold.
+el dedo|ett finger|finger|Me corté el dedo.|Jag skar mig i fingret.|I cut my finger.
+la espalda|en rygg|back|Tiene dolor de espalda.|Han har ont i ryggen.|His back hurts.
+el estómago|en mage|stomach|Me duele el estómago.|Jag har ont i magen.|My stomach hurts.
+la rodilla|ett knä|knee|Me caí y me golpeé la rodilla.|Jag ramlade och slog knäet.|I fell and hit my knee.
+el corazón|ett hjärta|heart|El corazón late rápido.|Hjärtat slår snabbt.|The heart beats fast.
+el cuerpo|en kropp|body|El ejercicio es bueno para el cuerpo.|Träning är bra för kroppen.|Exercise is good for the body.
+- Sano o enfermo
+enfermo|sjuk|sick|Hoy estoy enfermo.|Jag är sjuk i dag.|I'm sick today.
+sano|frisk|healthy|El bebé está sano.|Bebisen är frisk.|The baby is healthy.
+el dolor|en smärta|pain|¿Dónde está el dolor?|Var sitter smärtan?|Where is the pain?
+la fiebre|feber|fever|El niño tiene fiebre.|Barnet har feber.|The child has a fever.
+la tos|hosta|cough|Tengo mucha tos.|Jag har svår hosta.|I have a bad cough.
+el resfriado|en förkylning|cold|Es solo un resfriado.|Det är bara en förkylning.|It's just a cold.
+la medicina|en medicin|medicine|Toma la medicina con agua.|Ta medicinen med vatten.|Take the medicine with water.
+la farmacia|ett apotek|pharmacy|La farmacia está abierta.|Apoteket är öppet.|The pharmacy is open.
+cansado|trött|tired|Estoy cansado después del trabajo.|Jag är trött efter jobbet.|I'm tired after work.
+la cita (médica)|en läkartid|doctor's appointment|Tengo cita con el médico el lunes.|Jag har en läkartid på måndag.|I have a doctor's appointment on Monday.
+- La ropa
+la ropa|kläder|clothes|Compro ropa en rebajas.|Jag köper kläder på rea.|I buy clothes on sale.
+la camisa|en skjorta|shirt|La camisa blanca está limpia.|Den vita skjortan är ren.|The white shirt is clean.
+el pantalón|byxor|pants|Estos pantalones son largos.|De här byxorna är långa.|These pants are long.
+el vestido|en klänning|dress|Lleva un vestido azul.|Hon har en blå klänning.|She is wearing a blue dress.
+la chaqueta|en jacka|jacket|Hace frío, ponte la chaqueta.|Det är kallt, ta på dig jackan.|It's cold, put on your jacket.
+el zapato|en sko|shoe|En Suecia nos quitamos los zapatos.|I Sverige tar vi av oss skorna.|In Sweden we take off our shoes.
+el calcetín|en strumpa|sock|Solo encuentro un calcetín.|Jag hittar bara en strumpa.|I can only find one sock.
+el gorro|en mössa|knit cap|Necesitas un gorro en invierno.|Du behöver en mössa på vintern.|You need a knit cap in winter.
+la falda|en kjol|skirt|La falda es muy corta.|Kjolen är mycket kort.|The skirt is very short.
+el suéter|en tröja|sweater|Mi abuela me hizo un suéter.|Min mormor stickade en tröja till mig.|My grandmother knitted me a sweater.
+- Los colores
+el color|en färg|color|¿Qué color te gusta más?|Vilken färg gillar du mest?|What color do you like most?
+rojo|röd|red|Las casas rojas son típicas de Suecia.|Röda hus är typiska för Sverige.|Red houses are typical of Sweden.
+azul|blå|blue|El cielo está azul.|Himlen är blå.|The sky is blue.
+amarillo|gul|yellow|La bandera es azul y amarilla.|Flaggan är blå och gul.|The flag is blue and yellow.
+verde|grön|green|El semáforo está en verde.|Trafikljuset är grönt.|The traffic light is green.
+blanco|vit|white|La nieve es blanca.|Snön är vit.|The snow is white.
+negro|svart|black|Tengo un gato negro.|Jag har en svart katt.|I have a black cat.
+gris|grå|gray|El cielo está gris hoy.|Himlen är grå i dag.|The sky is gray today.
+marrón|brun|brown|El oso es marrón.|Björnen är brun.|The bear is brown.
+claro|ljus|light|En junio las noches son claras.|I juni är nätterna ljusa.|In June the nights are light.
+# 10|vida|Verbos y adjetivos de cada día
+- Verbos muy usados
+hacer|att göra|to do|¿Qué haces?|Vad gör du?|What are you doing?
+ver|att se|to see|No veo nada.|Jag ser ingenting.|I don't see anything.
+oír|att höra|to hear|¿Oyes la música?|Hör du musiken?|Can you hear the music?
+decir|att säga|to say|¿Qué dices?|Vad säger du?|What are you saying?
+pensar|att tänka|to think|Pienso en ti.|Jag tänker på dig.|I'm thinking of you.
+creer|att tro|to believe|Creo que tienes razón.|Jag tror att du har rätt.|I believe you're right.
+dar|att ge|to give|¿Me das tu número?|Kan du ge mig ditt nummer?|Can you give me your number?
+tomar|att ta|to take|Toma una foto, por favor.|Ta en bild, tack.|Take a picture, please.
+poner|att lägga|to put|Pon el libro en la mesa.|Lägg boken på bordet.|Put the book on the table.
+usar|att använda|to use|¿Puedo usar tu teléfono?|Får jag använda din telefon?|May I use your phone?
+- La rutina
+poder|att kunna|to be able to|Quiero poder hablar con todos.|Jag vill kunna prata med alla.|I want to be able to speak with everyone.
+levantarse|att gå upp|to get up|No quiero levantarme.|Jag vill inte gå upp.|I don't want to get up.
+ducharse|att duscha|to shower|Me ducho cada mañana.|Jag duschar varje morgon.|I shower every morning.
+vestirse|att klä på sig|to get dressed|El niño puede vestirse solo.|Barnet kan klä på sig själv.|The child can get dressed by himself.
+jugar|att leka|to play|Los niños quieren jugar.|Barnen vill leka.|The children want to play.
+correr|att springa|to run|Corro cinco kilómetros.|Jag springer fem kilometer.|I run five kilometers.
+nadar|att simma|to swim|¿Sabes nadar?|Kan du simma?|Can you swim?
+descansar|att vila|to rest|Tienes que descansar.|Du måste vila.|You have to rest.
+escuchar|att lyssna|to listen|Escucho la radio en el carro.|Jag lyssnar på radio i bilen.|I listen to the radio in the car.
+mirar|att titta|to look|Mira, ¡está nevando!|Titta, det snöar!|Look, it's snowing!
+- Adjetivos útiles
+bueno|bra|good|Es una buena idea.|Det är en bra idé.|It's a good idea.
+malo|dålig|bad|La comida está mala.|Maten är dålig.|The food is bad.
+nuevo|ny|new|Tengo un celular nuevo.|Jag har en ny mobil.|I have a new cell phone.
+fácil|enkel|easy|La prueba fue fácil.|Provet var enkelt.|The test was easy.
+difícil|svår|difficult|El sueco no es tan difícil.|Svenska är inte så svårt.|Swedish isn't that difficult.
+caliente|varm|warm|El agua está caliente.|Vattnet är varmt.|The water is warm.
+frío|kall|cold|Hace mucho frío hoy.|Det är mycket kallt i dag.|It's very cold today.
+rápido|snabb|fast|Es un carro muy rápido.|Det är en mycket snabb bil.|It's a very fast car.
+limpio|ren|clean|La cocina está limpia.|Köket är rent.|The kitchen is clean.
+sucio|smutsig|dirty|Tus zapatos están sucios.|Dina skor är smutsiga.|Your shoes are dirty.
+- Más adjetivos
+lleno|full|full|El vaso está lleno.|Glaset är fullt.|The glass is full.
+vacío|tom|empty|La botella está vacía.|Flaskan är tom.|The bottle is empty.
+feliz|glad|happy|Estoy feliz de verte.|Jag är glad att se dig.|I'm happy to see you.
+triste|ledsen|sad|¿Por qué estás triste?|Varför är du ledsen?|Why are you sad?
+pesado|tung|heavy|La caja es pesada.|Lådan är tung.|The box is heavy.
+alto (cosas)|hög|high|La montaña es muy alta.|Berget är mycket högt.|The mountain is very high.
+bajo (cosas)|låg|low|El precio es bajo.|Priset är lågt.|The price is low.
+importante|viktig|important|Es una reunión importante.|Det är ett viktigt möte.|It's an important meeting.
+aburrido|tråkig|boring|La película es aburrida.|Filmen är tråkig.|The movie is boring.
+divertido|rolig|fun|El juego es divertido.|Spelet är roligt.|The game is fun.
+- Cuánto y cómo
+mucho|mycket|a lot|Trabajas mucho.|Du arbetar mycket.|You work a lot.
+un poco|lite|a little|Hablo un poco de sueco.|Jag pratar lite svenska.|I speak a little Swedish.
+muchos|många|many|Tengo muchos amigos aquí.|Jag har många vänner här.|I have many friends here.
+pocos|få|few|Pocas personas lo saben.|Få personer vet det.|Few people know it.
+todo|allt|everything|Todo está bien.|Allt är bra.|Everything is fine.
+nada|ingenting|nothing|No pasa nada, no hay nada roto.|Det gör inget, ingenting är trasigt.|It's fine, nothing is broken.
+algo|något|something|¿Quieres beber algo?|Vill du ha något att dricka?|Would you like something to drink?
+todos|alla|everyone|Todos hablan inglés aquí.|Alla pratar engelska här.|Everyone speaks English here.
+solo|bara|only|Solo tengo cinco minutos.|Jag har bara fem minuter.|I only have five minutes.
+más|mer|more|¿Quieres más café?|Vill du ha mer kaffe?|Do you want more coffee?

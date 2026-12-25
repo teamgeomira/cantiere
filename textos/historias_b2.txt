@@ -1,0 +1,132 @@
+@b201|El debate de la cena
+Sara|Yo creo que deberíamos prohibir los carros en el centro.|Jag tycker att vi borde förbjuda bilar i centrum.|I think we should ban cars downtown.
+Erik|Eso es exagerar. ¿Y la gente mayor?|Nu överdriver du. Och de äldre då?|Now you're exaggerating. What about older people?
+Sara|Entiendo tu punto de vista, pero hay autobuses.|Jag förstår din synpunkt, men det finns bussar.|I understand your point of view, but there are buses.
+Erik|Que nunca llegan a tiempo. Admítelo.|Som aldrig kommer i tid. Medge det.|Which are never on time. Admit it.
+Sara|Lo admito. Aun así, el aire sería más limpio.|Det medger jag. Ändå skulle luften bli renare.|I admit it. Still, the air would be cleaner.
+Erik|Sin embargo, tú viniste hoy en carro.|Du kom dock i bil i dag.|However, you came by car today.
+Sara|Porque llovía y traía el pastel.|För att det regnade och jag hade tårtan med mig.|Because it was raining and I was bringing the cake.
+Erik|Es un argumento muy fuerte. ¿Quién quiere pastel?|Det är ett starkt argument. Vem vill ha tårta?|That's a strong argument. Who wants cake?
+Sara|En eso, por fin, estamos de acuerdo.|Där är vi äntligen överens.|There we finally agree.
+?¿Qué propone Sara?|Prohibir los carros en el centro|Más estacionamientos|Subir el precio del autobús
+?¿Qué admite Sara?|Que los autobuses no llegan a tiempo|Que no sabe manejar|Que el pastel es comprado
+?¿Por qué fue Sara en carro?|Llovía y traía el pastel|Perdió el autobús|Le gusta manejar
+@b202|Escuchar al cuerpo
+Ingrid|Los análisis están bien. ¿Cuántas horas trabajas?|Proverna ser bra ut. Hur många timmar jobbar du?|Your test results look good. How many hours do you work?
+Johan|Unas once al día. Y duermo mal.|Ungefär elva om dagen. Och jag sover dåligt.|About eleven a day. And I sleep badly.
+Ingrid|¿Desde cuándo tienes dolor de cabeza?|Hur länge har du haft huvudvärk?|How long have you had a headache?
+Johan|Desde el otoño. Pensaba que se pasaría solo.|Sedan i höstas. Jag trodde att det skulle gå över.|Since the fall. I thought it would go away.
+Ingrid|Tu cuerpo te está avisando. Son síntomas de agotamiento.|Din kropp varnar dig. Det är symtom på utmattning.|Your body is warning you. These are symptoms of burnout.
+Johan|No puedo estar de baja. Tengo dos proyectos.|Jag kan inte vara sjukskriven. Jag har två projekt.|I can't be on sick leave. I have two projects.
+Ingrid|Los proyectos se retrasan. La salud no se compra.|Projekt kan bli försenade. Hälsa kan man inte köpa.|Projects can be delayed. You can't buy health.
+Johan|¿Y qué me recomienda?|Vad rekommenderar du då?|So what do you recommend?
+Ingrid|Media jornada, paseos y nada de pantallas por la noche.|Halvtid, promenader och inga skärmar på kvällen.|Half time, walks and no screens in the evening.
+?¿Qué síntoma tiene Johan?|Dolor de cabeza|Dolor de espalda|Tos
+?¿Qué cree la médica que tiene?|Agotamiento|Una infección|Migraña
+?¿Qué le recomienda?|Trabajar media jornada y pasear|Tomar antibióticos|Cambiar de ciudad
+@b203|La casa que no gasta
+Sofia|¿De verdad no tienen calefacción?|Har ni verkligen ingen värme?|Do you really have no heating?
+Erik|Solo una bomba de calor pequeña. Las paredes tienen medio metro de aislamiento.|Bara en liten värmepump. Väggarna har en halv meter isolering.|Just a small heat pump. The walls have half a meter of insulation.
+Sofia|¿Y las ventanas?|Och fönstren?|And the windows?
+Erik|De triple cristal. Mira, no están frías.|Treglasfönster. Känn, de är inte kalla.|Triple-glazed. Feel them, they aren't cold.
+Sofia|¿Cuánto pagan de luz?|Vad betalar ni för elen?|How much do you pay for electricity?
+Erik|En verano nos pagan a nosotros. Vendemos la energía solar.|På sommaren får vi betalt. Vi säljer solenergin.|In summer we get paid. We sell the solar power.
+Sofia|¿Y cuál es el inconveniente?|Och vad är nackdelen?|And what's the disadvantage?
+Erik|Que cuando hay fiesta hay que abrir las ventanas.|När vi har fest måste vi öppna fönstren.|When we have a party we have to open the windows.
+Sofia|¿En enero?|I januari?|In January?
+Erik|Veinte invitados calientan más que una estufa.|Tjugo gäster värmer mer än en kamin.|Twenty guests heat more than a stove.
+?¿Cómo se calienta la casa?|Con una bomba de calor pequeña|Con gas|Con una estufa grande
+?¿Qué pasa en verano?|Venden energía solar|Apagan la luz|Cierran la casa
+?¿Cuándo abren las ventanas en enero?|Cuando hay fiesta|Por la mañana|Nunca
+@b204|La arcilla no perdona
+Karin|El sensor tres ha dado la alarma esta noche.|Sensor tre larmade i natt.|Sensor three set off the alarm last night.
+Omar|¿Cuánto se ha movido el talud?|Hur mycket har slänten rört sig?|How much has the slope moved?
+Karin|Doce milímetros en ocho horas. Es demasiado.|Tolv millimeter på åtta timmar. Det är för mycket.|Twelve millimeters in eight hours. That's too much.
+Omar|Es la lluvia. El agua subterránea ha subido medio metro.|Det är regnet. Grundvattnet har stigit en halv meter.|It's the rain. The groundwater has risen half a meter.
+Karin|Hay que descargar la parte de arriba. ¿Qué tenemos ahí?|Vi måste avlasta överkanten. Vad har vi där?|We have to take the load off the top. What do we have up there?
+Omar|Sesenta toneladas de grava. Las pusimos ayer.|Sextio ton grus. Vi lade dit det i går.|Sixty tons of gravel. We put it there yesterday.
+Karin|Entonces ya sabemos la causa. Llévatela toda.|Då vet vi orsaken. Kör bort allt.|Then we know the cause. Take it all away.
+Omar|¿Y la gente que trabaja abajo?|Och de som jobbar där nere?|And the people working down there?
+Karin|Fuera hasta que el sensor esté quieto dos días.|Ingen går ner förrän sensorn är stilla i två dagar.|Nobody goes down until the sensor is still for two days.
+?¿Cuánto se movió el talud?|Doce milímetros|Doce centímetros|Medio metro
+?¿Qué habían puesto arriba?|Sesenta toneladas de grava|Una grúa|Una caseta
+?¿Cuándo puede volver la gente?|Cuando el sensor esté quieto dos días|Mañana por la mañana|Cuando deje de llover
+@b205|La oferta más barata
+Lars|Tenemos cinco ofertas. La más barata es la mitad que las demás.|Vi har fem anbud. Det billigaste är hälften av de andra.|We have five bids. The cheapest one is half the others.
+Anna|Eso me preocupa. ¿Qué han olvidado?|Det oroar mig. Vad har de glömt?|That worries me. What have they forgotten?
+Lars|No han incluido el transporte ni los residuos.|De har inte räknat med transport eller avfall.|They haven't included transport or waste.
+Anna|¿Y dicen algo en los anexos?|Står det något i bilagorna?|Do the appendices say anything?
+Lars|Sí, en letra pequeña: «Se cobra aparte».|Ja, med liten text: ”Debiteras separat”.|Yes, in small print: "Charged separately".
+Anna|Entonces no es la más barata. Es la más cara.|Då är det inte det billigaste. Det är det dyraste.|Then it's not the cheapest. It's the most expensive.
+Lars|¿La rechazamos?|Ska vi förkasta det?|Do we reject it?
+Anna|Primero pedimos una explicación por escrito.|Först begär vi en skriftlig förklaring.|First we ask for a written explanation.
+Lars|Ya la tengo. Dicen que fue «un error del sistema».|Den har jag redan. De säger att det var ”ett systemfel”.|I already have it. They say it was "a system error".
+Anna|Qué casualidad. Siempre a su favor.|Vilken slump. Alltid till deras fördel.|What a coincidence. Always in their favor.
+?¿Qué falta en la oferta barata?|El transporte y los residuos|El IVA|La firma
+?¿Dónde lo dice la oferta?|En la letra pequeña de los anexos|En la portada|En ningún sitio
+?¿Qué explicación da la empresa?|Un error del sistema|Una huelga|Una traducción mala
+@b206|La inspección
+Eva|Empiezo por el baño. ¿Quién puso los azulejos?|Jag börjar med badrummet. Vem satte kaklet?|I'll start with the bathroom. Who did the tiles?
+Johan|Mi cuñado. Es muy minucioso.|Min svåger. Han är väldigt noggrann.|My brother-in-law. He's very careful.
+Eva|Se nota. Pero el suelo se inclina hacia la puerta.|Det syns. Men golvet lutar mot dörren.|I can tell. But the floor slopes toward the door.
+Johan|¿Cuánto?|Hur mycket?|How much?
+Eva|Lo suficiente para que el agua acabe en el pasillo.|Tillräckligt för att vattnet ska hamna i hallen.|Enough for the water to end up in the hall.
+Johan|¿Lo puede poner como una observación pequeña?|Kan du skriva det som en liten anmärkning?|Can you put it down as a small remark?
+Eva|No hay observaciones pequeñas con el agua.|Det finns inga små anmärkningar när det gäller vatten.|There are no small remarks when it comes to water.
+Johan|Entonces hay que levantarlo todo.|Då måste vi riva upp allt.|Then we have to tear it all up.
+Eva|Tienen dos meses. Y que venga otra vez tu cuñado.|Ni har två månader. Och låt din svåger komma tillbaka.|You have two months. And have your brother-in-law come back.
+?¿Qué falla en el baño?|El suelo se inclina hacia la puerta|Los azulejos están rotos|Falta el espejo
+?¿Adónde iría el agua?|Al pasillo|A la cocina|Al sótano
+?¿Cuánto tiempo tienen para arreglarlo?|Dos meses|Dos semanas|Dos días
+@b207|El plan B
+Lars|La máquina no llega hasta el jueves. Tres días de retraso.|Maskinen kommer inte förrän på torsdag. Tre dagars försening.|The machine won't be here until Thursday. A three-day delay.
+Sofia|¿Cuál es el plan de reserva?|Vad är reservplanen?|What's the backup plan?
+Lars|Empezar por el lado sur. Ahí no la necesitamos.|Vi börjar på södra sidan. Där behöver vi den inte.|Start on the south side. We don't need it there.
+Sofia|Pero ahí están los pintores.|Men där är målarna.|But the painters are there.
+Lars|Los pintores pueden cambiar de lado. Ya he hablado con ellos.|Målarna kan byta sida. Jag har redan pratat med dem.|The painters can switch sides. I've already talked to them.
+Sofia|¿Y dijeron que sí, así, sin más?|Och de sa ja, bara så där?|And they said yes, just like that?
+Lars|A cambio de bollos de canela toda la semana.|Mot kanelbullar hela veckan.|In exchange for cinnamon buns all week.
+Sofia|¿En qué partida pongo los bollos?|På vilken post bokför jag bullarna?|Which budget item do I put the buns under?
+Lars|En «gestión de riesgos».|På ”riskhantering”.|Under "risk management".
+?¿Cuánto se retrasa la máquina?|Tres días|Una semana|Tres horas
+?¿Qué hacen mientras tanto?|Empezar por el lado sur|Parar la obra|Alquilar otra máquina
+?¿Qué pidieron los pintores?|Bollos de canela|Más dinero|Un día libre
+@b208|La videollamada
+Anna|¿Me oyen? Yo no los oigo.|Hör ni mig? Jag hör inte er.|Can you hear me? I can't hear you.
+Johan|Te oímos, Anna. Tienes que encender el sonido.|Vi hör dig, Anna. Du måste slå på ljudet.|We can hear you, Anna. You have to turn on the sound.
+Anna|Ahora sí. Voy a compartir la pantalla.|Nu funkar det. Jag delar skärmen.|Now it works. I'll share my screen.
+Johan|Vemos tus fotos de las vacaciones.|Vi ser dina semesterbilder.|We can see your vacation photos.
+Anna|Perdón, ventana equivocada. ¿Y ahora?|Förlåt, fel fönster. Och nu?|Sorry, wrong window. And now?
+Johan|Ahora vemos una lista de la compra.|Nu ser vi en inköpslista.|Now we see a shopping list.
+Anna|Qué vergüenza. A ver… Este es el presupuesto.|Så pinsamt. Få se… Här är budgeten.|How embarrassing. Let's see… This is the budget.
+Johan|Perfecto. ¿Por qué hay un gato en la hoja de cálculo?|Perfekt. Varför är det en katt i kalkylbladet?|Perfect. Why is there a cat in the spreadsheet?
+Anna|No está en la hoja. Está encima del teclado.|Den är inte i kalkylbladet. Den ligger på tangentbordet.|It's not in the spreadsheet. It's on the keyboard.
+?¿Qué ven primero los demás?|Fotos de las vacaciones|El presupuesto|Un gato
+?¿Qué ven después?|Una lista de la compra|Una carta|Un mapa
+?¿Dónde está el gato?|Encima del teclado|En la foto|En la oficina de Johan
+@b209|El voto
+Karin|Las elecciones son el domingo y todavía no sé a quién votar.|Valet är på söndag och jag vet inte vem jag ska rösta på än.|The election is on Sunday and I still don't know who to vote for.
+Erik|Yo tampoco. He leído todos los programas.|Inte jag heller. Jag har läst alla program.|Me neither. I've read all the programs.
+Karin|¿Todos? ¿Y qué has aprendido?|Alla? Och vad har du lärt dig?|All of them? And what did you learn?
+Erik|Que todos quieren mejores escuelas y menos colas.|Att alla vill ha bättre skolor och kortare köer.|That everyone wants better schools and shorter lines.
+Karin|¿Y cómo lo van a pagar?|Och hur ska de betala det?|And how will they pay for it?
+Erik|Ahí es donde no están de acuerdo.|Det är där de inte är överens.|That's where they disagree.
+Karin|Mi madre dice que vote con la cabeza, no con el corazón.|Min mamma säger att man ska rösta med huvudet, inte med hjärtat.|My mother says to vote with your head, not your heart.
+Erik|La mía dice lo contrario.|Min säger tvärtom.|Mine says the opposite.
+Karin|Entonces votamos y luego nos tomamos un café.|Då röstar vi och tar en kaffe efteråt.|Then we'll vote and have a coffee afterwards.
+?¿Cuándo son las elecciones?|El domingo|El viernes|El mes que viene
+?¿En qué no están de acuerdo los partidos?|En cómo pagarlo|En las escuelas|En la fecha
+?¿Qué dice la madre de Karin?|Que vote con la cabeza|Que no vote|Que vote con el corazón
+@b210|El tren nocturno
+Lucía|¿Este tren va a Kiruna?|Går det här tåget till Kiruna?|Does this train go to Kiruna?
+Lars|Sí, llega mañana a las doce, si no hay renos en la vía.|Ja, det är framme klockan tolv i morgon, om det inte är renar på spåret.|Yes, it arrives at twelve tomorrow, if there are no reindeer on the track.
+Lucía|¿Eso pasa a menudo?|Händer det ofta?|Does that happen often?
+Lars|Más de lo que piensas. La última vez esperamos tres horas.|Oftare än du tror. Sist väntade vi i tre timmar.|More often than you think. Last time we waited three hours.
+Lucía|No importa. Voy a ver la aurora boreal.|Det gör inget. Jag ska se norrskenet.|That's okay. I'm going to see the northern lights.
+Lars|Entonces no duermas. Se ve mejor desde el tren.|Då ska du inte sova. Det syns bäst från tåget.|Then don't sleep. You see them best from the train.
+Lucía|¿En serio? ¿A qué hora?|På riktigt? Hur dags?|Really? What time?
+Lars|Nadie lo sabe. Eso es lo bonito.|Ingen vet. Det är det fina.|Nobody knows. That's the beauty of it.
+Lucía|Entonces voy a necesitar mucho café.|Då behöver jag mycket kaffe.|Then I'm going to need a lot of coffee.
+?¿Qué puede retrasar el tren?|Los renos en la vía|La lluvia|Una huelga
+?¿Qué quiere ver Lucía?|La aurora boreal|Los renos|El mar
+?¿Qué le aconseja Lars?|Que no duerma|Que baje en la próxima estación|Que compre otro boleto

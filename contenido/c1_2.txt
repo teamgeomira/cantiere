@@ -1,0 +1,280 @@
+# 6|obra|Derecho de la construcción
+- Suelo y permisos
+el plan urbanístico|en detaljplan|zoning plan|El plan urbanístico permite cuatro plantas.|Detaljplanen tillåter fyra våningar.|The zoning plan allows four floors.
+la licencia de obras|ett bygglov|building permit|Sin licencia de obras no empezamos.|Utan bygglov börjar vi inte.|We won't start without a building permit.
+el uso del suelo|en markanvändning|land use|Cambiaron el uso del suelo.|De ändrade markanvändningen.|They changed the land use.
+el inmueble|en fastighet|property|El inmueble tiene tres dueños.|Fastigheten har tre ägare.|The property has three owners.
+el dueño del terreno|en markägare|landowner|El dueño del terreno no quiere vender.|Markägaren vill inte sälja.|The landowner doesn't want to sell.
+la servidumbre|ett servitut|easement|La servidumbre nos deja pasar.|Servitutet ger oss rätt att passera.|The easement gives us the right to pass.
+expropiar|att expropriera|to expropriate|Expropiaron el terreno para el tren.|De exproprierade marken för tåget.|They expropriated the land for the railway.
+el recurso (legal)|ett överklagande|appeal|El recurso retrasó la obra un año.|Överklagandet försenade bygget ett år.|The appeal delayed the project by a year.
+el afectado|en sakägare|affected party|Informamos a todos los afectados.|Vi informerade alla sakägare.|We informed all the affected parties.
+la protección de la costa|ett strandskydd|shoreline protection|La protección de la costa prohíbe construir.|Strandskyddet förbjuder byggande.|The shoreline protection prohibits building.
+- Responsabilidades
+el plan de seguridad|en arbetsmiljöplan|safety plan|El plan de seguridad está en la caseta.|Arbetsmiljöplanen finns i boden.|The safety plan is in the site office.
+la infracción|en överträdelse|violation|Cada infracción cuesta dinero.|Varje överträdelse kostar pengar.|Every violation costs money.
+la negligencia|en oaktsamhet|negligence|El accidente fue por negligencia.|Olyckan berodde på oaktsamhet.|The accident was due to negligence.
+el seguro de responsabilidad|en ansvarsförsäkring|liability insurance|Todos necesitan un seguro de responsabilidad.|Alla behöver en ansvarsförsäkring.|Everyone needs liability insurance.
+el perito|en sakkunnig|expert|Llamaron a un perito.|De tog in en sakkunnig.|They brought in an expert.
+el dictamen|ett utlåtande|expert opinion|El dictamen nos da la razón.|Utlåtandet ger oss rätt.|The expert opinion supports us.
+incumplir|att bryta mot|to breach|Incumplieron el contrato.|De bröt mot avtalet.|They breached the contract.
+la reclamación (garantía)|en reklamation|warranty claim|La reclamación llegó tarde.|Reklamationen kom för sent.|The warranty claim came too late.
+la prescripción|en preskription|statute of limitations|El plazo de prescripción es de diez años.|Tiden för preskription är tio år.|The statute of limitations is ten years.
+asumir la culpa|att ta på sig skulden|to take the blame|Nadie quiso asumir la culpa.|Ingen ville ta på sig skulden.|Nobody wanted to take the blame.
+- Tipos de contrato
+el contrato llave en mano|en totalentreprenad|turnkey contract|El contrato llave en mano incluye el diseño.|Totalentreprenaden inkluderar projekteringen.|The turnkey contract includes the design.
+el precio cerrado|ett fast pris|fixed price|Acordamos un precio cerrado.|Vi kom överens om ett fast pris.|We agreed on a fixed price.
+por horas|på löpande räkning|by the hour|El trabajo se cobra por horas.|Jobbet görs på löpande räkning.|The work is billed by the hour.
+el contrato marco|ett ramavtal|framework agreement|El contrato marco dura cuatro años.|Ramavtalet gäller i fyra år.|The framework agreement lasts four years.
+la opción|en option|option|Tenemos una opción de compra.|Vi har en option på att köpa.|We have an option to buy.
+la prórroga|en förlängning|extension (of time)|Pedimos una prórroga de un mes.|Vi bad om en månads förlängning.|We asked for a one-month extension.
+el pago parcial|en delbetalning|partial payment|El segundo pago parcial llega en mayo.|Den andra delbetalningen kommer i maj.|The second partial payment comes in May.
+la fianza|en säkerhet|security (deposit)|El banco pone la fianza.|Banken ställer en säkerhet.|The bank provides a security.
+las condiciones generales|allmänna villkor|general terms|Lee las condiciones generales.|Läs våra allmänna villkor.|Read our general terms.
+la letra pequeña|det finstilta|fine print|Lee siempre la letra pequeña.|Läs alltid det finstilta.|Always read the fine print.
+- En la obra
+el corte de tráfico|en vägavstängning|road closure|El corte de tráfico dura una noche.|Vägavstängningen gäller en natt.|The road closure lasts one night.
+la zona de trabajo|ett arbetsområde|work area|La zona de trabajo está vallada.|Arbetsområdet är inhägnat.|The work area is fenced off.
+la visita de obra|ett platsbesök|site visit|Hacemos una visita de obra el jueves.|Vi gör ett platsbesök på torsdag.|We're doing a site visit on Thursday.
+la paralización|ett byggstopp|construction halt|La paralización costó dos millones.|Byggstoppet kostade två miljoner.|The construction halt cost two million.
+la accesibilidad|tillgänglighet|accessibility|La ley exige accesibilidad.|Lagen kräver tillgänglighet.|The law requires accessibility.
+el patrimonio cultural|ett kulturarv|cultural heritage|La iglesia es patrimonio cultural.|Kyrkan är ett kulturarv.|The church is cultural heritage.
+la excavación arqueológica|en utgrävning|archaeological dig|La excavación arqueológica paró la obra.|Utgrävningen stoppade bygget.|The archaeological dig stopped the project.
+la caseta de obra|en byggbod|site office|El plano está en la caseta de obra.|Ritningen är i byggboden.|The drawing is in the site office.
+el parte diario|en dagbok|site diary|Escribe el parte diario cada tarde.|Skriv dagboken varje eftermiddag.|Write the site diary every afternoon.
+el visitante|en besökare|visitor|Los visitantes llevan chaleco azul.|Besökare bär blå väst.|Visitors wear a blue vest.
+- Redactar con precisión
+estipular|att föreskriva|to stipulate|El contrato estipula el plazo.|Avtalet föreskriver tiden.|The contract stipulates the deadline.
+obligar a|att förplikta|to oblige|El contrato obliga a las dos partes.|Avtalet förpliktar båda parter.|The contract obliges both parties.
+eximir|att befria|to exempt|Esto no te exime de tu responsabilidad.|Det här befriar dig inte från ansvar.|This doesn't exempt you from responsibility.
+anular|att ogiltigförklara|to annul|El juez anuló el acuerdo.|Domaren ogiltigförklarade avtalet.|The judge annulled the agreement.
+prorrogar|att förlänga|to extend|Prorrogaron el contrato dos años.|De förlängde avtalet med två år.|They extended the contract by two years.
+resarcir|att gottgöra|to make up for|Queremos resarcir el daño.|Vi vill gottgöra skadan.|We want to make up for the damage.
+la firma electrónica|en e-signatur|e-signature|La firma electrónica es válida.|En e-signatur är giltig.|An e-signature is valid.
+la competencia (legal)|en behörighet|authorization|No tiene competencia para firmar.|Han har inte behörighet att skriva under.|He doesn't have authorization to sign.
+la copia certificada|en vidimerad kopia|certified copy|Piden una copia certificada.|De vill ha en vidimerad kopia.|They want a certified copy.
+entrar en vigor|att träda i kraft|to come into force|La ley entra en vigor en julio.|Lagen träder i kraft i juli.|The law comes into force in July.
+# 7|obra|Ingeniería avanzada
+- Análisis estructural
+el momento flector|ett böjmoment|bending moment|El momento flector es máximo en el centro.|Böjmomentet är störst i mitten.|The bending moment is greatest in the middle.
+el esfuerzo cortante|en tvärkraft|shear force|El esfuerzo cortante es alto en el apoyo.|Tvärkraften är stor vid stödet.|The shear force is high at the support.
+la tensión (mecánica)|en spänning|stress (in a material)|La tensión supera el límite.|Spänningen ligger över gränsen.|The stress is above the limit.
+la tracción|en dragkraft|tensile force|El cable trabaja a tracción.|Kabeln tar upp dragkraften.|The cable takes the tensile force.
+la compresión|en tryckkraft|compressive force|El hormigón aguanta la compresión.|Betongen klarar stor tryckkraft.|Concrete withstands great compressive force.
+la rigidez|en styvhet|stiffness|Hay que aumentar la rigidez.|Vi måste öka styvheten.|We have to increase the stiffness.
+la flecha|en nedböjning|deflection|La flecha es de ocho milímetros.|Nedböjningen är åtta millimeter.|The deflection is eight millimeters.
+el pandeo|en knäckning|buckling|El pilar falló por pandeo.|Pelaren gick sönder genom knäckning.|The column failed by buckling.
+la fatiga|en utmattning|fatigue|La fatiga rompió el acero.|Utmattning knäckte stålet.|Fatigue broke the steel.
+la simulación|en simulering|simulation|La simulación tarda toda la noche.|Simuleringen tar hela natten.|The simulation takes all night.
+- Puentes
+el puente colgante|en hängbro|suspension bridge|El puente colgante se mueve con el viento.|Hängbron rör sig i vinden.|The suspension bridge moves in the wind.
+el puente atirantado|en snedkabelbro|cable-stayed bridge|El puente atirantado une dos países.|Snedkabelbron förbinder två länder.|The cable-stayed bridge connects two countries.
+el tablero|en brobana|bridge deck|El tablero mide treinta metros de ancho.|Brobanan är trettio meter bred.|The bridge deck is thirty meters wide.
+el estribo|ett landfäste|abutment|El estribo se apoya en roca.|Landfästet står på berg.|The abutment stands on rock.
+el pretensado|en förspänning|prestressing|El pretensado reduce las grietas.|Förspänningen minskar sprickorna.|The prestressing reduces cracking.
+la dilatación|en utvidgning|expansion|La junta permite la dilatación.|Fogen tillåter en viss utvidgning.|The joint allows for some expansion.
+el apoyo del puente|ett brolager|bridge bearing|Cambiamos los apoyos del puente.|Vi byter brolagren.|We're replacing the bridge bearings.
+la carga de tráfico|en trafiklast|traffic load|La carga de tráfico ha aumentado.|Trafiklasten har ökat.|The traffic load has increased.
+la resonancia|en resonans|resonance|La resonancia destruyó un puente famoso.|Resonans förstörde en berömd bro.|Resonance destroyed a famous bridge.
+la vida útil|en livslängd|service life|La vida útil es de cien años.|Livslängden är hundra år.|The service life is a hundred years.
+- Obras hidráulicas
+la presa|en damm|dam|La presa tiene ochenta metros de altura.|Dammen är åttio meter hög.|The dam is eighty meters high.
+la esclusa|en sluss|lock|El barco pasa por la esclusa.|Båten går genom slussen.|The boat goes through the lock.
+el canal|en kanal|canal|El canal une los dos lagos.|Kanalen förbinder de två sjöarna.|The canal connects the two lakes.
+la turbina|en turbin|turbine|La turbina gira sin parar.|Turbinen snurrar utan att stanna.|The turbine spins without stopping.
+el embalse|ett vattenmagasin|reservoir|El embalse está medio vacío.|Vattenmagasinet är halvtomt.|The reservoir is half empty.
+la marea|ett tidvatten|tide|La marea mueve la turbina.|Tidvattnet driver turbinen.|The tide drives the turbine.
+el dique|en skyddsvall|levee|El dique protege el pueblo.|Skyddsvallen skyddar byn.|The levee protects the village.
+la crecida|ett högflöde|high flow|Calculan la crecida del río.|De beräknar högflödet i floden.|They're calculating the high flow in the river.
+el modelo a escala|en skalmodell|scale model|Probaron un modelo a escala.|De testade en skalmodell.|They tested a scale model.
+desalinizar|att avsalta|to desalinate|Desalinizan agua del mar.|De avsaltar havsvatten.|They desalinate seawater.
+- Materiales
+la aleación|en legering|alloy|El bronce es una aleación.|Brons är en legering.|Bronze is an alloy.
+el acero inoxidable|rostfritt stål|stainless steel|La barandilla es de acero inoxidable.|Räcket är av rostfritt stål.|The railing is stainless steel.
+la fibra de carbono|kolfiber|carbon fiber|Reforzaron la viga con fibra de carbono.|De förstärkte balken med kolfiber.|They reinforced the beam with carbon fiber.
+la madera laminada|limträ|glulam|El techo es de madera laminada.|Taket är av limträ.|The roof is made of glulam.
+la corrosión|en korrosion|corrosion|La sal acelera la corrosión.|Salt påskyndar korrosionen.|Salt speeds up corrosion.
+la conductividad|en ledningsförmåga|conductivity|El cobre tiene gran conductividad.|Koppar har hög ledningsförmåga.|Copper has high conductivity.
+el aditivo|en tillsats|additive|El aditivo retrasa el fraguado.|Tillsatsen gör att betongen stelnar långsammare.|The additive makes the concrete set more slowly.
+la mezcla|en blandning|mixture|La mezcla está demasiado líquida.|Blandningen är för tunn.|The mixture is too thin.
+poroso|porös|porous|La piedra es muy porosa.|Stenen är mycket porös.|The stone is very porous.
+el envejecimiento|ett åldrande|aging|El sol acelera el envejecimiento.|Solen påskyndar materialets åldrande.|The sun speeds up the aging of the material.
+- Transporte
+el aforo de tráfico|en trafikmätning|traffic count|El aforo de tráfico duró una semana.|Trafikmätningen pågick i en vecka.|The traffic count lasted a week.
+la capacidad|en kapacitet|capacity|La carretera ha llegado a su capacidad.|Vägen har nått sin kapacitet.|The road has reached its capacity.
+el enlace (de autopista)|en trafikplats|interchange|El nuevo enlace abre en mayo.|Den nya trafikplatsen öppnar i maj.|The new interchange opens in May.
+el ferrocarril|en järnväg|railway|El ferrocarril cruza el valle.|Järnvägen går genom dalen.|The railway runs through the valley.
+la catenaria|en kontaktledning|overhead line|El viento dañó la catenaria.|Vinden skadade kontaktledningen.|The wind damaged the overhead line.
+el durmiente (de la vía)|en sliper|railway tie|Los durmientes son de hormigón.|Sliprarna är av betong.|The railway ties are made of concrete.
+el tren de alta velocidad|ett höghastighetståg|high-speed train|El tren de alta velocidad tarda dos horas.|Höghastighetståget tar två timmar.|The high-speed train takes two hours.
+el intercambiador|ett resecentrum|transport hub|El intercambiador está bajo la plaza.|Resecentret ligger under torget.|The transport hub is under the square.
+el estacionamiento disuasorio|en infartsparkering|park-and-ride|Deja el carro en el estacionamiento disuasorio.|Lämna bilen på infartsparkeringen.|Leave your car at the park-and-ride.
+la congestión|en trängsel|congestion|El peaje redujo la congestión.|Avgiften minskade trängseln.|The toll reduced congestion.
+# 8|vida|Ciencia e ideas
+- El método científico
+la hipótesis|en hypotes|hypothesis|La hipótesis era falsa.|Hypotesen var falsk.|The hypothesis was false.
+el experimento|ett experiment|experiment|Repitieron el experimento tres veces.|De upprepade experimentet tre gånger.|They repeated the experiment three times.
+la teoría|en teori|theory|En teoría es fácil.|I teorin är det enkelt.|In theory it's easy.
+demostrar|att bevisa|to prove|No puedes demostrarlo.|Du kan inte bevisa det.|You can't prove it.
+la variable|en variabel|variable|Hay demasiadas variables.|Det finns för många variabler.|There are too many variables.
+la estadística|statistik|statistics|La estadística puede engañar.|Man kan lura folk med statistik.|You can fool people with statistics.
+la relación (entre cosas)|ett samband|correlation|Encontraron una relación clara.|De hittade ett tydligt samband.|They found a clear correlation.
+el científico|en forskare|scientist|La científica ganó un premio.|Forskaren vann ett pris.|The scientist won a prize.
+descubrir|att upptäcka|to discover|Descubrieron un planeta nuevo.|De upptäckte en ny planet.|They discovered a new planet.
+la excepción|ett undantag|exception|Toda regla tiene excepciones.|Varje regel har undantag.|Every rule has exceptions.
+- Física y química
+el átomo|en atom|atom|Un átomo es casi todo vacío.|En atom är nästan bara tomrum.|An atom is almost all empty space.
+la molécula|en molekyl|molecule|La molécula de agua tiene tres átomos.|Vattnets molekyl har tre atomer.|The water molecule has three atoms.
+la gravedad|en tyngdkraft|gravity|La gravedad nunca descansa.|Tyngdkraften vilar aldrig.|Gravity never rests.
+el líquido|en vätska|liquid|Bebe mucho líquido.|Drick mycket vätska.|Drink plenty of liquid.
+el ácido|en syra|acid|El ácido ataca el mármol.|Syran angriper marmorn.|The acid attacks the marble.
+la reacción|en reaktion|reaction|La reacción libera calor.|Reaktionen avger värme.|The reaction releases heat.
+el oxígeno|syre|oxygen|El fuego necesita oxígeno.|Eld behöver syre.|Fire needs oxygen.
+el hidrógeno|väte|hydrogen|El hidrógeno puede mover camiones.|Lastbilar kan drivas med väte.|Trucks can run on hydrogen.
+la onda|en våg|wave|Las ondas llegan muy lejos.|Vågorna når väldigt långt.|The waves travel very far.
+la velocidad de la luz|ljusets hastighet|speed of light|Nada supera la velocidad de la luz.|Ingenting är snabbare än ljusets hastighet.|Nothing is faster than the speed of light.
+- La vida
+el gen|en gen|gene|Un solo gen decide el color.|En enda gen avgör färgen.|A single gene decides the color.
+la evolución|en evolution|evolution|La evolución tarda millones de años.|Evolutionen tar miljontals år.|Evolution takes millions of years.
+el organismo|en organism|organism|Es el organismo más grande del mundo.|Det är världens största organism.|It's the largest organism in the world.
+la bacteria|en bakterie|bacterium|Hay bacterias buenas.|Det finns goda bakterier.|There are good bacteria.
+el ecosistema|ett ekosystem|ecosystem|El lago es un ecosistema frágil.|Sjön är ett känsligt ekosystem.|The lake is a fragile ecosystem.
+hereditario|ärftlig|hereditary|La enfermedad es hereditaria.|Sjukdomen är ärftlig.|The disease is hereditary.
+el instinto|en instinkt|instinct|Sigue tu instinto.|Följ din instinkt.|Follow your instinct.
+el ser humano|en människa|human being|El ser humano necesita compañía.|En människa behöver sällskap.|A human being needs company.
+la conciencia|ett medvetande|consciousness|Perdió la conciencia un minuto.|Hon förlorade medvetandet en minut.|She lost consciousness for a minute.
+la inteligencia|en intelligens|intelligence|Hay muchos tipos de inteligencia.|Det finns många typer av intelligens.|There are many kinds of intelligence.
+- La Tierra y el espacio
+el planeta|en planet|planet|Solo tenemos un planeta.|Vi har bara en planet.|We only have one planet.
+la luna|en måne|moon|Esta noche hay luna llena.|I natt är månen full.|The moon is full tonight.
+el universo|ett universum|universe|El universo se expande.|Vårt universum växer.|Our universe is expanding.
+la órbita|en omloppsbana|orbit|El satélite está en órbita.|Satelliten ligger i en omloppsbana.|The satellite is in orbit.
+el satélite|en satellit|satellite|Lanzaron un satélite desde Kiruna.|De sköt upp en satellit från Kiruna.|They launched a satellite from Kiruna.
+la atmósfera|en atmosfär|atmosphere|La atmósfera nos protege.|Atmosfären skyddar oss.|The atmosphere protects us.
+la corriente|en ström|current|La corriente es fuerte aquí.|Strömmen är stark här.|The current is strong here.
+el glaciar|en glaciär|glacier|El glaciar retrocede cada año.|Glaciären krymper varje år.|The glacier shrinks every year.
+el volcán|en vulkan|volcano|El volcán lleva siglos dormido.|Vulkanen har sovit i flera hundra år.|The volcano has been asleep for centuries.
+el ecuador|en ekvator|equator|Quito está cerca del ecuador.|Quito ligger nära ekvatorn.|Quito is close to the equator.
+- Ideas
+la ética|etik|ethics|Es una cuestión de ética.|Det är en fråga om etik.|It's a question of ethics.
+la moral|en moral|morality|Cada época tiene su moral.|Varje tid har sin moral.|Every era has its own morality.
+la lógica|logik|logic|Tu lógica tiene un fallo.|Det är något fel på din logik.|There's something wrong with your logic.
+la razón (facultad)|ett förnuft|reason|La razón debe guiarnos.|Vårt förnuft ska styra.|Reason should guide us.
+la paradoja|en paradox|paradox|Es una paradoja interesante.|Det är en intressant paradox.|It's an interesting paradox.
+la realidad|en verklighet|reality|La realidad es más complicada.|Verkligheten är mer komplicerad.|Reality is more complicated.
+la fe|en tro|faith|La fe mueve montañas.|Tron kan flytta berg.|Faith can move mountains.
+el sentido|en mening|meaning|¿Cuál es el sentido de la vida?|Vad är meningen med livet?|What's the meaning of life?
+el libre albedrío|fri vilja|free will|¿Tenemos libre albedrío?|Har vi en fri vilja?|Do we have free will?
+relativo|relativ|relative|Todo es relativo.|Allt är relativt.|Everything is relative.
+# 9|vida|Carácter y relaciones
+- Cómo es la gente
+ambicioso|ambitiös|ambitious|Es joven y ambicioso.|Han är ung och ambitiös.|He's young and ambitious.
+humilde|ödmjuk|humble|Sigue siendo humilde.|Hon är fortfarande ödmjuk.|She's still humble.
+arrogante|arrogant|arrogant|Suena arrogante, pero es tímido.|Han låter arrogant men är blyg.|He sounds arrogant, but he's shy.
+sensato|förnuftig|sensible|Fue una decisión sensata.|Det var ett förnuftigt beslut.|It was a sensible decision.
+sensible|känslig|sensitive|Es un tema sensible.|Det är ett känsligt ämne.|It's a sensitive topic.
+leal|lojal|loyal|Es una amiga leal.|Hon är en lojal vän.|She's a loyal friend.
+impulsivo|impulsiv|impulsive|No seas tan impulsivo.|Var inte så impulsiv.|Don't be so impulsive.
+cauteloso|försiktig|cautious|Sé cauteloso con el dinero.|Var försiktig med pengar.|Be cautious with money.
+de mente abierta|fördomsfri|open-minded|Busco gente de mente abierta.|Jag söker fördomsfria människor.|I'm looking for open-minded people.
+fiable|pålitlig|reliable|Es la más fiable del equipo.|Hon är den mest pålitliga i teamet.|She's the most reliable one on the team.
+- Emociones
+el orgullo|en stolthet|pride|El orgullo no le deja pedir ayuda.|Hans stolthet hindrar honom från att be om hjälp.|His pride keeps him from asking for help.
+la vergüenza|en skam|shame|No hay que sentir vergüenza.|Man behöver inte känna skam.|There's no need to feel shame.
+el remordimiento|dåligt samvete|guilty conscience|Tengo remordimientos.|Jag har dåligt samvete.|I have a guilty conscience.
+la envidia|en avund|envy|La envidia no ayuda a nadie.|Avund hjälper ingen.|Envy helps nobody.
+el alivio|en lättnad|relief|¡Qué alivio!|Vilken lättnad!|What a relief!
+la esperanza|ett hopp|hope|Nunca pierdas la esperanza.|Förlora aldrig hoppet.|Never lose hope.
+la ira|en ilska|anger|Le costó controlar la ira.|Han hade svårt att styra sin ilska.|He had trouble controlling his anger.
+la alegría|en glädje|joy|Lloró de alegría.|Hon grät av glädje.|She cried with joy.
+el duelo|en sorg|grief|El duelo lleva su tiempo.|Sorg tar tid.|Grief takes time.
+la gratitud|en tacksamhet|gratitude|Quiero mostrar mi gratitud.|Jag vill visa min tacksamhet.|I want to show my gratitude.
+- Relaciones
+la amistad|en vänskap|friendship|Su amistad dura ya treinta años.|Deras vänskap har varat i trettio år.|Their friendship has lasted thirty years.
+el matrimonio|ett äktenskap|marriage|El matrimonio duró poco.|Äktenskapet blev kort.|The marriage was short.
+la pareja (conviviente)|en sambo|partner (living together)|Vivo con mi pareja en Solna.|Jag bor med min sambo i Solna.|I live with my partner in Solna.
+la infidelidad|otrohet|infidelity|El libro trata de una infidelidad.|Boken handlar om otrohet.|The book is about infidelity.
+el conocido|en bekant|acquaintance|Es un conocido del trabajo.|Han är en bekant från jobbet.|He's an acquaintance from work.
+la suegra|en svärmor|mother-in-law|Mi suegra cocina muy bien.|Min svärmor lagar god mat.|My mother-in-law is a great cook.
+el hermano o la hermana|ett syskon|sibling|¿Tienes hermanos?|Har du några syskon?|Do you have any siblings?
+enamorarse|att bli kär|to fall in love|Me enamoré en el trabajo.|Jag blev kär på jobbet.|I fell in love at work.
+el secreto|en hemlighet|secret|Sabe guardar un secreto.|Han kan hålla en hemlighet.|He can keep a secret.
+la discusión (pelea)|ett gräl|argument (fight)|La discusión empezó por una tontería.|Grälet började med en småsak.|The argument started over something small.
+- Cómo nos tratamos
+manipular|att manipulera|to manipulate|Intenta manipular a todos.|Han försöker manipulera alla.|He tries to manipulate everyone.
+presumir|att skryta|to brag|Presume de su carro.|Han skryter om sin bil.|He brags about his car.
+chismear|att skvallra|to gossip|Chismean durante el café.|De skvallrar på fikan.|They gossip over coffee.
+consolar|att trösta|to comfort|Consoló al niño.|Hon tröstade barnet.|She comforted the child.
+ignorar|att ignorera|to ignore|Ignora los comentarios.|Ignorera kommentarerna.|Ignore the comments.
+respetar|att respektera|to respect|Respeto tu opinión.|Jag respekterar din åsikt.|I respect your opinion.
+admirar|att beundra|to admire|Admiro su paciencia.|Jag beundrar hennes tålamod.|I admire her patience.
+provocar|att provocera|to provoke|No quería provocar a nadie.|Jag ville inte provocera någon.|I didn't want to provoke anyone.
+dar pena|att tycka synd om|to feel sorry for|Me da pena el pobre perro.|Jag tycker synd om hunden.|I feel sorry for the dog.
+tomar en serio|att ta på allvar|to take seriously|Nadie lo tomó en serio.|Ingen tog det på allvar.|Nobody took it seriously.
+- Etapas y decisiones
+la madurez|en mognad|maturity|La madurez llega con los años.|Mognad kommer med åren.|Maturity comes with age.
+la vejez|en ålderdom|old age|Quiere una vejez tranquila.|Hon vill ha en lugn ålderdom.|She wants a peaceful old age.
+la generación|en generation|generation|Mi generación creció sin internet.|Min generation växte upp utan internet.|My generation grew up without the internet.
+la identidad|en identitet|identity|La lengua es parte de la identidad.|Språket är en del av vår identitet.|Language is part of our identity.
+el destino (suerte)|ett öde|fate|No creo en el destino.|Jag tror inte på ödet.|I don't believe in fate.
+arrepentirse|att ångra sig|to change your mind|Dijo que sí y luego se arrepintió.|Hon sa ja men ångrade sig sedan.|She said yes but then changed her mind.
+superar (una pena)|att komma över|to get over|Tardó años en superarlo.|Det tog år att komma över det.|It took years to get over it.
+heredar|att ärva|to inherit|Heredó la granja de su abuelo.|Han ärvde gården av sin farfar.|He inherited the farm from his grandfather.
+la tumba|en grav|grave|Pusimos flores en la tumba.|Vi lade blommor på graven.|We put flowers on the grave.
+la segunda oportunidad|en andra chans|second chance|Todos merecen una segunda oportunidad.|Alla förtjänar en andra chans.|Everyone deserves a second chance.
+# 10|viajes|Prensa, cultura e historia
+- La prensa
+la portada|en förstasida|front page|La noticia salió en la portada.|Nyheten kom på förstasidan.|The news made the front page.
+el reportaje|ett reportage|feature story|El reportaje habla de los mineros.|Reportaget handlar om gruvarbetare.|The feature story is about miners.
+la encuesta|en undersökning|survey|Según la encuesta, la mayoría está a favor.|Enligt undersökningen är de flesta för.|According to the survey, most people are in favor.
+el portavoz|en talesperson|spokesperson|El portavoz no quiso comentar nada.|Talespersonen ville inte kommentera.|The spokesperson declined to comment.
+la rueda de prensa|en presskonferens|press conference|La rueda de prensa duró diez minutos.|Presskonferensen varade i tio minuter.|The press conference lasted ten minutes.
+la filtración (de datos)|en läcka|leak|La filtración vino de la propia empresa.|Läckan kom inifrån.|The leak came from inside.
+la noticia falsa|falska nyheter|fake news|Las noticias falsas se extienden rápido.|Falska nyheter sprids snabbt.|Fake news spreads fast.
+la censura|censur|censorship|La censura mata el debate.|Statlig censur dödar debatten.|Censorship kills debate.
+comprobar los datos|att faktagranska|to fact-check|Hay que comprobar los datos del artículo.|Man måste faktagranska artikeln.|You have to fact-check the article.
+imparcial|opartisk|impartial|Un juez debe ser imparcial.|En domare ska vara opartisk.|A judge should be impartial.
+- La lengua
+el matiz|en nyans|nuance|Se pierde el matiz al traducir.|Nyansen går förlorad i översättningen.|The nuance gets lost in translation.
+el dialecto|en dialekt|dialect|No entiendo el dialecto de Escania.|Jag förstår inte den skånska dialekten.|I don't understand the dialect of Skåne.
+el acento (extranjero)|en brytning|accent|Habla sueco casi sin acento.|Hon talar svenska nästan utan brytning.|She speaks Swedish almost without an accent.
+el vocabulario|ett ordförråd|vocabulary|Tienes un vocabulario amplio.|Du har ett stort ordförråd.|You have a large vocabulary.
+la gramática|en grammatik|grammar|La gramática es más fácil que el oído.|Grammatiken är lättare än hörförståelsen.|The grammar is easier than the listening.
+la pronunciación|ett uttal|pronunciation|Tu pronunciación ha mejorado.|Ditt uttal har blivit bättre.|Your pronunciation has improved.
+la lengua materna|ett modersmål|mother tongue|El español es mi lengua materna.|Spanska är mitt modersmål.|Spanish is my mother tongue.
+la traducción|en översättning|translation|La traducción es muy fiel.|Översättningen är väldigt trogen.|The translation is very faithful.
+con fluidez|flytande|fluently|Habla tres idiomas con fluidez.|Han talar tre språk flytande.|He speaks three languages fluently.
+el sinónimo|en synonym|synonym|Busca un sinónimo.|Leta upp en synonym.|Look for a synonym.
+- Literatura y arte
+el argumento (trama)|en handling|plot|El argumento es complicado.|Handlingen är komplicerad.|The plot is complicated.
+el personaje|en karaktär|character|Mi personaje favorito muere pronto.|Min favorit är en karaktär som dör tidigt.|My favorite is a character who dies early.
+el poema|en dikt|poem|Leyó un poema en voz alta.|Hon läste en dikt högt.|She read a poem aloud.
+el género|en genre|genre|No es mi género preferido.|Det är inte min genre.|It's not my favorite genre.
+la metáfora|en metafor|metaphor|El puente es una metáfora.|Bron är en metafor.|The bridge is a metaphor.
+el lector|en läsare|reader|El libro tiene muchos lectores.|Boken har många läsare.|The book has many readers.
+la reseña|en recension|review|La película tuvo buenas reseñas.|Filmen fick bra recensioner.|The movie got good reviews.
+la editorial|ett förlag|publisher|La editorial aceptó el libro.|Förlaget antog boken.|The publisher accepted the book.
+la escultura|en skulptur|sculpture|La escultura está en la plaza.|Skulpturen står på torget.|The sculpture is in the square.
+la obra maestra|ett mästerverk|masterpiece|Es una obra maestra del cine.|Det är ett mästerverk i filmhistorien.|It's a masterpiece of cinema.
+- Un mundo que cambia
+la globalización|en globalisering|globalization|La globalización tiene dos caras.|Globaliseringen har två sidor.|Globalization has two sides.
+la urbanización|en urbanisering|urbanization|La urbanización vacía los pueblos.|Urbaniseringen tömmer byarna.|Urbanization is emptying the villages.
+la digitalización|en digitalisering|digitalization|La digitalización ahorra papel.|Digitaliseringen sparar papper.|Digitalization saves paper.
+el estereotipo|en stereotyp|stereotype|Es solo un estereotipo.|Det är bara en stereotyp.|It's just a stereotype.
+el movimiento (social)|en rörelse|movement|El movimiento empezó en una escuela.|Rörelsen började på en skola.|The movement started at a school.
+la protesta|en protest|protest|La protesta fue pacífica.|Protesten var fredlig.|The protest was peaceful.
+el activista|en aktivist|activist|La activista habló ante la ONU.|Aktivisten talade i FN.|The activist spoke at the UN.
+el consenso|en samsyn|consensus|Suecia busca siempre el consenso.|Sverige söker alltid samsyn.|Sweden always seeks consensus.
+escéptico|skeptisk|skeptical|Soy escéptico con esa idea.|Jag är skeptisk till idén.|I'm skeptical about the idea.
+el punto de inflexión|en vändpunkt|turning point|Fue un punto de inflexión.|Det blev en vändpunkt.|It was a turning point.
+- Historia
+la época|en epok|era|Es el final de una época.|Det är slutet på en epok.|It's the end of an era.
+el siglo|ett århundrade|century|El castillo tiene cinco siglos.|Slottet har stått i fem århundraden.|The castle has stood for five centuries.
+la revolución|en revolution|revolution|La revolución lo cambió todo.|Revolutionen förändrade allt.|The revolution changed everything.
+el imperio|ett imperium|empire|El imperio cayó en un año.|Imperiet föll på ett år.|The empire fell within a year.
+el rey|en kung|king|El rey vive en el palacio.|Kungen bor på slottet.|The king lives in the palace.
+la reina|en drottning|queen|La reina abrió la exposición.|Drottningen öppnade utställningen.|The queen opened the exhibition.
+el vikingo|en viking|Viking|Los vikingos eran buenos marineros.|Vikingarna var duktiga sjömän.|The Vikings were good sailors.
+la Edad Media|medeltiden|Middle Ages|La iglesia es de la Edad Media.|Kyrkan är från medeltiden.|The church is from the Middle Ages.
+el descubrimiento|en upptäckt|discovery|El descubrimiento salvó muchas vidas.|Upptäckten räddade många liv.|The discovery saved many lives.
+la independencia|en självständighet|independence|El país celebra su independencia.|Landet firar sin självständighet.|The country is celebrating its independence.

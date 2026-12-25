@@ -1,0 +1,254 @@
+#e24|b1|La pasiva|Is built, was built
+Se forma con *be* y el participio. Se usa cuando no importa quién lo hace.
+| Activa | Pasiva |
+| They build a bridge. | A bridge *is built*. |
+| They built a bridge. | A bridge *was built*. |
+| They have built a bridge. | A bridge *has been built*. |
+| They will build a bridge. | A bridge *will be built*. |
+| They are building a bridge. | A bridge *is being built*. |
+En español usamos más «se»: *Spanish is spoken here*, aquí se habla español.
+Quien lo hace va con *by*: *It was designed by a Swedish engineer*.
+= The road is being repaired. | Están reparando la carretera.
+= The bridge was designed by a Swedish engineer. | El puente lo diseñó un ingeniero sueco.
+= Helmets must be worn. | Hay que llevar casco.
+? The house ___ in 1990. (build) | was built | built | is build | Pasado de la pasiva: was built.
+? English ___ here. | is spoken | speaks | is spoke | Be y participio.
+? The report will ___ tomorrow. | be sent | send | been sent | Tras will, be y participio.
+? It was painted ___ my father. | by | for | from | Quien lo hace va con by.
+#e25|b1|Si llueve, si lloviera|Condicionales 1 y 2
+| Situación | Con if | Consecuencia |
+| siempre pasa | If you heat ice, | it melts. |
+| es posible | If it *rains*, | we *will* stop. |
+| es imaginario | If I *had* time, | I *would* travel. |
+Detrás de *if* no va will ni would.
+Con *be*, en lo imaginario, se dice *were* para todos: *If I were you, I would accept*.
+*Unless* es «a menos que»: *We'll start at seven unless it snows*.
+= If it rains, we'll stop. | Si llueve, paramos.
+= If I were you, I'd call them. | Yo que tú los llamaría.
+= I would buy it if it were cheaper. | Lo compraría si fuera más barato.
+? If it ___, we'll cancel. | rains | will rain | rained | Posible: presente tras if.
+? If I ___ more money, I would move. | had | have | would have | Imaginario: pasado tras if.
+? If I were you, I ___ wait. | would | will | am | La consecuencia lleva would.
+? We'll be late ___ we leave now. (a menos que) | unless | if | when | Unless es a menos que.
+#e26|b1|Who, which, that, where|Unir frases con relativos
+| Palabra | Uso | Ejemplo |
+| who | personas | *the man who called* |
+| which | cosas | *the crane which broke* |
+| that | los dos, al hablar | *the book that I read* |
+| where | lugares | *the town where I live* |
+| whose | cuyo | *a friend whose car is red* |
+Se puede quitar cuando no es el sujeto: *the book (that) I read*.
+La preposición suele ir al final: *the woman I work with*.
+Entre comas solo valen who y which: *My boss, who is from Peru, …*
+= The man who called was the client. | El hombre que llamó era el cliente.
+= This is the house where I grew up. | Esta es la casa donde crecí.
+= She's the engineer I work with. | Es la ingeniera con la que trabajo.
+? The woman ___ lives next door is a doctor. | who | which | where | Personas: who.
+? That's the hotel ___ we stayed. | where | which | who | Un lugar: where.
+? I have a friend ___ wife is Swedish. | whose | who | which | Cuya: whose.
+? The tools ___ are on the table are mine. | that | who | where | Cosas: that o which.
+#e27|b1|Want to do, enjoy doing|Infinitivo o -ing
+Depende del primer verbo. Hay que aprenderlos por grupos.
+| Con to | Con -ing |
+| want, need, hope | enjoy, finish, avoid |
+| decide, plan, agree | suggest, mind, keep |
+| learn, offer, promise | practice, admit, miss |
+- Después de una preposición, siempre -ing: *good at solving*, *before leaving*.
+- *Stop doing* es dejar de hacer. *Stop to do* es parar para hacer.
+- *I used to work*, antes trabajaba. *I'm used to working*, estoy acostumbrado a trabajar.
+= I enjoy working outside. | Me gusta trabajar al aire libre.
+= We decided to wait. | Decidimos esperar.
+= Call me before leaving. | Llámame antes de salir.
+? I want ___ a new language. | to learn | learning | learn | Want lleva to.
+? She enjoys ___. | cooking | to cook | cook | Enjoy lleva -ing.
+? He left without ___ goodbye. | saying | to say | say | Tras preposición, -ing.
+? We need ___ early. | to start | starting | start | Need lleva to.
+#e28|b1|Había hecho: had y participio|El pasado del pasado
+Con *had* y el participio cuentas lo que ya había ocurrido antes de otro momento.
+| Antes | Después |
+| The train *had left* | when we arrived. |
+| I *had* already *eaten* | when she called. |
+Corto: *I'd left*, *they'd gone*. Negativo: *hadn't*.
+Si *before* o *after* ya ordenan los hechos, basta el pasado simple: *I ate before she called*.
+= The meeting had started when I arrived. | La reunión había empezado cuando llegué.
+= I had never seen so much snow. | Nunca había visto tanta nieve.
+= They hadn't finished the wall. | No habían terminado el muro.
+? When I got there, they ___ left. | had | have | were | Ocurrió antes de llegar.
+? I had never ___ a crane before. (drive) | driven | drove | drive | Had y participio.
+? She said she ___ lost her keys. | had | has | was | Pasado del pasado.
+#e29|b1|Adverbios|Quick, quickly; hard, hardly
+El adjetivo describe una cosa. El adverbio, cómo se hace algo.
+| Adjetivo | Adverbio |
+| quick | quickly |
+| easy | easily |
+| careful | carefully |
+| good | *well* |
+| fast | *fast* |
+| hard | *hard* |
+| late | *late* |
+*Hardly* no es «duramente», sino «apenas»: *I hardly slept*. *Lately* es «últimamente».
+Con *be, look, feel, sound, smell, taste* va el adjetivo: *It looks good*, *I feel bad*.
+= She works very hard. | Trabaja muy duro.
+= Drive carefully. | Maneja con cuidado.
+= The soup smells good. | La sopa huele bien.
+? He speaks English very ___. | well | good | goodly | Good pasa a well.
+? She drives ___. (careful) | carefully | careful | with careful | Cómo maneja: adverbio.
+? The food tastes ___. | good | well | goodly | Con taste va el adjetivo.
+? I ___ know him. (apenas) | hardly | hard | nearly | Hardly es apenas.
+#e30|b1|So, such, too, enough|Tan, tanto y demasiado
+| Palabra | Va con | Ejemplo |
+| so | adjetivo | *so heavy* |
+| such a | adjetivo y nombre | *such a heavy beam* |
+| so much, so many | nombre | *so many people* |
+| too | demasiado | *too heavy to lift* |
+| enough | bastante | *strong enough* |
+Para «tan… que», *so… that*: *It was so cold that we stopped*.
+*Too* tiene sentido negativo. *Very heavy* pesa mucho; *too heavy*, no se puede.
+= It was so cold that we stopped. | Hacía tanto frío que paramos.
+= It's such a beautiful bridge. | Es un puente tan bonito.
+= The box is too heavy to lift. | La caja pesa demasiado para levantarla.
+? It's ___ a good idea. | such | so | too | Delante de a y nombre, such.
+? I'm ___ tired that I can't think. | so | such | too | Delante de adjetivo, so.
+? The coffee is ___ hot to drink. | too | very | enough | Demasiado para beberlo: too.
+? He isn't old ___ to vote. | enough | too | so | Enough va detrás del adjetivo.
+#e31|b2|Contar lo que otro dijo|He said that, she asked if
+Si el verbo principal está en pasado, los tiempos dan un paso atrás.
+| Directo | Indirecto |
+| "I am tired." | He said he *was* tired. |
+| "I have finished." | He said he *had finished*. |
+| "I will call." | He said he *would call*. |
+| "Can you come?" | She asked *if* I *could come*. |
+| "Where do you live?" | She asked where I *lived*. |
+En la pregunta indirecta no hay do ni cambio de orden: *She asked where I lived*.
+*Say* no lleva persona. *Tell* sí: *He said that…*, *He told me that…*
+Para órdenes: *She told me to wait*.
+= He said he would call me. | Dijo que me llamaría.
+= She asked if I had time. | Preguntó si tenía tiempo.
+= They told us to wait. | Nos dijeron que esperáramos.
+? She said she ___ tired. | was | is been | be | Un paso atrás: was.
+? He asked me where I ___. | lived | did live | do live | Sin do en la pregunta indirecta.
+? They ___ me that it was closed. | told | said | spoke | Con persona, tell.
+? He told me ___ late. | not to be | to not be being | don't be | Órdenes negativas: not to.
+#e32|b2|Lo que no pasó|Condicional 3 y mixto
+Para imaginar un pasado distinto: *if* con *had* y participio, y *would have* con participio.
+| Con if | Consecuencia |
+| If I *had known*, | I *would have come*. |
+| If they *had checked*, | it *wouldn't have fallen*. |
+Mixto, con consecuencia hoy: *If I had studied law, I would be a lawyer now*.
+Al hablar se acorta: *If I'd known, I'd have come*.
+*Could have* y *might have* también valen: *We could have won*.
+= If I had known, I would have come. | Si lo hubiera sabido, habría venido.
+= If we had left earlier, we would be there now. | Si hubiéramos salido antes, ya estaríamos allí.
+= You could have told me. | Podrías habérmelo dicho.
+? If I ___ known, I would have helped. | had | have | would have | Tras if, had y participio.
+? If he had called, I would ___ answered. | have | had | has | Would have y participio.
+? If she had taken the job, she ___ in Oslo now. | would be | would have been being | had been | Consecuencia hoy: would be.
+#e33|b2|Must be, might be, can't be|Deducir y suponer
+| Seguridad | Presente | Pasado |
+| seguro que sí | It *must be* late. | He *must have left*. |
+| quizá | It *might be* true. | She *may have forgotten*. |
+| seguro que no | It *can't be* him. | They *can't have finished*. |
+Lo contrario de *must be* es *can't be*, no «mustn't be».
+Reproche: *should have* y participio. *You should have called*, deberías haber llamado.
+= He must be at home. The lights are on. | Debe de estar en casa. Las luces están encendidas.
+= She might have missed the train. | Quizá haya perdido el tren.
+= You should have asked me. | Deberías haberme preguntado.
+? The lights are off. They ___ be asleep. | must | can't | mustn't | Casi seguro: must.
+? That ___ be right. It's impossible. | can't | mustn't | must | Seguro que no: can't.
+? He's late. He may ___ got lost. | have | had | has | May have y participio.
+? You should ___ told me. | have | had | of | Should have, nunca «should of».
+#e34|b2|Hacer que otro lo haga|Have something done
+Cuando lo hace otra persona por encargo: *have* o *get*, la cosa y el participio.
+| Yo mismo | Por encargo |
+| I repaired the roof. | I *had* the roof *repaired*. |
+| I cut my hair. | I *got* my hair *cut*. |
+Con una persona en medio cambia la forma:
+- *Have someone do*: *I had the plumber check it*.
+- *Get someone to do*: *I got him to help*.
+- *Make someone do*: obligar. *They made us wait*.
+- *Let someone do*: dejar. *Let me try*.
+= We had the roof repaired. | Nos repararon el tejado.
+= I need to get my hair cut. | Tengo que cortarme el pelo.
+= They made us wait an hour. | Nos hicieron esperar una hora.
+? I had my car ___. (reparar) | repaired | repair | to repair | Have, cosa y participio.
+? She made him ___. | apologize | to apologize | apologizing | Make lleva el verbo sin to.
+? I got the electrician ___ it. | to check | check | checked | Get lleva to.
+? Let me ___ you. | help | to help | helping | Let lleva el verbo sin to.
+#e35|b2|Ojalá: wish y if only|Desear que algo sea distinto
+| Deseo | Forma | Ejemplo |
+| del presente | pasado | *I wish I had more time* |
+| del pasado | had y participio | *I wish I had studied more* |
+| que otro cambie | would | *I wish you would listen* |
+*If only* es lo mismo, con más fuerza: *If only I knew!*
+Para lo posible usa *hope*: *I hope you win*, no «I wish you win».
+= I wish I spoke better Swedish. | Ojalá hablara mejor sueco.
+= I wish I hadn't said that. | Ojalá no hubiera dicho eso.
+= I hope you get the job. | Espero que consigas el trabajo.
+? I wish I ___ taller. | were | am | will be | Deseo del presente: pasado.
+? I wish I ___ gone to the party. | had | have | would | Deseo del pasado: had.
+? I ___ you have a good trip. | hope | wish | would | Lo posible va con hope.
+#e36|c1|Dar énfasis cambiando el orden|Never have I seen
+En textos formales, un adverbio negativo al principio obliga a poner el ayudante delante del sujeto, como en una pregunta.
+| Normal | Con énfasis |
+| I have never seen this. | *Never have I* seen this. |
+| We rarely stop. | *Rarely do we* stop. |
+| It is not only cheap. | *Not only is it* cheap, it's fast. |
+| I understood only then. | *Only then did I* understand. |
+También se destaca con *it is… that*: *It was the noise that woke me*.
+Y con *what*: *What we need is time*.
+= Never have I seen so much snow. | Jamás he visto tanta nieve.
+= Not only is it cheap, it's also strong. | No solo es barato, también es resistente.
+= What we need is a new plan. | Lo que necesitamos es un plan nuevo.
+? Rarely ___ such a good offer. | do we see | we see | see we | El ayudante va delante.
+? Only then ___ what had happened. | did I understand | I understood | understood I | Only then invierte el orden.
+? ___ we need is more light. | What | That | Which | Lo que: what.
+#e37|c1|Frases con -ing y participio|Having finished, we left
+Se puede acortar una frase cuando el sujeto es el mismo.
+| Larga | Corta |
+| Because I was tired, I left. | *Being tired*, I left. |
+| After we had finished, we left. | *Having finished*, we left. |
+| The bridge, which was built in 1920, … | The bridge, *built in 1920*, … |
+| The man who is standing there… | The man *standing there*… |
+El sujeto tiene que coincidir. «Walking home, the rain started» está mal: la lluvia no caminaba.
+= Having finished the work, we went home. | Terminado el trabajo, nos fuimos a casa.
+= The people living here are friendly. | La gente que vive aquí es simpática.
+= Built in 1920, the bridge is still in use. | Construido en 1920, el puente sigue en uso.
+? ___ tired, she went to bed. | Being | Been | Is | La causa, con being.
+? Having ___ the report, he sent it. (write) | written | wrote | writing | Having y participio.
+? The woman ___ next to me is my boss. | sitting | sits | is sitting | Que está sentada: sitting.
+#e38|c1|I suggest that he be there|Subjuntivo formal
+Tras verbos y adjetivos de petición o necesidad, el inglés formal usa el verbo sin -s y sin to.
+| Expresión | Ejemplo |
+| suggest, recommend | I suggest that she *take* the train. |
+| demand, insist | They insisted that he *pay*. |
+| it is essential | It is essential that everyone *be* on time. |
+El negativo es *not* y el verbo: *I recommend that he not drive*.
+Al hablar se dice *should*: *I suggest that she should take the train*.
+Nunca «I suggest you to go», sino *I suggest (that) you go* o *I suggest going*.
+= I suggest that we start earlier. | Sugiero que empecemos antes.
+= It is essential that everyone be on time. | Es esencial que todos lleguen a tiempo.
+= They insisted that he pay. | Insistieron en que pagara.
+? I suggest that he ___ a doctor. | see | sees | to see | Sin -s y sin to.
+? It is vital that she ___ informed. | be | is being | to be | Subjuntivo de be: be.
+? I recommend ___ early. | leaving | to leave | you to leave | Sin persona, -ing.
+#e39|c1|Falsos amigos|Actually no es actualmente
+| Inglés | Significa | No es |
+| actually | en realidad | actualmente |
+| eventually | al final | eventualmente |
+| sensible | sensato | sensible |
+| to attend | asistir a | atender |
+| to assist | ayudar | asistir a |
+| to realize | darse cuenta | realizar |
+| library | biblioteca | librería |
+| success | éxito | suceso |
+| constipated | estreñido | constipado |
+| to support | apoyar | soportar |
+| embarrassed | avergonzado | embarazada |
+Para «actualmente» se dice *currently*; para «sensible», *sensitive*; para «realizar», *carry out*.
+= Actually, I'm from Chile. | En realidad, soy de Chile.
+= We eventually found a solution. | Al final encontramos una solución.
+= That's a very sensible idea. | Es una idea muy sensata.
+? I ___ work in Malmö. (actualmente) | currently | actually | eventually | Actually es en realidad.
+? She's very ___ to noise. (sensible) | sensitive | sensible | sensitized to | Sensible es sensato.
+? I ___ the meeting yesterday. (asistí a) | attended | assisted | attended to | Assist es ayudar.
+? I ___ it was too late. (me di cuenta) | realized | made | carried out | Realize es darse cuenta.

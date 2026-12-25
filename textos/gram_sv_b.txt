@@ -1,0 +1,266 @@
+#s24|b1|La pasiva: byggs, blev vald|Cuando no importa quién lo hace
+La forma más corta de decir «se construye» es añadir una *-s* al verbo.
+| Activa | Pasiva |
+| De bygger en bro. | En bro *byggs*. |
+| De byggde en bro. | En bro *byggdes*. |
+| De har byggt en bro. | En bro har *byggts*. |
+| De ska bygga en bro. | En bro ska *byggas*. |
+En el presente se quita la -r antes de poner la -s: *öppnar* pasa a *öppnas*. En los verbos en -er suele caer también la e: *stänger* pasa a *stängs*.
+La otra pasiva usa *bli* y un participio. Se prefiere para un suceso concreto: *Han blev vald*, lo eligieron.
+Quien lo hace va con *av*: *Bron ritades av en svensk*.
+= Dörren öppnas automatiskt. | La puerta se abre sola.
+= Huset byggdes på nittiotalet. | La casa se construyó en los noventa.
+= Hon blev vald till ordförande. | La eligieron presidenta.
+? Bron ___ nästa år. (bygga) | byggs | bygger | byggt | Pasiva en presente: bygg y s.
+? Affären ___ klockan nio. (öppna) | öppnas | öppnars | öppnat | Cae la -r y se añade -s.
+? Huset ___ av en känd arkitekt. (rita) | ritades | ritade | ritats | Pasiva en pasado: ritade y s.
+? Han ___ vald i går. | blev | är | har | Un suceso concreto: bli.
+#s25|b1|El orden en la subordinada|Att jag aldrig har varit där
+En la frase principal, el verbo va segundo y el adverbio detrás. En la subordinada, el sujeto va primero y el adverbio pasa delante del verbo.
+| Principal | Subordinada |
+| Jag har *aldrig* varit där. | …att jag *aldrig* har varit där. |
+| Han kommer *inte*. | …att han *inte* kommer. |
+| De äter *ofta* ute. | …eftersom de *ofta* äter ute. |
+La regla vale para *inte, aldrig, alltid, ofta, redan, bara, kanske*.
+En una pregunta indirecta con sí o no se usa *om*: *Jag undrar om han kommer*.
+Si la palabra interrogativa es el sujeto, se añade *som*: *Jag vet inte vem som ringde*.
+= Jag vet att du alltid har rätt. | Sé que siempre tienes razón.
+= Hon frågar om vi redan har ätit. | Pregunta si ya hemos comido.
+= Jag vet inte vem som ringde. | No sé quién llamó.
+? Han säger att han ___ kaffe. | aldrig dricker | dricker aldrig | aldrig dricka | En la subordinada, aldrig va delante.
+? Jag undrar ___ tåget är sent. | om | att | som | Pregunta indirecta de sí o no: om.
+? Vet du vem ___ bor här? | som | att | är | Vem es el sujeto: se añade som.
+? Vi stannar hemma eftersom det ___ regnar. (siempre) | alltid | alltid att | om alltid | El adverbio va entre el sujeto y el verbo.
+#s26|b1|Som, där, vars, vilket|Unir frases con relativos
+| Sueco | Uso | Ejemplo |
+| som | personas y cosas | *mannen som bor här* |
+| där | lugar | *huset där jag bor* |
+| dit | hacia un lugar | *staden dit vi åker* |
+| vars | cuyo | *en vän vars pappa är läkare* |
+| vilket | toda la frase anterior | *Han kom sent, vilket var synd* |
+*Som* se puede quitar cuando no es el sujeto: *boken (som) jag läser*.
+La preposición se queda al final: *mannen som jag pratar med*, el hombre con quien hablo.
+= Det är bron som jag har ritat. | Es el puente que he dibujado.
+= Vi bor i ett hus där det inte finns hiss. | Vivimos en una casa donde no hay ascensor.
+= Kvinnan som jag jobbar med heter Eva. | La mujer con la que trabajo se llama Eva.
+? Staden ___ jag är född är liten. | där | som | dit | Un lugar sin movimiento: där.
+? Boken ___ ligger på bordet är min. | som | där | vars | Som es el sujeto y no se puede quitar.
+? En kollega ___ fru är från Peru. | vars | som | vilken | Cuya: vars.
+? Hon sa nej, ___ förvånade alla. | vilket | som | där | Se refiere a toda la frase.
+#s27|b1|Yo haría: skulle|Condicional y cortesía
+*Skulle* e infinitivo equivale a «haría».
+- Con una condición: *Om jag vann skulle jag köpa en båt*. Tras *om* va el pasado.
+- Para pedir con educación: *Skulle du kunna hjälpa mig?*
+- Con *vilja*: *Jag skulle vilja ha en kaffe*, querría un café.
+Para lo que ya no tiene remedio: *Om jag hade vetat skulle jag ha kommit*, si lo hubiera sabido habría venido.
+= Skulle du kunna stänga fönstret? | ¿Podrías cerrar la ventana?
+= Jag skulle vilja boka ett bord. | Quisiera reservar una mesa.
+= Om jag hade tid skulle jag resa mer. | Si tuviera tiempo, viajaría más.
+? Om jag ___ rik skulle jag sluta jobba. | var | är | skulle | Tras om va el pasado.
+? Jag skulle ___ ha en biljett, tack. | vilja | vill | ville | Tras skulle, infinitivo.
+? ___ du kunna hjälpa mig? | Skulle | Ska | Är | Pedir con educación: skulle.
+? Om det inte regnade ___ vi gå ut. | skulle | ska | hade | La consecuencia lleva skulle.
+#s28|b1|Había hecho: hade y el supino|El pasado del pasado
+*Hade* y el supino cuentan lo que ya había ocurrido antes de otro momento.
+| Antes | Después |
+| Jag *hade ätit* | när du kom. |
+| Tåget *hade gått* | när vi kom till stationen. |
+En la subordinada, *har* y *hade* pueden desaparecer al escribir: *Han sa att han ätit*.
+*Först* y *sedan* ayudan a ordenar: *Först hade vi ätit, sedan gick vi ut*.
+= När jag kom hade mötet redan börjat. | Cuando llegué, la reunión ya había empezado.
+= Vi hade aldrig sett så mycket snö. | Nunca habíamos visto tanta nieve.
+= Hon berättade att hon hade flyttat. | Contó que se había mudado.
+? Tåget hade redan ___. (gå) | gått | gick | gå | Hade y supino.
+? När vi kom fram ___ de ätit. | hade | har | är | Ocurrió antes de llegar.
+? Han sa att han ___ glömt nyckeln. | hade | har | hadde | Pasado del pasado: hade.
+#s29|b1|Palabras compuestas|Järnvägsstation: cómo se leen y se escriben
+El sueco junta palabras sin espacio. La última manda: decide el género, el plural y el significado principal.
+| Partes | Palabra | Español |
+| en sten, ett hus | ett stenhus | casa de piedra |
+| ett hus, en sten | en hussten | piedra de casa |
+| arbete, plats | en arbetsplats | lugar de trabajo |
+- Entre las partes puede aparecer una *-s*: *arbetsplats*, *säkerhetskontroll*.
+- Una -a final puede caer: *flicka* da *flickskola*. A veces pasa a -o o -u: *gata*, *gatukontor*.
+- Si se escribe separado, cambia el sentido: *en rökfri zon* no es *en rök fri zon*.
+Al leer, la fuerza va en la primera parte y hay un segundo golpe en la última: *BYGGarbetsPLATS*.
+= Järnvägsstationen ligger i centrum. | La estación de tren está en el centro.
+= Vi bor i ett gammalt stenhus. | Vivimos en una casa vieja de piedra.
+= Var är säkerhetskontrollen? | ¿Dónde está el control de seguridad?
+? Ett hus av sten är ett ___. | stenhus | hussten | sten hus | Lo que explica va delante.
+? «Lugar de trabajo» es ___ | arbetsplats | arbeteplats | platsarbete | Arbete pierde la e y toma una s.
+? Det är ___ sommarstuga. | en | ett | – | Stuga lleva en, así que sommarstuga también.
+#s30|b1|Hem o hemma|Ir a un sitio o estar en él
+Muchas palabras de lugar tienen dos formas: una para el movimiento y otra para la posición.
+| Hacia allí | Allí | Español |
+| hem | hemma | a casa, en casa |
+| in | inne | adentro |
+| ut | ute | afuera |
+| upp | uppe | arriba |
+| ner | nere | abajo |
+| bort | borta | fuera, lejos |
+| hit | här | aquí |
+| dit | där | allí |
+| vart | var | adónde, dónde |
+Con *gå, åka, komma, flytta*, la forma corta. Con *vara, bo, sitta, stå*, la larga.
+= Jag går hem nu. | Me voy a casa ahora.
+= Är du hemma i kväll? | ¿Estás en casa esta noche?
+= Kom in! Det är kallt ute. | ¡Entra! Hace frío fuera.
+? Vi åker ___ klockan fem. | hem | hemma | hemmet | Movimiento: hem.
+? Barnen leker ___. | ute | ut | utan | Posición: ute.
+? ___ ska du resa? | Vart | Var | Vem | Movimiento: vart.
+? Mamma är där ___. | uppe | upp | uppåt | Posición: uppe.
+#s31|b2|Participios que son adjetivos|Målad, stängd, skriven
+El participio dice cómo ha quedado algo y concuerda como un adjetivo.
+| Grupo | en | ett | plural |
+| 1 | målad | målat | målade |
+| 2 | stängd | stängt | stängda |
+| 2, tras k, p, s, t | köpt | köpt | köpta |
+| 3 | sydd | sytt | sydda |
+| 4 | skriven | skrivet | skrivna |
+No lo confundas con el supino, que no cambia: *Jag har skrivit brevet*, pero *brevet är skrivet*.
+El participio en *-ande* o *-ende* describe lo que está en marcha: *en växande stad*, una ciudad que crece.
+= Dörren är stängd. | La puerta está cerrada.
+= Brevet är skrivet för hand. | La carta está escrita a mano.
+= Fönstren är nymålade. | Las ventanas están recién pintadas.
+? Affären är ___. (stänga) | stängd | stängt | stänga | En affär: stängd.
+? Brevet är ___. (skriva) | skrivet | skrivit | skriven | Ett brev: skrivet, con e.
+? Husen är ___. (måla) | målade | målat | målad | En plural, -ade.
+? Jag har ___ brevet. | skrivit | skrivet | skriven | Con har, el supino: skrivit.
+#s32|b2|Contar lo que otro dijo|Sa att, frågade om
+Para pasar una frase a estilo indirecto cambia el punto de vista y, si el verbo principal está en pasado, el tiempo.
+| Directo | Indirecto |
+| «Jag kommer.» | Han sa att han *kom*. |
+| «Jag har ätit.» | Han sa att han *hade ätit*. |
+| «Jag ska resa.» | Han sa att han *skulle resa*. |
+| «Kommer du?» | Hon frågade *om* jag kom. |
+| «Var bor du?» | Hon frågade *var* jag bodde. |
+Después de *om* y de la palabra interrogativa, el sujeto va delante del verbo.
+Si lo dicho sigue siendo verdad, se puede dejar el presente: *Hon sa att hon bor i Lund*.
+= Han sa att han inte kunde komma. | Dijo que no podía venir.
+= Hon frågade om jag hade tid. | Preguntó si tenía tiempo.
+= De undrade var stationen låg. | Se preguntaban dónde estaba la estación.
+? Hon sa att hon ___ resa i maj. | skulle | ska att | skulle att | Ska pasa a skulle.
+? Han frågade ___ jag var trött. | om | att | som | Pregunta de sí o no: om.
+? De frågade var jag ___. | bodde | bor jag | bodde jag | El sujeto va delante del verbo.
+? Hon sa att hon redan ___ ätit. | hade | har haft | skulle | Har pasa a hade.
+#s33|b2|Verbos que acaban en -s|Hoppas, trivas, finnas
+Algunos verbos llevan siempre -s y no son pasivos.
+| Verbo | Presente | Pasado | Español |
+| finnas | finns | fanns | haber |
+| hoppas | hoppas | hoppades | esperar |
+| trivas | trivs | trivdes | estar a gusto |
+| lyckas | lyckas | lyckades | lograr |
+| minnas | minns | mindes | recordar |
+| andas | andas | andades | respirar |
+Otros con -s son recíprocos: *vi ses*, nos vemos; *de kramas*, se abrazan; *de träffas*, se reúnen.
+Un tercer grupo indica costumbre: *Hunden bits*, el perro muerde.
+= Jag trivs på jobbet. | Estoy a gusto en el trabajo.
+= Det fanns inga biljetter kvar. | No quedaban entradas.
+= Vi ses på måndag. | Nos vemos el lunes.
+? Det ___ två stolar här i går. | fanns | finns | finnas | Pasado de finnas.
+? Jag ___ att du mår bra. | hoppas | hoppar | hoppades att | Hoppar es saltar.
+? ___ du här i Malmö? | Trivs | Trivas | Triver | Presente de trivas.
+? Vi ___ i morgon! | ses | ser | såg | Recíproco: ses.
+#s34|b2|Ju, väl, nog, visst|Palabritas que cambian el tono
+Se ponen donde iría *inte* y no llevan fuerza al hablar.
+| Palabra | Qué añade | Ejemplo |
+| ju | ya lo sabes | *Det är ju söndag* |
+| väl | supongo, ¿verdad? | *Du kommer väl?* |
+| nog | probablemente | *Han är nog sjuk* |
+| visst | según parece | *De har visst flyttat* |
+| faktiskt | de hecho | *Det är faktiskt gratis* |
+Usarlas bien hace que suenes natural. Ojo con *ju*: si la otra persona no lo sabía, puede sonar a reproche.
+= Det är ju din födelsedag! | ¡Pero si es tu cumpleaños!
+= Du har väl nycklarna? | Tienes las llaves, ¿verdad?
+= Tåget är nog försenat. | El tren irá con retraso, probablemente.
+? Du kommer ___ på festen? (supongo) | väl | ju | visst | Väl busca confirmación.
+? Han är inte här. Han är ___ sjuk. (probablemente) | nog | väl | ju | Nog: es lo más probable.
+? Vi kan inte handla. Det är ___ söndag. (ya lo sabes) | ju | nog | väl | Ju recuerda algo sabido.
+#s35|b2|Verbos y adjetivos con su preposición|Vänta på, bero på, rädd för
+La preposición forma parte de la palabra. Rara vez coincide con el español.
+| Sueco | Español |
+| vänta *på* | esperar a |
+| tänka *på* | pensar en |
+| bero *på* | depender de |
+| tro *på* | creer en |
+| lyssna *på* | escuchar |
+| be *om* | pedir |
+| drömma *om* | soñar con |
+| vara rädd *för* | tener miedo de |
+| vara intresserad *av* | interesarse por |
+| vara bra *på* | ser bueno en |
+| vara gift *med* | estar casado con |
+En la pregunta, la preposición va al final: *Vad tänker du på?*
+= Vad väntar du på? | ¿A qué esperas?
+= Hon är rädd för hundar. | Tiene miedo de los perros.
+= Det beror på vädret. | Depende del tiempo.
+? Vi väntar ___ bussen. | på | för | till | Vänta på.
+? Är du intresserad ___ konst? | av | på | för | Intresserad av.
+? Jag drömmer ___ ett hus vid havet. | om | på | med | Drömma om.
+? Han är bra ___ matematik. | på | i | av | Bra på.
+#s36|c1|Condiciones sin «om»|Hade jag vetat det
+En lengua escrita y formal se puede quitar *om* poniendo el verbo delante.
+| Con om | Sin om |
+| Om det regnar stannar vi hemma. | *Regnar det* stannar vi hemma. |
+| Om jag hade vetat hade jag kommit. | *Hade jag vetat* hade jag kommit. |
+| Om du behöver hjälp, ring. | *Behöver du* hjälp, ring. |
+Fíjate en la segunda: *hade* puede sustituir a *skulle ha* en la consecuencia.
+*Så* puede unir las dos partes: *Regnar det så stannar vi hemma*.
+= Behöver du hjälp är det bara att ringa. | Si necesitas ayuda, solo tienes que llamar.
+= Hade jag vetat det hade jag stannat. | De haberlo sabido, me habría quedado.
+= Kommer du före sju hinner vi äta. | Si vienes antes de las siete, nos da tiempo a comer.
+? ___ det i morgon ställer vi in. | Regnar | Om regnar | Regna | Sin om, el verbo va delante.
+? Hade jag haft tid ___ jag hjälpt dig. | hade | har | ska | Hade sustituye a skulle ha.
+? ___ du något får du gärna ringa. | Undrar | Om undrar | Undra | Si te preguntas algo: undrar du.
+#s37|c1|Formar palabras|O-, miss-, -het, -bar, -lös
+Con unas pocas piezas entiendes cientos de palabras.
+| Pieza | Sentido | Ejemplo |
+| o- | contrario | *vanlig, ovanlig* |
+| miss- | mal | *förstå, missförstå* |
+| åter- | otra vez | *vinna, återvinna* |
+| -het | cualidad | *säker, säkerhet* |
+| -bar | que se puede | *tvätta, tvättbar* |
+| -lös | sin | *arbete, arbetslös* |
+| -sam | inclinado a | *spara, sparsam* |
+| -are | quien lo hace | *läsa, läsare* |
+| -ning | acción o resultado | *mäta, mätning* |
+Los nombres en *-het* y *-ning* llevan siempre *en*. Los de *-ande* y *-ende* que nombran una acción llevan *ett*: *ett leende*.
+= Det är en ovanlig lösning. | Es una solución poco común.
+= Jackan är tvättbar. | La chaqueta se puede lavar.
+= Många blev arbetslösa. | Muchos se quedaron sin trabajo.
+? Lo contrario de «möjlig» es ___ | omöjlig | missmöjlig | möjliglös | El prefijo o- niega.
+? «Sin límites» es ___ | gränslös | ogräns | gränsbar | El sufijo -lös significa sin.
+? «Que se puede comer» es ___ | ätbar | ätlös | ätning | El sufijo -bar: que se puede.
+? ___ säkerhet | en | ett | Los nombres en -het llevan en.
+#s38|c1|Escribir claro|Verbos en lugar de nombres pesados
+El sueco administrativo llena las frases de nombres largos. La norma actual pide *klarspråk*, lenguaje claro.
+| Pesado | Claro |
+| Vi gör en undersökning av frågan. | Vi *undersöker* frågan. |
+| Beslut fattades av nämnden. | Nämnden *beslutade*. |
+| Vid behov av hjälp… | Om du *behöver* hjälp… |
+- Di quién hace qué. Evita la pasiva si sabes quién actúa.
+- Una idea por frase. Lo importante, al principio.
+- Habla al lector de *du*, también en cartas oficiales.
+- Fuera las palabras viejas: *ej* es *inte*, *erhålla* es *få*, *samt* es *och*.
+= Om du behöver hjälp kan du ringa oss. | Si necesitas ayuda, puedes llamarnos.
+= Vi har beslutat att bygga en ny skola. | Hemos decidido construir una escuela nueva.
+= Skriv det viktigaste först. | Escribe primero lo más importante.
+? Más claro que «Vi gör en kontroll»: Vi ___. | kontrollerar | gör kontroller | har kontroll | Un verbo en lugar de verbo y nombre.
+? Más moderno que «ej»: ___ | inte | icke | utan | Ej se queda para carteles.
+? Más sencillo que «erhålla»: ___ | få | ta | ge | Erhålla es recibir.
+#s39|c1|De o dem|Una duda que también tienen los suecos
+Las dos palabras se leen «dom», por eso se confunden al escribir.
+| Escribe | Cuándo | Prueba |
+| de | sujeto | si cabe *vi* |
+| dem | objeto | si cabe *oss* |
+| de | delante de adjetivo y nombre | *de stora husen* |
+Cambia la palabra por *vi* u *oss*. Si suena bien con *vi*, escribe *de*. Si suena bien con *oss*, *dem*.
+Delante de *som* se acepta *de* casi siempre: *de som bor här*.
+En textos informales verás *dom* para las dos.
+= De bor bredvid oss. | Viven al lado de nosotros.
+= Jag träffade dem i går. | Los vi ayer.
+= De som vill kan stanna. | Los que quieran pueden quedarse.
+? ___ kommer i morgon. | De | Dem | Vi kommer i morgon suena bien: de.
+? Jag ringer ___ senare. | dem | de | Jag ringer oss suena bien: dem.
+? Vi har bjudit ___ på middag. | dem | de | Es el objeto: dem.
+? ___ nya fönstren är dyra. | De | Dem | Delante de adjetivo: de.

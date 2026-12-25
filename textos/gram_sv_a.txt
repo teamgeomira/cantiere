@@ -1,0 +1,402 @@
+#s01|a1|Las vocales: å, ä, ö, y, u|Tres letras nuevas y dos que engañan|son
+El sueco tiene nueve vocales. Estas seis no suenan como en español.
+| Letra | Se dice | Ejemplo |
+| å | o cerrada | *båt*, barco |
+| ä | e abierta | *väg*, camino |
+| ö | e con los labios redondos | *öl*, cerveza |
+| y | i con los labios redondos | *ny*, nuevo |
+| u | entre u e i, labios juntos | *hus*, casa |
+| o | larga: como nuestra u | *bok*, libro |
+Truco para la y: di «i» y, sin mover la lengua, pon labios de beso. Para la ö, lo mismo con la «e».
+Å, ä y ö van al final del alfabeto. Cambiarlas cambia la palabra: *mal* es polilla y *mål* es meta.
+= Båten är blå. | El barco es azul.
+= Huset är nytt. | La casa es nueva.
+= Boken är stor. | El libro es grande.
+= Ölen är dyr här. | La cerveza es cara aquí.
+? Se lee «buuk»: ___ | bok | bak | båk | La o larga suena como nuestra u.
+? Se lee «boot»: ___ | båt | bot | bat | La å es una o cerrada.
+? «Ahora» se escribe ___ | nu | ny | no | La u sueca se dice entre u e i.
+? «Nuevo» se escribe ___ | ny | ni | nu | La y es una i con los labios redondos.
+#s02|a1|Sk, k y g: cuándo cambian|Delante de e, i, y, ä, ö suenan distinto|son
+Las letras k, g y sk tienen dos sonidos. Depende de la vocal que sigue.
+| Letra | Con a, o, u, å | Con e, i, y, ä, ö |
+| k | k: *kaffe* | «sh» suave: *kök*, cocina |
+| g | g: *gata* | y: *göra*, hacer |
+| sk | sk: *skola* | casi nuestra j: *sked*, cuchara |
+También suenan casi como nuestra j: *sj*, *stj*, *skj* y el final *-tion*. Se sopla desde atrás, con los labios redondos.
+Suenan como una «sh» suave: *tj* y *kj*.
+Delante de j no se leen d, g, h ni l: *djup*, *gjort*, *hjälp* y *ljus* empiezan todas con «y».
+Excepciones frecuentes: *kö*, cola, y *kille*, chico, se dicen con k.
+= Jag köper en kjol. | Compro una falda.
+= Sju sjuka barn. | Siete niños enfermos.
+= Skeden ligger i köket. | La cuchara está en la cocina.
+= Kan du hjälpa mig? | ¿Puedes ayudarme?
+? La k suena «sh» en ___ | kök | kaffe | klocka | Delante de ö, la k cambia.
+? Empieza con el sonido «y»: ___ | ljus | lampa | lång | La l no se lee delante de j.
+? La sk suena normal, sk, en ___ | skola | sked | skina | Delante de o, sk no cambia.
+? Empieza con el sonido «y»: ___ | göra | gata | gul | Delante de ö, la g suena como y.
+? La k suena k aunque siga una ö: ___ | kö | kött | köpa | «Kö», cola, es una excepción.
+#s03|a1|Vocal larga o corta|La diferencia entre tak y tack|son
+En sueco la duración cambia el significado. La regla se ve en la escritura.
+- Una consonante después: vocal larga. *Tak*, techo, se lee «taak».
+- Dos consonantes después: vocal corta. *Tack*, gracias, se lee «takk».
+- Tras la vocal corta, la consonante se alarga: en *glass* la s dura.
+La k doble se escribe *ck*. Algunas palabras cortas en m o n llevan vocal corta aunque no se vea: *hem*, *rum*, *man*, *vän*.
+= Taket är vitt. | El techo es blanco.
+= Tack för glassen. | Gracias por el helado.
+= Väggen är ful. | La pared es fea.
+= Flaskan är full. | La botella está llena.
+? «Gracias» se escribe ___ | tack | tak | täck | Vocal corta, ck.
+? Tiene la vocal larga: ___ | glas | glass | hatt | Lleva una sola consonante después.
+? «Pared» se escribe ___ | vägg | väg | väck | Vocal corta, g doble.
+? Tiene la vocal corta: ___ | full | ful | bok | Lleva dos consonantes después.
+#s04|a1|En o ett|Dos géneros que se aprenden con la palabra
+Los nombres suecos son de dos tipos: *en* y *ett*. Los dos significan «un» o «una». No tienen que ver con masculino y femenino.
+- Tres de cada cuatro llevan *en*.
+- Las personas y casi todos los animales llevan *en*: *en man*, *en kvinna*, *en hund*. La excepción es *ett barn*.
+- Si acaba en *-a*, *-ing*, *-het* o *-tion*, casi siempre *en*: *en gata*, *en tidning*, *en lägenhet*, *en station*.
+- Las palabras compuestas toman el género de la última parte: *ett rum*, *ett sovrum*.
+Aprende cada palabra con su artículo. De él dependen el final del nombre, el adjetivo y el posesivo.
+= Jag har en bil och ett hus. | Tengo un carro y una casa.
+= Det är en trevlig man. | Es un hombre simpático.
+= Ett barn leker i parken. | Un niño juega en el parque.
+? Jag bor i ___ lägenhet. | en | ett | Las palabras en -het llevan en.
+? Det är ___ barn. | ett | en | «Barn» es la excepción entre las personas.
+? Vi har ___ badrum. | ett | en | «Rum» lleva ett, así que «badrum» también.
+? Hon läser ___ tidning. | en | ett | Las palabras en -ing llevan en.
+? Det finns ___ station här. | en | ett | Las palabras en -tion llevan en.
+#s05|a1|«El» va pegado al final|Bil, bilen; hus, huset
+En sueco no hay una palabra delante para «el» o «la». Se pega al final del nombre.
+| Un, una | El, la |
+| en bil | *bilen* |
+| en gata | *gatan* |
+| ett hus | *huset* |
+| ett äpple | *äpplet* |
+Si la palabra acaba en vocal, solo se añade *-n* o *-t*.
+Las palabras en *-el*, *-er* y *-or* suelen llevar solo *-n*: *nyckeln*, *systern*, *datorn*.
+= Bilen står på gatan. | El carro está en la calle.
+= Huset är gammalt. | La casa es vieja.
+= Var är nyckeln? | ¿Dónde está la llave?
+? Var ligger ___? (hotell) | hotellet | hotellen | hotelln | Ett hotell, hotellet.
+? ___ är kall. (soppa) | Soppan | Soppaen | Soppat | Acaba en vocal: solo -n.
+? Jag stänger ___. (dörr) | dörren | dörret | dörrn | En dörr, dörren.
+? ___ ligger på bordet. (äpple) | Äpplet | Äppleten | Äppleet | Acaba en e: solo -t.
+? ___ fungerar inte. (dator) | Datorn | Dator | Datoret | Las palabras en -or añaden -n.
+#s06|a1|Los plurales|Cinco terminaciones y cómo acertar
+El plural depende de la palabra. Hay cinco grupos.
+| Grupo | Singular | Plural |
+| -or | en gata | *gator* |
+| -ar | en bil | *bilar* |
+| -er | en station | *stationer* |
+| -n | ett äpple | *äpplen* |
+| sin cambio | ett hus | *hus* |
+- Con *en* y final en *-a*: *-or*. Casi nunca falla.
+- Con *ett* y final en consonante: no cambia.
+- Con *ett* y final en vocal: *-n*.
+- Con el acento en la última sílaba: *-er*.
+- Las palabras en *-are* no cambian: *en lärare*, *två lärare*.
+Algunas cambian la vocal: *man, män*; *bok, böcker*; *hand, händer*; *stad, städer*.
+Para «los» y «las» se añade otra terminación: *gatorna*, *bilarna*, *stationerna*, *äpplena*, *husen*.
+= Jag har två flickor och tre pojkar. | Tengo dos niñas y tres niños.
+= Hur många böcker har du? | ¿Cuántos libros tienes?
+= Husen är dyra här. | Las casas son caras aquí.
+? Två ___ (gata) | gator | gatar | gater | Con en y final en -a: -or.
+? Tre ___ (hus) | hus | huser | husar | Con ett y consonante no cambia.
+? Fyra ___ (station) | stationer | stationar | station | Acento al final: -er.
+? Många ___ (äpple) | äpplen | äppler | äpplor | Con ett y vocal: -n.
+? Två ___ (lärare) | lärare | lärarer | läraror | Las palabras en -are no cambian.
+#s07|a1|Yo y me: jag, mig|Los pronombres
+| Sujeto | Objeto | Español |
+| jag | mig | yo, me |
+| du | dig | tú, te |
+| han | honom | él, lo |
+| hon | henne | ella, la |
+| vi | oss | nosotros, nos |
+| ni | er | ustedes (vosotros) |
+| de | dem | ellos, los |
+*Mig* y *dig* se leen «mey» y «dey». *De* y *dem* se leen los dos «dom».
+A todo el mundo se le habla de *du*, también al jefe y al médico. No se usa «usted».
+Para una cosa se dice *den* si lleva en, y *det* si lleva ett.
+El sujeto no se puede quitar: *Jag bor här*, nunca «bor här».
+= Jag känner henne. | La conozco.
+= De bor här. Jag känner dem. | Viven aquí. Los conozco.
+= Kan du hjälpa oss? | ¿Puedes ayudarnos?
+? Jag ser ___. (a él) | honom | han | hans | Como objeto, han pasa a honom.
+? ___ heter Anna. | Hon | Henne | Hennes | Como sujeto, hon.
+? Kan du hjälpa ___? (a nosotros) | oss | vi | er | El objeto de vi es oss.
+? Var är bilen? ___ är hemma. | Den | Det | De | En bil: den.
+#s08|a1|El verbo en presente|Una sola forma para todas las personas
+Buena noticia: el verbo no cambia con la persona. *Jag bor, du bor, vi bor, de bor.*
+| Infinitivo | Presente |
+| att prata | *pratar* |
+| att läsa | *läser* |
+| att bo | *bor* |
+| att vara | *är* |
+- La mayoría acaba en *-ar*.
+- Un segundo grupo acaba en *-er*.
+- Los cortos añaden solo *-r*.
+El presente sirve también para lo que estás haciendo ahora: *Jag läser* es «leo» y «estoy leyendo».
+= Vi pratar svenska. | Hablamos sueco.
+= Hon läser en bok. | Está leyendo un libro.
+= De bor i Lund. | Viven en Lund.
+? Hon ___ på ett kontor. (arbeta) | arbetar | arbeta | arbeter | Los verbos como prata hacen -ar.
+? Vi ___ i Malmö. (bo) | bor | bo | boer | Los verbos cortos añaden -r.
+? De ___ kaffe. (dricka) | dricker | drickar | dricka | Dricka es del grupo en -er.
+? Jag ___ trött. (vara) | är | varar | vara | Vara es irregular: är.
+#s09|a1|El verbo siempre va segundo|La regla de oro del sueco
+En una frase normal, el verbo ocupa el segundo lugar. Siempre.
+| 1 | 2: verbo | 3 |
+| Jag | *jobbar* | i dag. |
+| I dag | *jobbar* | jag. |
+Si empiezas por el tiempo o el lugar, el sujeto pasa detrás del verbo. En español dices «hoy yo trabajo». En sueco, *i dag jobbar jag*.
+Segundo no quiere decir la segunda palabra, sino la segunda pieza. En *På fredag kväll åker vi hem*, la primera pieza son tres palabras.
+= I morgon kommer Erik. | Mañana viene Erik.
+= Nu förstår jag. | Ahora entiendo.
+= På lördag ska vi träna. | El sábado vamos a entrenar.
+? I dag ___ hemma. | är jag | jag är | jag vara | El verbo va segundo y el sujeto detrás.
+? Sedan ___ kaffe. | dricker vi | vi dricker | vi dricka | Sedan ocupa el primer lugar.
+? På måndag ___ jobbet. | börjar jag | jag börjar | börja jag | Primero el tiempo, luego el verbo.
+? Här ___. | bor min bror | min bror bor | min bor bror | Primero el lugar, luego el verbo.
+#s10|a1|Hacer preguntas|El verbo delante o una palabra para preguntar
+Para una pregunta de sí o no, pon el verbo delante: *Du bor här* pasa a *Bor du här?*
+Con palabra interrogativa, el verbo va justo después.
+| Sueco | Español |
+| vad | qué |
+| vem | quién |
+| var | dónde |
+| vart | adónde |
+| när | cuándo |
+| varför | por qué |
+| hur | cómo |
+| hur mycket | cuánto |
+| hur många | cuántos |
+Para decir que sí a una pregunta negativa se usa *jo*: *Kommer du inte? Jo!*
+= Pratar du spanska? | ¿Hablas español?
+= Var bor du? | ¿Dónde vives?
+= Hur många barn har ni? | ¿Cuántos hijos tienen?
+? ___ kaffe? | Vill du ha | Du vill ha | Vill ha du | El verbo va primero.
+? ___ bor du? I Lund. | Var | Vad | Vem | Var pregunta por el lugar.
+? ___ kostar det? | Vad | Var | Vem | «Vad kostar det?» es la forma normal de preguntar el precio.
+? Förstår du inte? ___, jag förstår. | Jo | Ja | Nej | Jo contradice una pregunta negativa.
+#s11|a1|Decir que no: inte|Dónde se pone el «no»
+*Inte* va después del verbo: *Jag förstår inte*.
+Con dos verbos va detrás del primero: *Jag kan inte komma*.
+En una pregunta va detrás del sujeto: *Kommer du inte?*
+- *Ingen, inget, inga* es «ningún, ninguna, ningunos»: *Jag har ingen bil*.
+- *Aldrig* es «nunca» y va en el mismo sitio que inte: *Jag röker aldrig*.
+- *Ingenting* es «nada».
+= Jag vet inte. | No lo sé.
+= Vi kan inte parkera här. | No podemos estacionar aquí.
+= Hon har ingen tid. | No tiene tiempo.
+? Jag ___. | förstår inte | inte förstår | förstå inte | Inte va detrás del verbo.
+? Han ___ simma. | kan inte | inte kan | kan ingen | Con dos verbos, detrás del primero.
+? Vi har ___ hus. | inget | ingen | inte | Ett hus: inget.
+? Hon ___ kött. | äter aldrig | aldrig äter | äta aldrig | Aldrig va donde iría inte.
+#s12|a1|El adjetivo cambia|Stor, stort, stora
+| Con | Forma | Ejemplo |
+| en | stor | en *stor* bil |
+| ett | stort | ett *stort* hus |
+| plural | stora | två *stora* hus |
+También cambia después de *är*: *Huset är stort*, *bilarna är stora*.
+- Con vocal al final se dobla la t: *ny, nytt*; *blå, blått*.
+- *Bra* no cambia nunca.
+- *Liten* es especial: *en liten bil, ett litet hus, två små hus*.
+= Ett rött äpple och en röd tomat. | Una manzana roja y un tomate rojo.
+= Husen är gamla. | Las casas son viejas.
+= Vi har två små barn. | Tenemos dos niños pequeños.
+? Ett ___ kök. (stor) | stort | stor | stora | Con ett se añade -t.
+? Bilarna är ___. (ny) | nya | ny | nytt | En plural se añade -a.
+? En ___ jacka. (svart) | svart | svarta | svartt | Con en no cambia.
+? Två ___ hundar. (liten) | små | liten | litet | El plural de liten es små.
+? Huset är ___. (grön) | grönt | grön | gröna | Ett hus: grönt.
+#s13|a1|Mi, tu, su|Min, mitt, mina y la s de Annas bil
+| Español | en | ett | plural |
+| mi | min | mitt | mina |
+| tu | din | ditt | dina |
+| nuestro | vår | vårt | våra |
+| de ustedes (vuestro) | er | ert | era |
+*Hans*, de él, *hennes*, de ella, y *deras*, de ellos, no cambian.
+Con nombres se añade una *-s*, sin apóstrofo: *Annas bil* es el carro de Anna.
+Después de un posesivo el nombre va sin artículo: *min bil*, nunca «min bilen».
+= Det är mitt kontor. | Es mi oficina.
+= Våra barn går i skolan. | Nuestros hijos van al colegio.
+= Eriks fru heter Sara. | La mujer de Erik se llama Sara.
+? Det är ___ hus. (mi) | mitt | min | mina | Ett hus: mitt.
+? ___ föräldrar bor i Chile. (mis) | Mina | Min | Mitt | En plural, mina.
+? Det är ___ bil. (de Anna) | Annas | Annan | Anna | Se añade -s, sin apóstrofo.
+? Var är din ___? | väska | väskan | väskorna | Tras el posesivo, sin artículo.
+#s14|a2|El pasado|Cuatro grupos de verbos
+| Grupo | Presente | Pasado |
+| 1 | pratar | *pratade* |
+| 2 | ringer | *ringde* |
+| 2, tras k, p, s, t | köper | *köpte* |
+| 3 | bor | *bodde* |
+| 4 | dricker | *drack* |
+- Los verbos en *-ar* son los más numerosos y todos hacen *-ade*.
+- El grupo 2 usa *-te* detrás de k, p, s, t. En los demás, *-de*.
+- El grupo 4 cambia la vocal: *skriva, skrev*; *ta, tog*; *gå, gick*. Hay que memorizarlos.
+Al hablar, *pratade* se oye muchas veces como «prata».
+= Jag jobbade i går. | Trabajé ayer.
+= Vi köpte en lägenhet. | Compramos un apartamento.
+= Hon skrev ett mejl. | Escribió un correo.
+? I går ___ vi hem. (åka) | åkte | åkade | åker | Tras k, el grupo 2 hace -te.
+? Hon ___ i telefon. (prata) | pratade | pratte | pratde | Los verbos en -ar hacen -ade.
+? Jag ___ mycket kaffe i morse. (dricka) | drack | drickte | drickade | Grupo 4: cambia la vocal.
+? De ___ i Spanien i två år. (bo) | bodde | bode | boade | Los verbos cortos hacen -dde.
+? Han ___ mig i lördags. (ringa) | ringde | ringade | ringte | Tras ng, -de.
+#s15|a2|He hecho: har y el supino|Har pratat, har köpt, har skrivit
+Se forma con *har* y una forma especial, el supino. No cambia nunca.
+| Infinitivo | Pasado | Supino |
+| prata | pratade | har *pratat* |
+| köpa | köpte | har *köpt* |
+| bo | bodde | har *bott* |
+| skriva | skrev | har *skrivit* |
+El supino acaba siempre en *-t*. En el grupo 4, casi siempre en *-it*.
+- Con un momento concreto se usa el pasado: *Jag åt klockan tolv*.
+- Sin decir cuándo, o si dura hasta ahora, se usa *har*: *Jag har bott här i tre år*.
+Para «había hecho» cambia *har* por *hade*: *Jag hade redan ätit*.
+= Har du ätit? | ¿Has comido?
+= Vi har bott här i tre år. | Vivimos aquí desde hace tres años.
+= Jag har aldrig varit i Norge. | Nunca he estado en Noruega.
+? Har du ___ brevet? (skriva) | skrivit | skrev | skriva | Después de har, el supino.
+? Jag ___ honom i går. | träffade | har träffat | träffar | Con «ayer» se usa el pasado.
+? Vi har ___ här länge. (bo) | bott | bodde | bo | El supino de bo es bott.
+? Hon har redan ___. (äta) | ätit | åt | äter | El supino de äta es ätit.
+#s16|a2|Hablar del futuro|Ska, kommer att o simplemente presente
+- *Ska* e infinitivo: planes y decisiones. *Vi ska flytta i maj.*
+- *Kommer att* e infinitivo: lo que va a pasar sin que tú lo decidas. *Det kommer att regna.*
+- Presente con una palabra de tiempo: lo más normal. *Jag åker i morgon.*
+- *Tänker* e infinitivo: lo que piensas hacer. *Jag tänker sluta röka.*
+= Vad ska du göra i kväll? | ¿Qué vas a hacer esta noche?
+= Det kommer att bli kallt. | Va a hacer frío.
+= Tåget går om tio minuter. | El tren sale dentro de diez minutos.
+? Jag ___ träna i kväll. (plan) | ska | kommer | blir | Para un plan, ska.
+? Det ___ snöa i natt. | kommer att | ska att | blir att | Nadie lo decide: kommer att.
+? Vi ___ i morgon. | åker | åka | åkt | El presente basta si dices cuándo.
+? Vad ___ du göra i helgen? | ska | kommer | gör | Preguntas por un plan.
+#s17|a2|Poder, querer, deber|Kan, vill, måste, får, bör
+Estos verbos van seguidos de otro en infinitivo, sin *att*.
+| Verbo | Significado |
+| kan | puedo, sé hacerlo |
+| vill | quiero |
+| måste | tengo que |
+| får | puedo, me dejan |
+| får inte | está prohibido |
+| behöver inte | no hace falta |
+| bör | debería |
+Para cosas se dice *vill ha*: *Jag vill ha kaffe*.
+Prohibir es *får inte*, no «måste inte».
+= Kan du simma? | ¿Sabes nadar?
+= Man får inte röka här. | No se puede fumar aquí.
+= Du behöver inte komma. | No hace falta que vengas.
+? Jag vill ___ ett glas vatten. | ha | att ha | har | Para querer una cosa: vill ha.
+? Du ___ parkera här. Det är förbjudet. | får inte | måste | behöver inte | Prohibir es får inte.
+? Vi måste ___ nu. | gå | att gå | går | Infinitivo sin att.
+? Det är söndag. Du ___ jobba. (no hace falta) | behöver inte | får inte | vill inte | No hace falta: behöver inte.
+#s18|a2|Frases con att, om, när|En la subordinada, «inte» cambia de sitio
+En una frase principal: *Jag kommer inte*. En una subordinada, *inte* va delante del verbo: *Han säger att han inte kommer*.
+| Sueco | Español |
+| att | que |
+| om | si |
+| när | cuando |
+| eftersom | porque, ya que |
+| innan | antes de que |
+| som | que, el que |
+*Som* une dos frases: *mannen som bor här* es el hombre que vive aquí.
+Si la subordinada va primero, detrás viene el verbo: *När jag kommer hem äter jag*.
+= Han säger att han inte kan komma. | Dice que no puede venir.
+= Om det regnar stannar vi hemma. | Si llueve, nos quedamos en casa.
+= Kvinnan som ringde heter Eva. | La mujer que llamó se llama Eva.
+? Hon säger att hon ___. | inte förstår | förstår inte | inte förstå | En la subordinada, inte va delante.
+? Om du vill ___ nu. | kan vi gå | vi kan gå | gå vi kan | Tras la subordinada viene el verbo.
+? Huset ___ ligger vid sjön är dyrt. | som | att | vem | Som une el nombre con su explicación.
+? Hon är glad ___ hon fick jobbet. | eftersom | innan | som | Eftersom da la razón.
+#s19|a2|Comparar|Större än, störst
+| Normal | Más | El más |
+| billig | billigare | billigast |
+| stor | större | störst |
+| liten | mindre | minst |
+| bra | bättre | bäst |
+| dålig | sämre | sämst |
+| gammal | äldre | äldst |
+| lång | längre | längst |
+«Que» se dice *än*: *större än min*.
+«Tan… como» es *lika… som*: *lika dyr som min*.
+Los adjetivos en *-isk* usan *mer* y *mest*: *mer praktisk*.
+= Tåget är snabbare än bussen. | El tren es más rápido que el autobús.
+= Det här är den bästa boken. | Este es el mejor libro.
+= Hon är lika lång som jag. | Es tan alta como yo.
+? Min bil är ___ än din. (dyr) | dyrare | dyrast | dyr | Para «más», -are.
+? Det är den ___ sjön i Sverige. (stor) | största | större | stor | Tras den, störst lleva -a.
+? Erik är lika gammal ___ Sara. | som | än | att | Lika… som.
+? Det här kaffet är ___ än det där. (bra) | bättre | bäst | bra | Bra, bättre, bäst.
+#s20|a2|Preposiciones de tiempo|I, på, om, för… sedan
+| Sueco | Se usa para | Ejemplo |
+| i | cuánto dura | *i tre dagar* |
+| om | dentro de | *om en timme* |
+| för… sedan | hace | *för två år sedan* |
+| på | días | *på måndag* |
+| sedan | desde | *sedan i går* |
+| från… till | de… a | *från åtta till fem* |
+- Hoy, esta noche, este año: *i dag*, *i kväll*, *i år*.
+- El lunes pasado es *i måndags*. El próximo, *på måndag*.
+- Dos veces por semana: *två gånger i veckan*.
+= Jag kommer om fem minuter. | Llego en cinco minutos.
+= Vi flyttade hit för två år sedan. | Nos mudamos aquí hace dos años.
+= Hon har jobbat här i tio år. | Lleva diez años trabajando aquí.
+? Mötet börjar ___ tio minuter. (dentro de) | om | i | på | Om mira hacia delante.
+? Jag har bott här ___ tre år. | i | om | på | I mide cuánto dura.
+? Vi träffades ___ ett år sedan. | för | om | på | Hace: för… sedan.
+? Jag jobbar inte ___ söndag. | på | om | för | Los días llevan på.
+#s21|a2|Verbos con partícula|Una palabrita que cambia el verbo
+Muchos verbos llevan detrás una palabra corta que cambia el significado. La fuerza de la voz cae en ella.
+| Sueco | Español |
+| sätta på | encender, poner |
+| stänga av | apagar |
+| tycka om | gustar |
+| hälsa på | visitar |
+| gå upp | levantarse |
+| hålla med | estar de acuerdo |
+| ta med | traer, llevar |
+*Inte* va entre el verbo y la partícula: *Jag tycker inte om fisk*.
+Sin fuerza en la partícula, cambia el sentido: *hälsa på* con fuerza en «hälsa» es saludar.
+= Stäng av maskinen! | ¡Apaga la máquina!
+= Jag tycker om kaffe. | Me gusta el café.
+= Ta med dig hjälmen. | Llévate el casco.
+? Kan du ___ lampan? (encender) | sätta på | stänga av | ta med | Encender es sätta på.
+? Jag ___ fisk. (no me gusta) | tycker inte om | inte tycker om | tycker om inte | Inte va delante de la partícula.
+? ___ ljudet, tack! (apaga) | Stäng av | Sätt på | Gå upp | Apagar es stänga av.
+? Du har rätt. Jag ___. (estoy de acuerdo) | håller med | tar med | tycker om | Estar de acuerdo es hålla med.
+#s22|a2|El carro grande: den stora bilen|Con adjetivo, el artículo va dos veces
+Con un adjetivo en medio, «el» aparece delante y detrás.
+| Sueco | Español |
+| bilen | el carro |
+| *den* stora bil*en* | el carro grande |
+| huset | la casa |
+| *det* stora hus*et* | la casa grande |
+| husen | las casas |
+| *de* stora hus*en* | las casas grandes |
+Aquí el adjetivo acaba siempre en *-a*, también con ett.
+Este y estos: *den här bilen*, *det här huset*, *de här husen*. Ese o aquel: *den där*, *det där*, *de där*.
+= Den röda bilen är min. | El carro rojo es mío.
+= Jag tar det här rummet. | Me quedo con esta habitación.
+= De nya grannarna är trevliga. | Los vecinos nuevos son simpáticos.
+? ___ stora huset är dyrt. | Det | Den | Ett | Ett hus: det.
+? Den ___ bilen är min. (röd) | röda | röd | rött | Tras den, el adjetivo lleva -a.
+? Jag köper de här ___. (sko) | skorna | skor | skon | De här va con la forma definida.
+? Den lilla ___ sover. (katt) | katten | katt | katter | El artículo se repite al final.
+#s23|a2|Su mujer: sin o hans|Cuándo «su» vuelve al sujeto
+En español «su» es ambiguo. En sueco hay que elegir.
+- *Sin, sitt, sina*: el dueño es el sujeto de la frase.
+- *Hans, hennes, deras*: el dueño es otra persona.
+| Sueco | Español |
+| Erik älskar *sin* fru. | Erik quiere a su propia mujer. |
+| Erik älskar *hans* fru. | Erik quiere a la mujer de otro. |
+*Sin* nunca forma parte del sujeto: *Hans fru heter Sara*.
+= Hon ringer sin mamma. | Llama a su madre.
+= Han säljer sitt hus. | Vende su casa.
+= De hämtar sina barn. | Recogen a sus hijos.
+? Erik tvättar ___ bil. (la suya) | sin | hans | sitt | El dueño es Erik, el sujeto.
+? Anna säljer ___ hus. (la suya) | sitt | sin | hennes | Ett hus: sitt.
+? ___ bror bor i Lund. (de ella) | Hennes | Sin | Sina | En el sujeto nunca va sin.
+? De älskar ___ barn. (los suyos) | sina | deras | sitt | En plural, sina.

@@ -1,0 +1,359 @@
+#e01|a1|Las vocales que no existen en español|Ship o sheep, cat o cut|son
+El inglés tiene unas doce vocales. Estas parejas causan casi todos los malentendidos.
+| Sonido | Cómo se hace | Ejemplo |
+| i corta | relajada, entre i y e | *ship*, barco |
+| i larga | tensa, sonriendo | *sheep*, oveja |
+| a abierta | boca muy abierta, entre a y e | *cat*, gato |
+| a corta | boca casi cerrada, relajada | *cut*, cortar |
+| u corta | relajada | *full*, lleno |
+| u larga | tensa, labios redondos | *food*, comida |
+- *Ee* y *ea* suelen ser i larga: *see*, *eat*.
+- Una e muda al final cambia la vocal: *bit*, *bite*; *plan*, *plane*.
+= The ship is full. | El barco está lleno.
+= Sheep eat grass. | Las ovejas comen hierba.
+= The cat is under the car. | El gato está debajo del carro.
+? «Oveja» se escribe ___ | sheep | ship | shape | La doble e alarga la i.
+? Se lee «bait», morder: ___ | bite | bit | beat | La e muda cambia la vocal.
+? Lleva la i larga: ___ | leave | live | fill | Ea suele ser i larga.
+? Lleva la a corta y central: ___ | cut | cat | cap | La u corta se dice así.
+#e02|a1|Th, v, h, sh y j|Consonantes que hay que entrenar|son
+| Sonido | Cómo se hace | Ejemplo |
+| th sin voz | lengua entre los dientes, como la z de España | *think* |
+| th con voz | como la d de «cada» | *this* |
+| v | dientes sobre el labio, con voz | *very* |
+| h | aire suave, más suave que nuestra j | *house* |
+| sh | soplo continuo | *shop* |
+| j | como «dch» | *job* |
+| z | un zumbido | *easy* |
+No pongas una e delante de la s: *Spain* no es «espein». Alarga la s: «ssspein».
+Pronuncia la última consonante: *work*, *worked* y *works* son tres palabras distintas.
+No se leen la k de *know*, la w de *write*, la l de *walk* ni la b de *climb*.
+= This is my brother. | Este es mi hermano.
+= She speaks Spanish very well. | Habla español muy bien.
+= I think the shop is closed. | Creo que la tienda está cerrada.
+? No se lee la primera letra: ___ | know | king | kind | La k no suena delante de n.
+? Empieza con la lengua entre los dientes: ___ | three | tree | free | Es el sonido th.
+? Lleva los dientes sobre el labio: ___ | very | berry | merry | La v no es una b.
+? No se lee la l: ___ | walk | milk | help | Walk y talk no llevan l al hablar.
+#e03|a1|El acento y la vocal débil|Por qué cuesta entender «comfortable»|son
+En inglés solo suena fuerte una sílaba. Las demás se debilitan hasta casi desaparecer.
+La vocal más frecuente es una «a» apagada y muy corta. Está en *about*, *teacher* y *problem*.
+- *Comfortable* se dice «KAMF-ta-bl», tres sílabas.
+- *Chocolate* es «CHAK-lat» y *vegetable*, «VECH-ta-bl».
+- El acento puede distinguir nombre y verbo: *a REcord*, un disco; *to reCORD*, grabar.
+- *-teen* lleva la fuerza al final y *-ty* al principio: *thirTEEN*, *THIRty*.
+Las palabras pequeñas también se debilitan: *a cup of tea* suena «a CAP a TII».
+= A cup of tea, please. | Una taza de té, por favor.
+= This chair is very comfortable. | Esta silla es muy cómoda.
+= I said thirteen, not thirty. | He dicho trece, no treinta.
+? Al hablar, «vegetable» tiene ___ sílabas. | tres | cuatro | cinco | VECH-ta-bl.
+? En «teacher», la última vocal es ___. | débil | larga | muda | Es la a apagada.
+? En «thirteen», la fuerza va ___. | al final | al principio | en las dos | Así no se confunde con thirty.
+#e04|a1|To be|Soy, estoy y tengo años
+| Completo | Corto | Español |
+| I am | I'm | soy, estoy |
+| you are | you're | eres, estás |
+| he is, she is, it is | he's, she's, it's | es, está |
+| we are | we're | somos, estamos |
+| they are | they're | son, están |
+Un solo verbo para «ser» y «estar». Y también para cosas que en español son «tener»: *I'm thirty*, *I'm hungry*, *I'm cold*.
+- Negar: *I'm not*, *you aren't*, *he isn't*.
+- Preguntar: se cambia el orden. *Are you tired?*
+El sujeto es obligatorio: *It's late*, nunca «is late».
+= I'm an engineer. | Soy ingeniero.
+= She's thirty years old. | Tiene treinta años.
+= Are you hungry? | ¿Tienes hambre?
+? I ___ hungry. | am | have | be | El hambre va con be.
+? ___ raining. | It's | Is | It | El sujeto it es obligatorio.
+? ___ they at home? | Are | Is | Do | Con they, are.
+? She ___ from Spain. | isn't | don't | aren't | Con she, isn't.
+#e05|a1|A, an, the o nada|Los artículos
+- *A* delante de sonido de consonante: *a car*. *An* delante de sonido de vocal: *an egg*, *an hour*.
+- *The* es «el, la, los, las». No cambia nunca.
+- Las profesiones llevan *a*: *I'm an engineer*, no «I'm engineer».
+- Al hablar en general, sin artículo: *I like coffee* es «me gusta el café».
+- Tampoco lo llevan *at home*, *at work*, *by car*, *on Monday*.
+= I'm a teacher. | Soy profesora.
+= I like coffee. | Me gusta el café.
+= The coffee is cold. | El café está frío.
+? She's ___ engineer. | an | a | the | Las profesiones llevan a o an.
+? ___ is important. | Health | The health | A health | En general, sin artículo.
+? Wait ___ hour. | an | a | the | La h de hour no se lee.
+? ___ keys are on the table. | The | A | An | Las llaves concretas: the.
+#e06|a1|Plurales y cosas que no se cuentan|Two boxes, some water
+- Se añade *-s*: *cars*. Tras s, x, ch y sh, *-es*: *boxes*, *watches*.
+- Consonante e y griega: *-ies*. *City, cities*.
+- Irregulares: *man, men*; *woman, women*; *child, children*; *foot, feet*; *tooth, teeth*; *person, people*.
+No se cuentan ni tienen plural: *water, money, information, advice, furniture, luggage, equipment*.
+Para contarlos: *a piece of advice*, *two bottles of water*.
+El adjetivo no tiene plural: *red cars*, nunca «reds cars».
+= The children are at school. | Los niños están en el colegio.
+= I need some information. | Necesito información.
+= We have two big windows. | Tenemos dos ventanas grandes.
+? Three ___. (child) | children | childs | childrens | Child tiene plural irregular.
+? Two ___. (box) | boxes | boxs | boxies | Tras x, -es.
+? I have two ___ cars. | red | reds | redes | El adjetivo no cambia.
+? Thanks for the ___. | information | informations | informationes | No se cuenta.
+#e07|a1|El presente|La s de he, she, it
+Solo cambia la tercera persona del singular: se añade *-s*.
+| I, you, we, they | he, she, it |
+| work | *works* |
+| go | *goes* |
+| study | *studies* |
+| have | *has* |
+Sirve para costumbres y hechos: *I work in Stockholm*. Para lo que haces ahora mismo se dice *I'm working*.
+La frecuencia va delante del verbo: *I always drink coffee*. Con be, detrás: *I'm always tired*.
+= He works on a building site. | Trabaja en una obra.
+= She goes to school by bus. | Va al colegio en autobús.
+= We usually eat at six. | Normalmente cenamos a las seis.
+? My brother ___ in Lund. (live) | lives | live | living | Con he, she, it se añade -s.
+? She ___ a car. | has | have | haves | Have pasa a has.
+? They ___ coffee every day. | drink | drinks | drinking | Con they no hay -s.
+? I ___ coffee. | always drink | drink always | am always drink | La frecuencia va delante del verbo.
+#e08|a1|Do y does|Preguntar y negar
+Para preguntar y negar hace falta un ayudante: *do*, o *does* con he, she, it.
+| Afirmar | Negar | Preguntar |
+| You work | You don't work | Do you work? |
+| She works | She doesn't work | Does she work? |
+La -s pasa al ayudante y el verbo se queda limpio: *Does she work?*, no «does she works».
+Con be y can no hace falta: *Are you ready?*, *Can you help?*
+- La palabra interrogativa va delante: *Where do you live?*
+- Respuesta corta: *Yes, I do. No, she doesn't.*
+= Do you speak Spanish? | ¿Hablas español?
+= I don't understand. | No entiendo.
+= Where does he work? | ¿Dónde trabaja?
+? ___ you like fish? | Do | Are | Does | Con you, do.
+? She ___ eat meat. | doesn't | don't | isn't | Con she, doesn't.
+? Where ___ he live? | does | do | is | Con he, does.
+? Does she ___ English? | speak | speaks | speaking | El verbo se queda limpio.
+#e09|a1|Ahora mismo: I'm working|El presente con -ing
+Se forma con *be* y el verbo en *-ing*: *I'm working*, *she's reading*.
+- Lo que pasa ahora: *It's raining*.
+- Un plan ya fijado: *I'm flying to Madrid on Friday*.
+- Al escribir: *make, making*; *run, running*; *lie, lying*.
+No se usa con verbos de pensar, sentir o tener: *I know*, *I want*, *I need*, *I like*, *I understand*.
+El nombre de una actividad también lleva -ing: *I like swimming* es «me gusta nadar».
+= What are you doing? | ¿Qué estás haciendo?
+= They're building a bridge. | Están construyendo un puente.
+= I'm meeting the client tomorrow. | Mañana me reúno con el cliente.
+? Look! It ___ snowing. | is | does | has | Está pasando ahora: be y -ing.
+? I ___ a new car. | want | am wanting | wanting | Want no se usa con -ing.
+? She ___ dinner now. | is cooking | cooks | cook | Now: ahora mismo.
+? I like ___. (nadar) | swimming | swiming | to swimming | La m se dobla.
+#e10|a1|My, your, his, her|De quién es
+| Sujeto | Mi, tu… | Me, te… |
+| I | my | me |
+| you | your | you |
+| he | his | him |
+| she | her | her |
+| it | its | it |
+| we | our | us |
+| they | their | them |
+*His* es «su» de él, *her* es «su» de ella y *their*, «su» de ellos. No cambian en plural: *my car, my cars*.
+Con personas se añade *'s*: *Anna's car*. Si ya hay una s de plural, solo el apóstrofo: *my parents' house*.
+= This is my brother and his wife. | Este es mi hermano y su mujer.
+= Anna's office is upstairs. | La oficina de Anna está arriba.
+= Can you help us? | ¿Puedes ayudarnos?
+? Sara and ___ husband. | her | his | she | De ella: her.
+? It's ___ house. (de Anna) | Anna's | Annas | of Anna | Con personas, 's.
+? Give it to ___. (a él) | him | his | he | Después de to, him.
+? The dog hurt ___ leg. | its | it's | it | It's es «it is».
+#e11|a1|There is, there are|Hay, some y any
+*There is* con una cosa, *there are* con varias. En español las dos son «hay».
+- Preguntar: *Is there a bank?*, *Are there any shops?*
+- Negar: *There isn't*, *there aren't*.
+- Pasado: *There was*, *there were*.
+*Some* va en frases afirmativas. *Any*, en preguntas y negaciones: *some milk*, *not any milk*.
+Si ofreces algo, usa *some*: *Would you like some coffee?*
+= There's a problem with the crane. | Hay un problema con la grúa.
+= Is there a bank near here? | ¿Hay un banco cerca de aquí?
+= There aren't any tickets left. | No quedan entradas.
+? ___ two cranes on the site. | There are | There is | It has | Son dos: there are.
+? ___ a hospital here? | Is there | There is | Has | En la pregunta se cambia el orden.
+? There isn't ___ milk. | any | some | no | En negaciones, any.
+? ___ a lot of snow yesterday. | There was | There were | It had | La nieve no se cuenta: was.
+#e12|a1|Can y could|Poder, saber y pedir
+*Can* no cambia y va con el verbo sin to: *she can swim*.
+- Saber hacer: *I can drive*.
+- Poder: *I can't come today*.
+- Pedir: *Can you help me?* Más educado: *Could you help me?*
+- Pasado: *I could*, *I couldn't*.
+En *can* la a casi desaparece: suena «kn». En *can't* suena entera. Así se distinguen.
+= Can you repeat that, please? | ¿Puedes repetirlo, por favor?
+= I can't hear you. | No te oigo.
+= Could you send me the file? | ¿Podrías mandarme el archivo?
+? She can ___ Swedish. | speak | speaks | to speak | Tras can, el verbo limpio.
+? ___ you open the window, please? | Could | Are | Do | Pedir con educación: could.
+? I ___ sleep last night. | couldn't | can't | didn't can | El pasado de can't es couldn't.
+? ___ you swim? | Can | Are | Have | Saber hacer algo es can.
+#e13|a1|In, on, at|Tres palabras para «en»
+| Palabra | Lugar | Tiempo |
+| in | dentro: *in the box*, *in Sweden* | meses y años: *in May* |
+| on | encima: *on the table*, *on the wall* | días: *on Monday* |
+| at | un punto: *at the door* | horas: *at five* |
+- *In the morning*, *in the afternoon*, pero *at night*.
+- Transporte: *by bus*, *on the bus*, *in the car*.
+- *At home*, *at work* y *at school* van sin artículo.
+= The meeting is on Monday at nine. | La reunión es el lunes a las nueve.
+= The keys are in the car. | Las llaves están en el carro.
+= I'm at work. | Estoy en el trabajo.
+? My birthday is ___ May. | in | on | at | Los meses llevan in.
+? We meet ___ Friday. | on | in | at | Los días llevan on.
+? She's ___ home. | at | in | on | Se dice at home.
+? The picture is ___ the wall. | on | in | at | Sobre una superficie: on.
+#e14|a2|El pasado|Worked, went y did
+- Regulares, con *-ed*: *work, worked*; *stop, stopped*; *study, studied*.
+- Irregulares, de memoria: *go, went*; *buy, bought*; *see, saw*.
+- Para negar y preguntar, *did* y el verbo limpio: *I didn't go*. *Did you go?*
+- El pasado de be es *was, were* y no usa did: *Were you there?*
+La -ed se lee de tres formas: «t» en *worked*, «d» en *called*, «id» en *wanted*. Solo suma una sílaba detrás de t o d.
+= We finished the wall yesterday. | Terminamos el muro ayer.
+= Did you see the drawing? | ¿Viste el plano?
+= I didn't know that. | No lo sabía.
+? Yesterday I ___ home early. (go) | went | goed | gone | Go, went.
+? Did you ___ the email? | send | sent | sended | Tras did, el verbo limpio.
+? They ___ come yesterday. | didn't | don't | weren't | En pasado se niega con didn't.
+? She ___ tired last night. | was | were | did | Con she, was.
+#e15|a2|He hecho: have y participio|Lo que llega hasta ahora
+| Completo | Corto |
+| I have worked | I've worked |
+| she has gone | she's gone |
+- Experiencia, sin decir cuándo: *I've been to Norway*.
+- Algo que dura hasta ahora: *I've lived here for three years*. En español se dice en presente: «vivo aquí desde hace tres años».
+- Resultado reciente: *I've lost my keys*.
+Si dices cuándo, usa el pasado: *I saw him yesterday*.
+*For* va con la duración y *since* con el comienzo: *for two years*, *since May*.
+= Have you ever been to Sweden? | ¿Has estado alguna vez en Suecia?
+= I've worked here for ten years. | Trabajo aquí desde hace diez años.
+= We haven't finished yet. | Todavía no hemos terminado.
+? I ___ here since May. | have lived | live | am living | Dura hasta ahora: have y participio.
+? She's worked here ___ five years. | for | since | from | Una duración: for.
+? I ___ him yesterday. | saw | have seen | seen | Con yesterday, pasado.
+? Have you ___ the report? (write) | written | wrote | write | Write, wrote, written.
+#e16|a2|El futuro|Will, going to o presente
+- *Going to*: ya está decidido o se ve venir. *I'm going to change jobs*.
+- *Will*: lo decides ahora, prometes u ofreces. *I'll help you*.
+- *-ing*: una cita con día y hora. *I'm seeing the doctor on Friday*.
+- Presente simple: horarios. *The train leaves at six*.
+Después de *if* y *when* no va will: *I'll call you when I arrive*.
+= I'm going to learn Swedish. | Voy a aprender sueco.
+= Don't worry, I'll do it. | No te preocupes, lo hago yo.
+= I'll call you when I get home. | Te llamo cuando llegue a casa.
+? Look at those clouds. It's ___ rain. | going to | will | go to | Se ve venir: going to.
+? The bag looks heavy. I ___ help you. | will | am | do | Lo ofreces ahora: will.
+? I'll tell you when he ___. | arrives | will arrive | arrive | Tras when no va will.
+? We're ___ to move in June. | going | will | go | Plan decidido: going to.
+#e17|a2|Comparar|Bigger, more expensive, the best
+| Normal | Más | El más |
+| cheap | cheaper | the cheapest |
+| big | bigger | the biggest |
+| easy | easier | the easiest |
+| expensive | more expensive | the most expensive |
+| good | better | the best |
+| bad | worse | the worst |
+- Los cortos llevan *-er* y *-est*. Los largos, *more* y *the most*.
+- «Que» se dice *than*: *cheaper than mine*.
+- «Tan… como» es *as… as*: *as big as mine*.
+= This road is wider than that one. | Esta carretera es más ancha que aquella.
+= It's the most expensive project. | Es el proyecto más caro.
+= He's as tall as me. | Es tan alto como yo.
+? My house is ___ than yours. (small) | smaller | more small | smallest | Corto: -er.
+? This is the ___ hotel in town. (good) | best | better | goodest | Good, better, best.
+? Steel is ___ expensive than wood. | more | most | much | Largo: more.
+? She's as old ___ me. | as | than | like | As… as.
+#e18|a2|Much, many, a lot of|Cantidades
+| Español | Se cuenta | No se cuenta |
+| mucho | many | much |
+| mucho, al hablar | a lot of | a lot of |
+| poco | few | little |
+| un poco, unos pocos | a few | a little |
+| demasiado | too many | too much |
+*Much* y *many* suenan mejor en preguntas y negaciones. En afirmativas se dice *a lot of*.
+*How many* va con lo que se cuenta. *How much*, con lo demás y con los precios.
+*Enough* va delante del nombre y detrás del adjetivo: *enough time*, *big enough*.
+= How many people work here? | ¿Cuánta gente trabaja aquí?
+= There's too much noise. | Hay demasiado ruido.
+= We don't have enough time. | No tenemos bastante tiempo.
+? How ___ does it cost? | much | many | lot | Los precios van con much.
+? We have ___ work today. | a lot of | many | a lot | Work no se cuenta.
+? There are too ___ cars. | many | much | lot | Los carros se cuentan.
+? The beam isn't ___. | long enough | enough long | long enoughly | Enough va detrás del adjetivo.
+#e19|a2|Have to, must, should|Obligación, prohibición y consejo
+| Verbo | Significado |
+| have to | tengo que |
+| must | debo, obligación fuerte |
+| mustn't | está prohibido |
+| don't have to | no hace falta |
+| should | debería |
+| may, might | quizá |
+Cuidado: *you mustn't come* prohíbe. *You don't have to come* deja elegir.
+Tras must, should, may y might, el verbo va sin to.
+El pasado de *must* y de *have to* es *had to*.
+= You must wear a helmet. | Hay que llevar casco.
+= You don't have to pay now. | No hace falta que pagues ahora.
+= You should see a doctor. | Deberías ir al médico.
+? You ___ smoke here. It's forbidden. | mustn't | don't have to | should | Prohibir es mustn't.
+? It's Sunday. You ___ get up early. | don't have to | mustn't | must | No hace falta.
+? You should ___ more water. | drink | to drink | drinking | Tras should, sin to.
+? Yesterday I ___ work late. | had to | must | have to | El pasado es had to.
+#e20|a2|Estaba haciendo|Was working y used to
+Con *was* o *were* y *-ing* cuentas lo que estaba pasando cuando algo lo interrumpió.
+*I was sleeping when you called.* La acción larga lleva -ing. La corta va en pasado.
+- *While* va con la larga: *While I was driving, it started to snow*.
+- *When* va con la corta: *when you called*.
+Lo que antes hacías y ya no, con *used to*: *I used to live in Madrid*.
+= What were you doing at eight? | ¿Qué estabas haciendo a las ocho?
+= It was raining when we started. | Llovía cuando empezamos.
+= I used to smoke. | Antes fumaba.
+? I ___ when the phone rang. | was sleeping | am sleeping | sleep | La acción larga: was y -ing.
+? They were working when the accident ___. | happened | was happening | happens | La corta va en pasado.
+? I ___ live in Chile. (antes) | used to | use to | was used | Used to, con d.
+? What ___ you doing? | were | was | did | Con you, were.
+#e21|a2|Phrasal verbs|Verbos con una palabrita detrás
+| Inglés | Español |
+| turn on, turn off | encender, apagar |
+| look for | buscar |
+| find out | averiguar |
+| give up | rendirse |
+| set up | montar, preparar |
+| put off | aplazar |
+| carry out | llevar a cabo |
+| fill in | rellenar |
+El significado no se puede adivinar. Apréndelos como una sola palabra.
+Si el objeto es *it* o *them*, va en medio: *turn it off*, no «turn off it».
+= Turn off the machine. | Apaga la máquina.
+= I'm looking for my keys. | Estoy buscando mis llaves.
+= We have to put off the meeting. | Tenemos que aplazar la reunión.
+? The light is on. Please turn ___. | it off | off it | it on | It va en medio.
+? I'm looking ___ a new job. (buscar) | for | up | off | Buscar es look for.
+? Don't ___! You can do it. | give up | set up | fill in | Rendirse es give up.
+? Please ___ this form. | fill in | find out | give up | Rellenar es fill in.
+#e22|a2|El orden de las palabras|Quién, hace, qué, dónde y cuándo
+El inglés no deja mover las piezas. El orden es casi fijo.
+| Quién | Hace | Qué | Cuándo |
+| We | finished | the road | yesterday. |
+| She | sent | the report | today. |
+- El adjetivo va siempre delante: *a red car*. Si hay varios, primero el tamaño y luego el color: *a big red car*.
+- No separes el verbo de su objeto: *I speak English well*, no «I speak well English».
+- Con dos nombres seguidos, el primero explica al segundo: *a steel beam* es una viga de acero.
+= I speak English very well. | Hablo inglés muy bien.
+= We need a long steel beam. | Necesitamos una viga de acero larga.
+= She sent the report this morning. | Mandó el informe esta mañana.
+? I like ___. | this book very much | very much this book | much this book | El objeto va pegado al verbo.
+? It's ___. | a big red car | a red big car | a car big red | Tamaño antes que color.
+? I need a ___. (casco de seguridad) | safety helmet | helmet safety | helmet of safety | Lo que explica va delante.
+? They ___ yesterday. | finished the road | the road finished | finished yesterday the road | Verbo, objeto y tiempo.
+#e23|a2|Make o do|Y otras parejas que se confunden
+- *Make* es crear: *make coffee*, *make a mistake*, *make a decision*, *make money*.
+- *Do* es realizar una tarea: *do the work*, *do homework*, *do the dishes*.
+- *Say* algo, *tell* a alguien: *He said yes*. *He told me the truth*.
+- *Borrow* es pedir prestado y *lend*, prestar.
+- *Learn* es aprender y *teach*, enseñar.
+- *Come* y *bring* vienen hacia aquí. *Go* y *take* van hacia allí.
+= I made a mistake. | Cometí un error.
+= Who does the dishes? | ¿Quién lava los platos?
+= He told me the truth. | Me dijo la verdad.
+? We have to ___ a decision. | make | do | create | Las decisiones van con make.
+? I ___ my homework after dinner. | do | make | create | Una tarea va con do.
+? She ___ me her name. | told | said | spoke | Decir a alguien es tell.
+? Can I ___ your pen? | borrow | lend | leave | Pedir prestado es borrow.
